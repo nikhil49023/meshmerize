@@ -18,6 +18,7 @@ __pycache__/
 
 # Machine-local run pointer and downloaded third-party inspection caches.
 /reports/matches/latest
+/reports/matches/latest-dry
 /reports/video_comparison/*/source.*
 /reports/video_comparison/*/storyboard-*.jpg
 /reports/planning/meshmerize-improvements/techfest-public-bundle.js

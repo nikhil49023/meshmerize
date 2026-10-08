@@ -18,6 +18,13 @@ are retained alongside earlier successful runs. Repeatable replay and physical
 commissioning remain outstanding; see the
 [60 RPM Hyderabad plan](docs/PERFORMANCE_IMPROVEMENT_PLAN.md).
 
+The [complete documentation index](docs/README.md) links fresh-machine setup,
+ROS commands and logs, controller architecture and algorithm, hardware/firmware
+pin maps, bench measurements, chassis work, validation, troubleshooting and
+development procedures. Start with [setup and operations](docs/SETUP_AND_OPERATIONS.md)
+on another computer and [current validation limits](docs/VALIDATION_AND_LIMITATIONS.md)
+before interpreting performance claims.
+
 ## Build and run
 
 For the complete measured dry + actual simulation, including automatic handler
@@ -96,9 +103,11 @@ ros2 run meshmerize_simulation verify_mission_gazebo.py
 Tests cover the shared controller and real ROS-message adapter. The kinematic
 fixture runs dry and actual; the Gazebo harness uses actual sensor images,
 wheel odometry, IMU and dynamics in an isolated transport partition/DDS domain.
-The [validation report](reports/controller_validation/VALIDATION.md) records
-the completed 282.02 s Gazebo match, passing tests and ESP32 build, with links
-to the underlying evidence and remaining hardware limitations.
+The [historical validation report](reports/controller_validation/VALIDATION.md)
+records a completed 282.02 s Gazebo match, passing tests and ESP32 build.
+The [current evidence review](docs/VALIDATION_AND_LIMITATIONS.md) also includes
+later passing runs and the latest GUI replay failure; one passing run does not
+establish repeatability.
 
 ## Workspace ownership
 
