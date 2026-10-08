@@ -37,7 +37,8 @@ cd /mnt/faststorage/MAZE
 ```
 
 Omit `--gui` for headless operation. Each run saves ROS bags, continuous CSV,
-phase events, referee output and trajectory plots under `reports/matches/`.
+phase events and referee output under `reports/matches/`. Passing runs also
+attempt trajectory-plot export.
 See [exact commands, ROS node locations and log inspection](docs/END_TO_END_SIMULATION.md).
 
 For manual START and replacement:
@@ -48,6 +49,14 @@ cd /mnt/faststorage/MAZE
 source /opt/ros/jazzy/setup.bash
 source install/local_setup.bash
 ros2 launch meshmerize_bringup meshmerize.launch.py
+```
+
+In a second terminal, source the same workspace and request START:
+
+```bash
+cd /mnt/faststorage/MAZE
+source /opt/ros/jazzy/setup.bash
+source install/local_setup.bash
 ros2 service call /meshmerize/start std_srvs/srv/Trigger '{}'
 ```
 
@@ -59,7 +68,17 @@ simulation-only autostart/headless operation:
 ```bash
 ros2 launch meshmerize_bringup meshmerize.launch.py \
   simulation_autostart:=true gz_args:='-r -s --headless-rendering'
+```
+
+In a second terminal with the same ROS/workspace environment:
+
+```bash
 ros2 topic echo /meshmerize/status
+```
+
+Use another similarly sourced terminal for the score stream:
+
+```bash
 ros2 topic echo /meshmerize/score
 ```
 
@@ -132,5 +151,6 @@ Small trained models would require a separate quantized embedded deployment.
 The CAD envelope fits the 220 mm limit. Compilation and simulation do not
 establish event readiness: physical wiring, motor/encoder/IMU calibration,
 support geometry and real maze trials remain necessary. Dry restart
-relocalization stops on ambiguous checkpoint signatures, and the saved path is
-the shortest in the learned graph unless all exits were explored.
+relocalization stops on ambiguous checkpoint signatures. The saved route is
+shortest in the learned graph; unresolved or missed branches prevent a global
+shortest-route guarantee.

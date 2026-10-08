@@ -70,7 +70,8 @@ It does not give truth coordinates or arena geometry to navigation.
 6. Require completed actual replay, zero commands, LED on, true finish position,
    both phase START responses, route persistence, bounded wheel commands,
    match/actual deadlines and independently observed referee finish.
-7. Close the stack, finalize the MCAP bag and export a measured trajectory plot.
+7. Close the stack and finalize the MCAP bag. A passing match attempts export of
+   a measured trajectory plot; failed runs retain their logs without that plot.
    Remaining child processes or failed checks make the command exit nonzero.
 
 Waiting for replacement counts against the 330 s match budget. Actual has a
@@ -142,7 +143,7 @@ ros2 bag info reports/matches/latest/bag
 | `session/session.json`, `session/route.bin` | Learned graph and CRC route snapshot |
 | `inputs/`, `run_manifest.json` | Exact world/layout/mission/model/CAD manifest/hardware configuration and SHA-256 hashes |
 | `first_sensor_frame.png`, phase images | Rendered sensor evidence |
-| `match.png`, `match.svg` | Measured dry/actual paths and timing figure |
+| `match.png`, `match.svg` | Measured dry/actual paths and timing figure, when passing-run plot export succeeds |
 | `failure.txt` | Exception details when an operation fails |
 
 The default bag records `/clock`, `/cmd_vel`, `/odom`, `/imu/data`,
