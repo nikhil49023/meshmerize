@@ -131,6 +131,9 @@ def gazebo_checks():
                           capture_output=True, check=True)
     env = dict(item.split("=", 1) for item in proc.stdout.decode().split("\0") if "=" in item)
     env["GZ_PARTITION"] = "maze-verification-"+uuid.uuid4().hex
+    # Build/install the custom LED system before simulator verification.
+    from ament_index_python.packages import get_package_prefix
+    env["GZ_SIM_SYSTEM_PLUGIN_PATH"] = str(Path(get_package_prefix("meshmerize_simulation")) / "lib")
     for name in ('GZ_SIM_RESOURCE_PATH', 'SDF_PATH'):
         env[name] = os.pathsep.join([str(ROOT / 'models'), str(DESCRIPTION / 'models')]
                                    + ([env[name]] if env.get(name) else []))

@@ -199,6 +199,7 @@ def main(source, target):
     joint = add(model, "joint", name="front_caster_joint", type="ball"); add(joint, "parent", "base_link"); add(joint, "child", "front_caster")
     led = primitive(base, "visual", "indicator_led_visual", [0, 0, 0.055, 0, 0, 0], "sphere", 0.003)
     material = add(led, "material"); add(material, "diffuse", "0.35 0 0 1"); add(material, "emissive", "0 0 0 1")
+    add(model, "plugin", filename="libmeshmerize_finish_led.so", name="meshmerize::FinishLed")
     # Diagnostic reflectance proxy BELOW the CAD plate, avoiding self-occlusion.
     # Its wide FOV is a virtual sampling device, not a claimed physical RGB lens.
     sensor_offset = 0.110

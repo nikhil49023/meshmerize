@@ -6,7 +6,7 @@ import os
 from pathlib import Path
 import shlex
 
-from ament_index_python.packages import get_package_share_directory
+from ament_index_python.packages import get_package_share_directory, get_package_prefix
 from launch import LaunchDescription
 from launch.actions import DeclareLaunchArgument, ExecuteProcess, OpaqueFunction, Shutdown
 from launch.substitutions import LaunchConfiguration
@@ -28,6 +28,9 @@ def launch_simulation(context):
     
     # Clone and augment environment variables
     env = dict(context.environment)
+    plugin_path = str(Path(get_package_prefix('meshmerize_simulation')) / 'lib')
+    env['GZ_SIM_SYSTEM_PLUGIN_PATH'] = os.pathsep.join([plugin_path] +
+        ([env['GZ_SIM_SYSTEM_PLUGIN_PATH']] if env.get('GZ_SIM_SYSTEM_PLUGIN_PATH') else []))
     for name in ('GZ_SIM_RESOURCE_PATH', 'SDF_PATH'):
         env[name] = os.pathsep.join(resources + ([env[name]] if env.get(name) else []))
         

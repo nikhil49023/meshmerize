@@ -30,12 +30,12 @@ public:
     if(visual==gz::sim::kNullEntity) {
       const auto link=gz::sim::Model(model).LinkByName(ecm,"base_link");
       visual=ecm.EntityByComponents(gz::sim::components::ParentEntity(link),
-        gz::sim::components::Name("red_finish_led"),gz::sim::components::Visual());
+        gz::sim::components::Name("indicator_led_visual"),gz::sim::components::Visual());
     }
     const bool on=requested.load();
     if(visual==gz::sim::kNullEntity || on==displayed)return;
     displayed=on;
-    gz::msgs::Visual message;message.set_id(visual);message.set_name("red_finish_led");
+    gz::msgs::Visual message;message.set_id(visual);message.set_name("indicator_led_visual");
     auto* material=message.mutable_material();
     for(auto* color:{material->mutable_ambient(),material->mutable_diffuse(),material->mutable_emissive()}) {
       color->set_r(on?1:.08);color->set_g(0);color->set_b(0);color->set_a(1);
