@@ -1,0 +1,8 @@
+# scripts/build_workspace.sh selects this through COLCON_DEFAULTS_FILE.
+build:
+  symlink-install: true
+  event-handlers:
+    - console_cohesion+
+test:
+  event-handlers:
+    - console_cohesion+

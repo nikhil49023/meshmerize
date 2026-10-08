@@ -1,0 +1,56 @@
+{
+  "geometry": {
+    "status": "pass",
+    "floor_m": [
+      2.3,
+      2.3
+    ],
+    "line_width_mm": 30,
+    "finish_mm": [
+      400,
+      400
+    ],
+    "texture_width_samples_mm": [
+      30.322265625,
+      30.322265625,
+      29.7607421875,
+      29.7607421875,
+      30.322265625,
+      29.7607421875
+    ],
+    "tape_patches": 34,
+    "floor_patches": 38,
+    "white_components": 1
+  },
+  "gazebo": {
+    "status": "pass",
+    "iterations": 5001,
+    "overview": {
+      "width": 1920,
+      "height": 1080,
+      "contrast_std": 35.81100245661401
+    },
+    "downward_camera": {
+      "width": 160,
+      "height": 120,
+      "contrast_std": 103.74997846261995
+    },
+    "odom_samples": 401,
+    "displacement_m": {
+      "x": -0.23402786616101579,
+      "y": 5.338406605659429e-09,
+      "z": 4.4707662645328966e-05
+    },
+    "height_range_m": [
+      -4.471299944994872e-05,
+      9.566140499531195e-08
+    ],
+    "render_warning_lines": [
+      "libEGL warning: pci id for fd 42: 10de:25a2, driver (null)",
+      "libEGL warning: egl: failed to create dri2 screen",
+      "libEGL warning: pci id for fd 42: 10de:25a2, driver (null)",
+      "libEGL warning: egl: failed to create dri2 screen",
+      "libEGL warning: pci id for fd 42: 10de:25a2, driver (null)"
+    ]
+  }
+}

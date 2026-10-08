@@ -1,0 +1,101 @@
+{
+  "horizontal_cross_strip_false_finish": {
+    "labels_from_five_calls_on_same_image": [
+      "CROSS_OR_T",
+      "CROSS_OR_T",
+      "CROSS_OR_T",
+      "CROSS_OR_T",
+      "END_ZONE"
+    ],
+    "whole_frame_white": false
+  },
+  "same_finish_completes_both_runs": {
+    "stage_after_dry_finish": "ACTUAL_RUN",
+    "stage_after_second_finish_without_start_or_relocation": "COMPLETED",
+    "dry_elapsed_s": 10.0,
+    "actual_reported_elapsed_s": 12.099999999999994,
+    "elapsed_since_dry_finish_s": 2.0999999999999943
+  },
+  "right_branch_straight_exit_not_selected": [
+    "R"
+  ],
+  "cycle_turn_string_is_not_reduced": [
+    "L",
+    "L",
+    "L",
+    "L"
+  ],
+  "missing_general_turn_reduction": {
+    "input": [
+      "R",
+      "B",
+      "R"
+    ],
+    "output": [
+      "R",
+      "B",
+      "R"
+    ],
+    "expected_net_turn": "S"
+  },
+  "sensor_loss_has_no_stop": {
+    "forward_command_after_20s_without_image_update_m_s": 0.15,
+    "stop_command_published_when_image_is_none": false
+  },
+  "camera_pid_steering_sign": [
+    {
+      "line": "image_left",
+      "error": -0.5428571449007307,
+      "angular_command_rad_s": -0.8685714318411691
+    },
+    {
+      "line": "image_right",
+      "error": 0.5714285714285714,
+      "angular_command_rad_s": 0.9142857142857143
+    }
+  ],
+  "uturn_retrigger_before_completion": {
+    "maneuver_duration_s": 1.53,
+    "navigator_dead_end_cooldown_s": 1.1999999999999886,
+    "retrigger_after_s": 1.25,
+    "maneuver_timer_reset": true
+  },
+  "checkpoint_awarded_after_dry_run": 1,
+  "shortest_path_accepted_from_boolean": true,
+  "referee_geometry_disagrees_with_arena": {
+    "checkpoint_offsets": [
+      {
+        "checkpoint": "CP1",
+        "offset_mm": 73.49829930005178
+      },
+      {
+        "checkpoint": "CP2",
+        "offset_mm": 49.99999999999991
+      },
+      {
+        "checkpoint": "CP3",
+        "offset_mm": 121.19818480488878
+      },
+      {
+        "checkpoint": "CP4",
+        "offset_mm": 127.34991166074666
+      }
+    ],
+    "arena_finish_bounds_m": {
+      "x_min": -0.6499999999999999,
+      "x_max": -0.2499999999999999,
+      "y_min": -1.0500000000000003,
+      "y_max": -0.6500000000000001
+    },
+    "referee_finish_bounds_m": {
+      "x_min": -0.65,
+      "x_max": -0.25,
+      "y_min": -0.95,
+      "y_max": -0.55
+    }
+  },
+  "scorecard_denominator": {
+    "formula_zero_time_total": 495.0,
+    "displayed_maximum": 330.0
+  }
+}

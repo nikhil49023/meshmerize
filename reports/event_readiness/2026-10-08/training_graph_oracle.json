@@ -1,0 +1,95 @@
+{
+  "nodes": 39,
+  "undirected_edges": 43,
+  "connected_nodes": 39,
+  "independent_cycles": 5,
+  "start_mm": [
+    1885,
+    2115
+  ],
+  "finish_entry_mm": [
+    500,
+    2115
+  ],
+  "shortest_centerline_distance_m": 6.755,
+  "ideal_lower_bound_at_0_1068_m_s": 63.249063670411985,
+  "route_mm": [
+    [
+      1885,
+      2115
+    ],
+    [
+      1615,
+      2115
+    ],
+    [
+      1615,
+      1515
+    ],
+    [
+      1815,
+      1515
+    ],
+    [
+      1815,
+      1115
+    ],
+    [
+      2115,
+      1115
+    ],
+    [
+      2115,
+      885
+    ],
+    [
+      2115,
+      565
+    ],
+    [
+      2115,
+      215
+    ],
+    [
+      1515,
+      215
+    ],
+    [
+      1215,
+      215
+    ],
+    [
+      915,
+      215
+    ],
+    [
+      515,
+      215
+    ],
+    [
+      515,
+      615
+    ],
+    [
+      515,
+      915
+    ],
+    [
+      515,
+      1215
+    ],
+    [
+      215,
+      1215
+    ],
+    [
+      215,
+      2115
+    ],
+    [
+      500,
+      2115
+    ]
+  ],
+  "limits": "Training-map centerline oracle only; excludes robot footprint, cornering, acceleration, exploration and physical sensor placement."
+}

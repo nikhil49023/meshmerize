@@ -1,0 +1,46 @@
+meshmerize_core meshmerize_runner
+meshmerize_simulation build_arena.py
+meshmerize_simulation verify_simulation.py
+Python package: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core/__init__.py
+{
+  "geometry": {
+    "status": "pass",
+    "floor_m": [
+      2.3,
+      2.3
+    ],
+    "line_width_mm": 30,
+    "finish_mm": [
+      400,
+      400
+    ],
+    "texture_width_samples_mm": [
+      30.322265625,
+      30.322265625,
+      29.7607421875,
+      29.7607421875,
+      30.322265625,
+      29.7607421875
+    ],
+    "tape_patches": 34,
+    "floor_patches": 38,
+    "white_components": 1
+  }
+}
+[INFO] [launch]: All log files can be found below /mnt/faststorage/MAZE/reports/workspace/copied_install_ros_logs/2026-10-07-19-27-58-686890-tuf-a15-247832
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [248074]
+[gazebo-1] libEGL warning: pci id for fd 56: 10de:25a2, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 58: 10de:25a2, driver (null)
+[gazebo-1] pci id for fd 59: 10de:25a2, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 56: 10de:25a2, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 58: 10de:25a2, driver (null)
+[gazebo-1] pci id for fd 59: 10de:25a2, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 56: 10de:25a2, driver (null)
+[gazebo-1] 
+[INFO] [gazebo-1]: process has finished cleanly [pid 248074]
+[INFO] [launch]: process[gazebo-1] was required: shutting down launched system

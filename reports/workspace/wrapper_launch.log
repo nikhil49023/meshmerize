@@ -1,0 +1,17 @@
+[INFO] [launch]: All log files can be found below /mnt/faststorage/MAZE/reports/workspace/wrapper_ros_logs/2026-10-07-19-29-06-942474-tuf-a15-251788
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [251867]
+[gazebo-1] libEGL warning: pci id for fd 58: 10de:25a2, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 60: 10de:25a2, driver (null)
+[gazebo-1] pci id for fd 61: 10de:25a2, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 58: 10de:25a2, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 60: 10de:25a2, driver (null)
+[gazebo-1] pci id for fd 61: 10de:25a2, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 58: 10de:25a2, driver (null)
+[gazebo-1] 
+[INFO] [gazebo-1]: process has finished cleanly [pid 251867]
+[INFO] [launch]: process[gazebo-1] was required: shutting down launched system

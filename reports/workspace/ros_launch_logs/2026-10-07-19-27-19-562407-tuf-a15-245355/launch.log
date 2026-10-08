@@ -1,0 +1,11 @@
+1791381439.5633924 [INFO] [launch]: All log files can be found below /mnt/faststorage/MAZE/reports/workspace/ros_launch_logs/2026-10-07-19-27-19-562407-tuf-a15-245355
+1791381439.5635362 [INFO] [launch]: Default logging verbosity is set to INFO
+1791381439.6410618 [INFO] [gazebo-1]: process started with pid [245547]
+1791381439.6412406 [INFO] [parameter_bridge-2]: process started with pid [245548]
+1791381439.6413372 [INFO] [meshmerize_runner-3]: process started with pid [245549]
+1791381444.8492472 [INFO] [gazebo-1]: process has finished cleanly [pid 245547]
+1791381444.8495252 [INFO] [launch]: process[gazebo-1] was required: shutting down launched system
+1791381444.8505468 [INFO] [meshmerize_runner-3]: sending signal 'SIGINT' to process[meshmerize_runner-3]
+1791381444.8508673 [INFO] [parameter_bridge-2]: sending signal 'SIGINT' to process[parameter_bridge-2]
+1791381444.9583788 [INFO] [parameter_bridge-2]: process has finished cleanly [pid 245548]
+1791381445.0188084 [INFO] [meshmerize_runner-3]: process has finished cleanly [pid 245549]

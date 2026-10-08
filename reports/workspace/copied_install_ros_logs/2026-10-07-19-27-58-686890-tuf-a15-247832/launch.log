@@ -1,0 +1,5 @@
+1791381478.6878495 [INFO] [launch]: All log files can be found below /mnt/faststorage/MAZE/reports/workspace/copied_install_ros_logs/2026-10-07-19-27-58-686890-tuf-a15-247832
+1791381478.6879828 [INFO] [launch]: Default logging verbosity is set to INFO
+1791381478.6914861 [INFO] [gazebo-1]: process started with pid [248074]
+1791381481.6448026 [INFO] [gazebo-1]: process has finished cleanly [pid 248074]
+1791381481.6450810 [INFO] [launch]: process[gazebo-1] was required: shutting down launched system

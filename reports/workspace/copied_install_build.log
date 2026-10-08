@@ -1,0 +1,198 @@
+Starting >>> meshmerize_description
+Starting >>> meshmerize_core
+--- output: meshmerize_description
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /home/nikhil/.local/bin/python3.13 (found version "3.13.12") found components: Interpreter 
+-- Configuring done (0.7s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/maze-copy-install-vhj6zl5j/build/meshmerize_description
+-- Install configuration: ""
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_description/share/meshmerize_description/models
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_description/share/meshmerize_description/models/meshmerize_bot
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_description/share/meshmerize_description/models/meshmerize_bot/model.config
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_description/share/meshmerize_description/models/meshmerize_bot/model.sdf
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_description/share/ament_index/resource_index/package_run_dependencies/meshmerize_description
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_description/share/ament_index/resource_index/parent_prefix_path/meshmerize_description
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_description/share/meshmerize_description/environment/ament_prefix_path.sh
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_description/share/meshmerize_description/environment/ament_prefix_path.dsv
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_description/share/meshmerize_description/environment/path.sh
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_description/share/meshmerize_description/environment/path.dsv
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_description/share/meshmerize_description/local_setup.bash
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_description/share/meshmerize_description/local_setup.sh
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_description/share/meshmerize_description/local_setup.zsh
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_description/share/meshmerize_description/local_setup.dsv
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_description/share/meshmerize_description/package.dsv
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_description/share/ament_index/resource_index/packages/meshmerize_description
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_description/share/meshmerize_description/cmake/meshmerize_descriptionConfig.cmake
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_description/share/meshmerize_description/cmake/meshmerize_descriptionConfig-version.cmake
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_description/share/meshmerize_description/package.xml
+---
+Finished <<< meshmerize_description [0.83s]
+Starting >>> meshmerize_simulation
+--- output: meshmerize_simulation
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /home/nikhil/.local/bin/python3.13 (found version "3.13.12") found components: Interpreter 
+-- Configuring done (0.7s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/maze-copy-install-vhj6zl5j/build/meshmerize_simulation
+-- Install configuration: ""
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/config
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/config/arena_layout.json
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/models
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/models/meshmerize_arena
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/models/meshmerize_arena/model.config
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/models/meshmerize_arena/geometry_manifest.json
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/models/meshmerize_arena/model.sdf
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/models/meshmerize_arena/materials
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/models/meshmerize_arena/materials/textures
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/models/meshmerize_arena/materials/textures/arena_albedo_4k.png
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/models/meshmerize_arena/materials/textures/arena_roughness_4k.png
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/models/meshmerize_arena/materials/textures/arena_normal_4k.png
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/models/meshmerize_arena/meshes
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/models/meshmerize_arena/meshes/arena.glb
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/models/meshmerize_arena/meshes/arena.obj
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/models/meshmerize_arena/meshes/arena.mtl
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/worlds
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/worlds/meshmerize_world.sdf
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/scripts
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/scripts/create_arena_blender.py
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/scripts/asset_paths.py
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/scripts/build_arena.py
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/scripts/render_full_arena.py
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/scripts/verify_simulation.py
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/lib/meshmerize_simulation/build_arena.py
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/lib/meshmerize_simulation/verify_simulation.py
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/lib/meshmerize_simulation/asset_paths.py
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/ament_index/resource_index/package_run_dependencies/meshmerize_simulation
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/ament_index/resource_index/parent_prefix_path/meshmerize_simulation
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/environment/ament_prefix_path.sh
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/environment/ament_prefix_path.dsv
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/environment/path.sh
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/environment/path.dsv
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/local_setup.bash
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/local_setup.sh
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/local_setup.zsh
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/local_setup.dsv
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/package.dsv
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/ament_index/resource_index/packages/meshmerize_simulation
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/cmake/meshmerize_simulationConfig.cmake
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/cmake/meshmerize_simulationConfig-version.cmake
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_simulation/share/meshmerize_simulation/package.xml
+---
+Finished <<< meshmerize_simulation [0.81s]
+--- output: meshmerize_core
+running egg_info
+creating ../../../../../tmp/maze-copy-install-vhj6zl5j/build/meshmerize_core/meshmerize_core.egg-info
+writing ../../../../../tmp/maze-copy-install-vhj6zl5j/build/meshmerize_core/meshmerize_core.egg-info/PKG-INFO
+writing dependency_links to ../../../../../tmp/maze-copy-install-vhj6zl5j/build/meshmerize_core/meshmerize_core.egg-info/dependency_links.txt
+writing entry points to ../../../../../tmp/maze-copy-install-vhj6zl5j/build/meshmerize_core/meshmerize_core.egg-info/entry_points.txt
+writing requirements to ../../../../../tmp/maze-copy-install-vhj6zl5j/build/meshmerize_core/meshmerize_core.egg-info/requires.txt
+writing top-level names to ../../../../../tmp/maze-copy-install-vhj6zl5j/build/meshmerize_core/meshmerize_core.egg-info/top_level.txt
+writing manifest file '../../../../../tmp/maze-copy-install-vhj6zl5j/build/meshmerize_core/meshmerize_core.egg-info/SOURCES.txt'
+reading manifest file '../../../../../tmp/maze-copy-install-vhj6zl5j/build/meshmerize_core/meshmerize_core.egg-info/SOURCES.txt'
+writing manifest file '../../../../../tmp/maze-copy-install-vhj6zl5j/build/meshmerize_core/meshmerize_core.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /tmp/maze-copy-install-vhj6zl5j/build/meshmerize_core/build/lib/meshmerize_core
+copying meshmerize_core/meshmerize_runner.py -> /tmp/maze-copy-install-vhj6zl5j/build/meshmerize_core/build/lib/meshmerize_core
+copying meshmerize_core/qtr_emulator.py -> /tmp/maze-copy-install-vhj6zl5j/build/meshmerize_core/build/lib/meshmerize_core
+copying meshmerize_core/competition_referee.py -> /tmp/maze-copy-install-vhj6zl5j/build/meshmerize_core/build/lib/meshmerize_core
+copying meshmerize_core/line_pid.py -> /tmp/maze-copy-install-vhj6zl5j/build/meshmerize_core/build/lib/meshmerize_core
+copying meshmerize_core/__init__.py -> /tmp/maze-copy-install-vhj6zl5j/build/meshmerize_core/build/lib/meshmerize_core
+copying meshmerize_core/maze_navigator.py -> /tmp/maze-copy-install-vhj6zl5j/build/meshmerize_core/build/lib/meshmerize_core
+running install
+running install_lib
+creating /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core
+copying /tmp/maze-copy-install-vhj6zl5j/build/meshmerize_core/build/lib/meshmerize_core/maze_navigator.py -> /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core
+copying /tmp/maze-copy-install-vhj6zl5j/build/meshmerize_core/build/lib/meshmerize_core/__init__.py -> /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core
+copying /tmp/maze-copy-install-vhj6zl5j/build/meshmerize_core/build/lib/meshmerize_core/competition_referee.py -> /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core
+copying /tmp/maze-copy-install-vhj6zl5j/build/meshmerize_core/build/lib/meshmerize_core/qtr_emulator.py -> /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core
+copying /tmp/maze-copy-install-vhj6zl5j/build/meshmerize_core/build/lib/meshmerize_core/line_pid.py -> /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core
+copying /tmp/maze-copy-install-vhj6zl5j/build/meshmerize_core/build/lib/meshmerize_core/meshmerize_runner.py -> /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core
+byte-compiling /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core/maze_navigator.py to maze_navigator.cpython-312.pyc
+byte-compiling /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core/__init__.py to __init__.cpython-312.pyc
+byte-compiling /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core/competition_referee.py to competition_referee.cpython-312.pyc
+byte-compiling /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core/qtr_emulator.py to qtr_emulator.cpython-312.pyc
+byte-compiling /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core/line_pid.py to line_pid.cpython-312.pyc
+byte-compiling /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core/meshmerize_runner.py to meshmerize_runner.cpython-312.pyc
+running install_data
+creating /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_core/share/ament_index/resource_index/packages
+copying resource/meshmerize_core -> /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_core/share/ament_index/resource_index/packages
+copying package.xml -> /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_core/share/meshmerize_core
+running install_egg_info
+Copying ../../../../../tmp/maze-copy-install-vhj6zl5j/build/meshmerize_core/meshmerize_core.egg-info to /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core-0.1.0-py3.12.egg-info
+running install_scripts
+Installing meshmerize_runner script to /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_core/lib/meshmerize_core
+writing list of installed files to '/tmp/maze-copy-install-vhj6zl5j/build/meshmerize_core/install.log'
+---
+Finished <<< meshmerize_core [1.64s]
+Starting >>> meshmerize_bringup
+--- output: meshmerize_bringup
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /home/nikhil/.local/bin/python3.13 (found version "3.13.12") found components: Interpreter 
+-- Configuring done (0.7s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/maze-copy-install-vhj6zl5j/build/meshmerize_bringup
+-- Install configuration: ""
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_bringup/share/meshmerize_bringup/launch
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_bringup/share/meshmerize_bringup/launch/simulation.launch.py
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_bringup/share/meshmerize_bringup/launch/meshmerize.launch.py
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_bringup/share/meshmerize_bringup/launch/autonomy.launch.py
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_bringup/share/meshmerize_bringup/config
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_bringup/share/meshmerize_bringup/config/mission.yaml
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_bringup/share/meshmerize_bringup/config/bridge.yaml
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_bringup/share/ament_index/resource_index/package_run_dependencies/meshmerize_bringup
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_bringup/share/ament_index/resource_index/parent_prefix_path/meshmerize_bringup
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_bringup/share/meshmerize_bringup/environment/ament_prefix_path.sh
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_bringup/share/meshmerize_bringup/environment/ament_prefix_path.dsv
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_bringup/share/meshmerize_bringup/environment/path.sh
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_bringup/share/meshmerize_bringup/environment/path.dsv
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_bringup/share/meshmerize_bringup/local_setup.bash
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_bringup/share/meshmerize_bringup/local_setup.sh
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_bringup/share/meshmerize_bringup/local_setup.zsh
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_bringup/share/meshmerize_bringup/local_setup.dsv
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_bringup/share/meshmerize_bringup/package.dsv
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_bringup/share/ament_index/resource_index/packages/meshmerize_bringup
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_bringup/share/meshmerize_bringup/cmake/meshmerize_bringupConfig.cmake
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_bringup/share/meshmerize_bringup/cmake/meshmerize_bringupConfig-version.cmake
+-- Installing: /tmp/maze-copy-install-vhj6zl5j/install/meshmerize_bringup/share/meshmerize_bringup/package.xml
+---
+Finished <<< meshmerize_bringup [0.79s]
+
+Summary: 4 packages finished [2.59s]

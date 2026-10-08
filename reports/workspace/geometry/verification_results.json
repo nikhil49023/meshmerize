@@ -1,0 +1,25 @@
+{
+  "geometry": {
+    "status": "pass",
+    "floor_m": [
+      2.3,
+      2.3
+    ],
+    "line_width_mm": 30,
+    "finish_mm": [
+      400,
+      400
+    ],
+    "texture_width_samples_mm": [
+      30.322265625,
+      30.322265625,
+      29.7607421875,
+      29.7607421875,
+      30.322265625,
+      29.7607421875
+    ],
+    "tape_patches": 34,
+    "floor_patches": 38,
+    "white_components": 1
+  }
+}

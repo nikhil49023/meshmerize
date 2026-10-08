@@ -1,0 +1,11 @@
+meshmerize_mission_runner:
+  ros__parameters:
+    # Existing controller defaults; speeds still require hardware calibration.
+    pid_kp: 1.6
+    pid_ki: 0.01
+    pid_kd: 0.35
+    nominal_speed: 0.12
+    maximum_speed: 0.25
+    actual_run_nominal_speed: 0.20
+    actual_run_maximum_speed: 0.35
+    control_rate_hz: 50.0

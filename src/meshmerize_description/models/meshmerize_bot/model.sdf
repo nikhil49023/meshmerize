@@ -1,0 +1,416 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.9">
+  <model name="meshmerize_bot" canonical_link="base_link">
+    <frame name="base_footprint" attached_to="base_link">
+      <pose>0 0 -0.024895020706725057 0 0 0</pose>
+    </frame>
+    <link name="base_link">
+      <pose>0 0 0.024895020706725057 0 0 0</pose>
+      <inertial>
+        <pose>0.025 0 0.012 0 0 0</pose>
+        <mass>0.38</mass>
+        <inertia>
+          <ixx>0.0006</ixx>
+          <iyy>0.001</iyy>
+          <izz>0.0013</izz>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyz>0</iyz>
+        </inertia>
+      </inertial>
+      <visual name="cad_part_00">
+        <geometry>
+          <mesh>
+            <uri>model://meshmerize_bot/meshes/part_00.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.45 0.72 0.69 1</ambient>
+          <diffuse>0.45 0.72 0.69 1</diffuse>
+        </material>
+      </visual>
+      <visual name="cad_part_01">
+        <geometry>
+          <mesh>
+            <uri>model://meshmerize_bot/meshes/part_01.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.90 0.55 0.08 1</ambient>
+          <diffuse>0.90 0.55 0.08 1</diffuse>
+        </material>
+      </visual>
+      <visual name="cad_part_04">
+        <geometry>
+          <mesh>
+            <uri>model://meshmerize_bot/meshes/part_04.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.90 0.55 0.08 1</ambient>
+          <diffuse>0.90 0.55 0.08 1</diffuse>
+        </material>
+      </visual>
+      <visual name="cad_part_06">
+        <geometry>
+          <mesh>
+            <uri>model://meshmerize_bot/meshes/part_06.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.45 0.72 0.69 1</ambient>
+          <diffuse>0.45 0.72 0.69 1</diffuse>
+        </material>
+      </visual>
+      <visual name="cad_part_07">
+        <geometry>
+          <mesh>
+            <uri>model://meshmerize_bot/meshes/part_07.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.45 0.72 0.69 1</ambient>
+          <diffuse>0.45 0.72 0.69 1</diffuse>
+        </material>
+      </visual>
+      <visual name="cad_part_08">
+        <geometry>
+          <mesh>
+            <uri>model://meshmerize_bot/meshes/part_08.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.90 0.55 0.08 1</ambient>
+          <diffuse>0.90 0.55 0.08 1</diffuse>
+        </material>
+      </visual>
+      <visual name="cad_part_09">
+        <geometry>
+          <mesh>
+            <uri>model://meshmerize_bot/meshes/part_09.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.90 0.55 0.08 1</ambient>
+          <diffuse>0.90 0.55 0.08 1</diffuse>
+        </material>
+      </visual>
+      <visual name="cad_part_15">
+        <geometry>
+          <mesh>
+            <uri>model://meshmerize_bot/meshes/part_15.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.45 0.72 0.69 1</ambient>
+          <diffuse>0.45 0.72 0.69 1</diffuse>
+        </material>
+      </visual>
+      <visual name="cad_part_16">
+        <geometry>
+          <mesh>
+            <uri>model://meshmerize_bot/meshes/part_16.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.45 0.72 0.69 1</ambient>
+          <diffuse>0.45 0.72 0.69 1</diffuse>
+        </material>
+      </visual>
+      <visual name="cad_part_17">
+        <geometry>
+          <mesh>
+            <uri>model://meshmerize_bot/meshes/part_17.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.03 0.03 0.03 1</ambient>
+          <diffuse>0.03 0.03 0.03 1</diffuse>
+        </material>
+      </visual>
+      <visual name="cad_part_18">
+        <geometry>
+          <mesh>
+            <uri>model://meshmerize_bot/meshes/part_18.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.10 0.75 0.05 1</ambient>
+          <diffuse>0.10 0.75 0.05 1</diffuse>
+        </material>
+      </visual>
+      <collision name="chassis_collision">
+        <pose>0.06 0 -0.007 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.140 0.125 0.018</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="indicator_led_visual">
+        <pose>0 0 0.055 0 0 0</pose>
+        <geometry>
+          <sphere>
+            <radius>0.003</radius>
+          </sphere>
+        </geometry>
+        <material>
+          <diffuse>0.35 0 0 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+      <sensor name="downward_line_camera" type="camera">
+        <pose>0.11 0 -0.020395020706725057 0 1.5707963267948966 0</pose>
+        <camera>
+          <horizontal_fov>2.9</horizontal_fov>
+          <image>
+            <width>160</width>
+            <height>120</height>
+            <format>R8G8B8</format>
+          </image>
+          <clip>
+            <near>0.0005</near>
+            <far>0.1</far>
+          </clip>
+        </camera>
+        <always_on>true</always_on>
+        <update_rate>50</update_rate>
+        <topic>/meshmerize_bot/downward_camera</topic>
+      </sensor>
+    </link>
+    <link name="left_wheel">
+      <pose relative_to="base_link">0 0.07669999999999974 0 0 0 0</pose>
+      <inertial>
+        <inertia>
+          <ixx>7e-06</ixx>
+          <iyy>1.2e-05</iyy>
+          <izz>7e-06</izz>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyz>0</iyz>
+        </inertia>
+        <mass>0.04</mass>
+      </inertial>
+      <collision name="left_wheel_collision">
+        <pose>0 0 0 -1.57079632679 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.024895020706725057</radius>
+            <length>0.019</length>
+          </cylinder>
+        </geometry>
+        <surface>
+          <friction>
+            <ode>
+              <mu>1.0</mu>
+              <mu2>1.0</mu2>
+            </ode>
+          </friction>
+        </surface>
+      </collision>
+      <visual name="cad_part_10">
+        <geometry>
+          <mesh>
+            <uri>model://meshmerize_bot/meshes/part_10.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.45 0.72 0.69 1</ambient>
+          <diffuse>0.45 0.72 0.69 1</diffuse>
+        </material>
+      </visual>
+      <visual name="cad_part_11">
+        <geometry>
+          <mesh>
+            <uri>model://meshmerize_bot/meshes/part_11.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.10 0.75 0.05 1</ambient>
+          <diffuse>0.10 0.75 0.05 1</diffuse>
+        </material>
+      </visual>
+      <visual name="cad_part_12">
+        <geometry>
+          <mesh>
+            <uri>model://meshmerize_bot/meshes/part_12.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.90 0.55 0.08 1</ambient>
+          <diffuse>0.90 0.55 0.08 1</diffuse>
+        </material>
+      </visual>
+      <visual name="cad_part_14">
+        <geometry>
+          <mesh>
+            <uri>model://meshmerize_bot/meshes/part_14.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.03 0.03 0.03 1</ambient>
+          <diffuse>0.03 0.03 0.03 1</diffuse>
+        </material>
+      </visual>
+    </link>
+    <joint name="left_wheel_joint" type="revolute">
+      <parent>base_link</parent>
+      <child>left_wheel</child>
+      <axis>
+        <xyz expressed_in="base_link">0 1 0</xyz>
+        <limit>
+          <lower>-1e+16</lower>
+          <upper>1e+16</upper>
+          <velocity>6.283185307179586</velocity>
+        </limit>
+      </axis>
+    </joint>
+    <link name="right_wheel">
+      <pose relative_to="base_link">0 -0.07669999999999974 0 0 0 0</pose>
+      <inertial>
+        <inertia>
+          <ixx>7e-06</ixx>
+          <iyy>1.2e-05</iyy>
+          <izz>7e-06</izz>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyz>0</iyz>
+        </inertia>
+        <mass>0.04</mass>
+      </inertial>
+      <collision name="right_wheel_collision">
+        <pose>0 0 0 -1.57079632679 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.024895020706725057</radius>
+            <length>0.019</length>
+          </cylinder>
+        </geometry>
+        <surface>
+          <friction>
+            <ode>
+              <mu>1.0</mu>
+              <mu2>1.0</mu2>
+            </ode>
+          </friction>
+        </surface>
+      </collision>
+      <visual name="cad_part_02">
+        <geometry>
+          <mesh>
+            <uri>model://meshmerize_bot/meshes/part_02.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.10 0.75 0.05 1</ambient>
+          <diffuse>0.10 0.75 0.05 1</diffuse>
+        </material>
+      </visual>
+      <visual name="cad_part_03">
+        <geometry>
+          <mesh>
+            <uri>model://meshmerize_bot/meshes/part_03.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.90 0.55 0.08 1</ambient>
+          <diffuse>0.90 0.55 0.08 1</diffuse>
+        </material>
+      </visual>
+      <visual name="cad_part_05">
+        <geometry>
+          <mesh>
+            <uri>model://meshmerize_bot/meshes/part_05.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.45 0.72 0.69 1</ambient>
+          <diffuse>0.45 0.72 0.69 1</diffuse>
+        </material>
+      </visual>
+      <visual name="cad_part_13">
+        <geometry>
+          <mesh>
+            <uri>model://meshmerize_bot/meshes/part_13.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.03 0.03 0.03 1</ambient>
+          <diffuse>0.03 0.03 0.03 1</diffuse>
+        </material>
+      </visual>
+    </link>
+    <joint name="right_wheel_joint" type="revolute">
+      <parent>base_link</parent>
+      <child>right_wheel</child>
+      <axis>
+        <xyz expressed_in="base_link">0 1 0</xyz>
+        <limit>
+          <lower>-1e+16</lower>
+          <upper>1e+16</upper>
+          <velocity>6.283185307179586</velocity>
+        </limit>
+      </axis>
+    </joint>
+    <link name="front_caster">
+      <pose relative_to="base_link">0.075 0 -0.01889502070672506 0 0 0</pose>
+      <inertial>
+        <mass>0.01</mass>
+        <inertia>
+          <ixx>1.44e-07</ixx>
+          <iyy>1.44e-07</iyy>
+          <izz>1.44e-07</izz>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyz>0</iyz>
+        </inertia>
+      </inertial>
+      <collision name="caster_collision">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <sphere>
+            <radius>0.006</radius>
+          </sphere>
+        </geometry>
+        <surface>
+          <friction>
+            <ode>
+              <mu>0.03</mu>
+              <mu2>0.03</mu2>
+            </ode>
+          </friction>
+        </surface>
+      </collision>
+    </link>
+    <joint name="front_caster_joint" type="ball">
+      <parent>base_link</parent>
+      <child>front_caster</child>
+    </joint>
+    <plugin filename="gz-sim-diff-drive-system" name="gz::sim::systems::DiffDrive">
+      <left_joint>left_wheel_joint</left_joint>
+      <right_joint>right_wheel_joint</right_joint>
+      <wheel_separation>0.15339999999999948</wheel_separation>
+      <wheel_radius>0.024895020706725057</wheel_radius>
+      <max_linear_velocity>0.15642002832642643</max_linear_velocity>
+      <min_linear_velocity>-0.15642002832642643</min_linear_velocity>
+      <max_angular_velocity>2.03937455445146</max_angular_velocity>
+      <min_angular_velocity>-2.03937455445146</min_angular_velocity>
+      <max_linear_acceleration>0.3</max_linear_acceleration>
+      <min_linear_acceleration>-0.3</min_linear_acceleration>
+      <max_angular_acceleration>5</max_angular_acceleration>
+      <min_angular_acceleration>-5</min_angular_acceleration>
+      <topic>/cmd_vel</topic>
+      <odom_topic>/odom</odom_topic>
+      <frame_id>odom</frame_id>
+      <child_frame_id>base_footprint</child_frame_id>
+      <odom_publish_frequency>100</odom_publish_frequency>
+    </plugin>
+    <plugin filename="gz-sim-odometry-publisher-system" name="gz::sim::systems::OdometryPublisher">
+      <dimensions>3</dimensions>
+      <odom_frame>odom</odom_frame>
+      <robot_base_frame>base_footprint</robot_base_frame>
+      <odom_topic>/model/meshmerize_bot/odometry</odom_topic>
+      <odom_publish_frequency>100</odom_publish_frequency>
+    </plugin>
+  </model>
+</sdf>
