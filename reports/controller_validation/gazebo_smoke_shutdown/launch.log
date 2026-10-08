@@ -1,0 +1,44 @@
+[INFO] [launch]: All log files can be found below /home/nikhil/.ros/log/2026-10-08-12-47-59-367987-tuf-a15-624658
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [624739]
+[INFO] [parameter_bridge-2]: process started with pid [624740]
+[INFO] [competition_referee.py-3]: process started with pid [624741]
+[INFO] [meshmerize_runner-4]: process started with pid [624742]
+[meshmerize_runner-4] [INFO] [1791443880.363543740] [meshmerize_mission_runner]: Ready; /meshmerize/start begins DRY. Optional simulation_autostart is disabled by default.
+[parameter_bridge-2] [INFO] [1791443880.556662773] [meshmerize_bridge]: Creating GZ->ROS Bridge: [/imu/data (gz.msgs.IMU) -> /imu/data (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791443880.559823140] [meshmerize_bridge]: Creating ROS->GZ Bridge: [/meshmerize/finish_led (std_msgs/msg/Bool) -> /meshmerize/finish_led (gz.msgs.Boolean)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791443880.560954124] [meshmerize_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791443880.562394361] [meshmerize_bridge]: Creating GZ->ROS Bridge: [/model/meshmerize_bot/odometry (gz.msgs.Odometry) -> /model/meshmerize_bot/odometry (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791443880.565062440] [meshmerize_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791443880.565971219] [meshmerize_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791443880.566556587] [meshmerize_bridge]: Creating GZ->ROS Bridge: [/meshmerize_bot/downward_camera (gz.msgs.Image) -> /meshmerize_bot/downward_camera (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791443880.640338930] [meshmerize_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[gazebo-1] libEGL warning: pci id for fd 65: 10de:25a2, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 67: 10de:25a2, driver (null)
+[gazebo-1] pci id for fd 68: 10de:25a2, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 65: 10de:25a2, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 67: 10de:25a2, driver (null)
+[gazebo-1] pci id for fd 68: 10de:25a2, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 65: 10de:25a2, driver (null)
+[gazebo-1] 
+[parameter_bridge-2] [INFO] [1791443882.346941238] [meshmerize_bridge]: Passing message from ROS std_msgs/msg/Bool to Gazebo gz.msgs.Boolean (showing msg only once per type)
+[meshmerize_runner-4] [INFO] [1791443882.347397622] [meshmerize_mission_runner]: Phase DRY_RUN; fault=NONE; nodes=1
+[meshmerize_runner-4] [INFO] [1791443888.742236103] [meshmerize_mission_runner]: Phase WAIT_ACTUAL; fault=NONE; nodes=2
+[meshmerize_runner-4] [INFO] [1791443890.002702667] [meshmerize_mission_runner]: Phase ACTUAL_RUN; fault=NONE; nodes=2
+[meshmerize_runner-4] [INFO] [1791443895.771778854] [meshmerize_mission_runner]: Phase COMPLETED; fault=NONE; nodes=2
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [meshmerize_runner-4]: sending signal 'SIGINT' to process[meshmerize_runner-4]
+[INFO] [competition_referee.py-3]: sending signal 'SIGINT' to process[competition_referee.py-3]
+[INFO] [parameter_bridge-2]: sending signal 'SIGINT' to process[parameter_bridge-2]
+[INFO] [gazebo-1]: sending signal 'SIGINT' to process[gazebo-1]
+[parameter_bridge-2] [INFO] [1791443896.444765225] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[parameter_bridge-2] [INFO] [1791443896.450876027] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [parameter_bridge-2]: process has finished cleanly [pid 624740]
+[INFO] [competition_referee.py-3]: process has finished cleanly [pid 624741]
+[INFO] [gazebo-1]: process has finished cleanly [pid 624739]
+[INFO] [launch]: process[gazebo-1] was required: shutting down launched system
+[INFO] [meshmerize_runner-4]: process has finished cleanly [pid 624742]

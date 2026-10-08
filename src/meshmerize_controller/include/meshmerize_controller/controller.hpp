@@ -21,27 +21,38 @@ struct Pose { double x = 0, y = 0, yaw = 0; };
 enum Feature : unsigned { LINE = 1, LEFT = 2, RIGHT = 4, STRAIGHT = 8, WIDE = 16 };
 struct Observation { double error = 0; unsigned flags = 0; };
 struct Command { double linear = 0, angular = 0; };
+struct ReplayDiagnostic {
+  int expected_node = -1;
+  uint8_t observed_ports = 0, expected_ports = 0, failed_checks = 0;
+  double observed_distance = 0, expected_distance = 0;
+};
 enum class Phase : int { READY_DRY, DRY, WAIT_ACTUAL, ACTUAL, COMPLETED, RESTART_WAIT, FAULT, TIMEOUT };
 enum class Motion : int { TRACK, PROBE, TURN, REACQUIRE, CLEAR, RECOVER };
 enum class Fault : int { NONE, INPUT, STALE, TURN_TIMEOUT, LINE_LOST, MAP_CAPACITY, MAP_CONFLICT, REPLAY_MISMATCH, RELOCALIZATION };
 
 struct Config {
   double kp = 2.0, ki = 0.02, kd = 0.06;
-  double dry_speed = 0.065, actual_speed = 0.085;
+  double dry_speed = 0.110, actual_speed = 0.125;
   double wheel_max = 0.15642, wheel_separation = 0.1534;
   double sensor_offset = 0.110, line_width = 0.030;
   double node_tolerance = 0.035, heading_tolerance = 0.055;
   double finish_distance = 0.075, clear_distance = 0.035;
   double turn_timeout = 5.0, loss_timeout = 1.0;
+  // Experiment controls: defaults preserve the validated CAD behaviour.
+  // Braking time must be calibrated on the rolling robot before reducing it.
+  double probe_speed_ratio = 0.65, turn_gain = 3.0;
+  double turn_maximum_rate = 1.5, turn_brake_seconds = 0.30;
   double match_limit = 330.0, actual_limit = 150.0;
   bool valid() const {
     const double values[] = {kp, ki, kd, dry_speed, actual_speed, wheel_max, wheel_separation,
       sensor_offset, line_width, node_tolerance, heading_tolerance, finish_distance,
-      clear_distance, turn_timeout, loss_timeout, match_limit, actual_limit};
+      clear_distance, turn_timeout, loss_timeout, match_limit, actual_limit,
+      probe_speed_ratio, turn_gain, turn_maximum_rate, turn_brake_seconds};
     for (double v : values) if (!std::isfinite(v) || v < 0) return false;
     return wheel_max > 0 && wheel_separation > 0 && line_width > 0 && node_tolerance > 0 &&
       sensor_offset > 0 && finish_distance > line_width && turn_timeout > 0 && loss_timeout > 0 &&
-      match_limit > 0 && actual_limit > 0;
+      match_limit > 0 && actual_limit > 0 && probe_speed_ratio > 0 && probe_speed_ratio <= 1 &&
+      turn_gain > 0 && turn_maximum_rate > 0 && turn_brake_seconds < turn_timeout;
   }
 };
 
@@ -148,11 +159,15 @@ public:
       values[i] = clamp((raw[i] - black[i]) / (white[i] - black[i]), 0, 1);
       sum += values[i]; weighted += values[i] * (1.0 - 2.0 * i / 5.0);
     }
-    if (sum > 0.4) { out.flags |= LINE; out.error = weighted / sum; }
-    bool center = values[2] > 0.60 || values[3] > 0.60;
+    const auto range = std::minmax_element(values.begin(), values.end());
+    if (sum > 0.4 && (*range.second - *range.first > 0.25 || *range.first > 0.65)) {
+      out.flags |= LINE; out.error = weighted / sum;
+    }
+    bool center = (out.flags & LINE) && (values[2] > 0.60 || values[3] > 0.60);
     if (center) out.flags |= STRAIGHT;
-    if (values[0] > 0.60 && center) out.flags |= LEFT;
-    if (values[5] > 0.60 && center) out.flags |= RIGHT;
+    const bool both_center = (out.flags & LINE) && values[2] > 0.60 && values[3] > 0.60;
+    if (values[0] > 0.60 && both_center) out.flags |= LEFT;
+    if (values[5] > 0.60 && both_center) out.flags |= RIGHT;
     bool wide = true; for (double v : values) wide = wide && v > 0.65;
     if (wide) out.flags |= WIDE;
     return out;
@@ -179,6 +194,7 @@ public:
   Phase phase = Phase::READY_DRY; Motion motion = Motion::TRACK; Fault fault = Fault::NONE;
   bool led = false, shortest_certified = false;
   int restarts = 0, current_node = -1, finish_node = -1, replay_index = 0;
+  ReplayDiagnostic replay_diagnostic{};
   double dry_elapsed = 0, actual_elapsed = 0;
   explicit Controller(Config c = {}) : config(c) { if (!c.valid()) fail(Fault::INPUT); }
   bool running() const { return phase == Phase::DRY || phase == Phase::ACTUAL; }
@@ -223,7 +239,8 @@ public:
     tick_timers(now); return true;
   }
   bool relocalize(unsigned features, Pose world_pose, double now) {
-    if (phase != Phase::RESTART_WAIT || resume_phase != Phase::DRY || !finite(world_pose)) return false;
+    tick(now);
+    if (phase != Phase::RESTART_WAIT || resume_phase != Phase::DRY || !finite(world_pose) || (features & ~31u)) return false;
     // Search all learned nodes/orientations. Ambiguous signatures leave motors
     // stopped; the operator never supplies a checkpoint ID or map coordinates.
     uint8_t relative = uint8_t(1u << 2);
@@ -252,7 +269,7 @@ public:
     tick_timers(now);
   }
   Command update(double now, Pose world_pose, Observation obs) {
-    if (!std::isfinite(now) || !finite(world_pose) || !std::isfinite(obs.error) || std::abs(obs.error) > 1.01) {
+    if (!std::isfinite(now) || !finite(world_pose) || !std::isfinite(obs.error) || std::abs(obs.error) > 1.01 || (obs.flags & ~31u)) {
       fail(Fault::INPUT); return {};
     }
     tick_timers(now);
@@ -263,28 +280,71 @@ public:
     Pose p = local(world_pose);
     const double speed = phase == Phase::ACTUAL ? config.actual_speed : config.dry_speed;
     const bool line = obs.flags & LINE;
+    const bool branch = obs.flags & (LEFT | RIGHT | WIDE);
+    // A glimpse of plain tape while the array is still sweeping across the old
+    // junction is not enough to arm its successor. Require centered tracking
+    // and aligned heading; this also covers an as-yet unmeasured outgoing edge.
+    if ((motion == Motion::TRACK || motion == Motion::CLEAR) && line && !branch &&
+        std::abs(obs.error) < 0.20 && std::abs(wrap(target_yaw - p.yaw)) < config.heading_tolerance)
+      junction_armed = true;
+    if (motion == Motion::TRACK || motion == Motion::CLEAR) {
+      // On a very short learned edge, the forward sensor can already be past
+      // the next junction after a U-turn. Arrive from our own measured map and
+      // odometry instead of requiring a junction that the sensor cannot see.
+      const Node &previous = graph.nodes[last_node];
+      const int target = previous.neighbor[outgoing];
+      if (target >= 0 && previous.length[outgoing] < config.sensor_offset + config.clear_distance + config.line_width) {
+        const Node &n = graph.nodes[target];
+        if (travel(p, {n.x, n.y, 0}) < 0.006 && travel(p, node_anchor) > 0.015) {
+          if (arrive(p, n.ports)) choose(now, p);
+          return {};
+        }
+      }
+    }
     if (motion == Motion::TURN || motion == Motion::REACQUIRE) {
       if (now - action_start > config.turn_timeout) { fail(Fault::TURN_TIMEOUT); return {}; }
+      if (now - action_start < config.turn_brake_seconds) return {};
       const double angle = wrap(target_yaw - p.yaw);
-      if (std::abs(angle) > config.heading_tolerance) return limited(0, clamp(3.0 * angle, -1.5, 1.5));
+      if (std::abs(angle) > config.heading_tolerance)
+        return limited(0, clamp(config.turn_gain * angle, -config.turn_maximum_rate, config.turn_maximum_rate));
       motion = Motion::REACQUIRE;
       if (line && !(obs.flags & WIDE) && std::abs(obs.error) < 0.55) {
         motion = Motion::CLEAR; anchor = p; reset_pid();
       } else return limited(0, clamp(2.0 * angle + (obs.error >= 0 ? 0.15 : -0.15), -0.3, 0.3));
     }
     if (motion == Motion::CLEAR) {
+      // A short edge can put the next junction under the forward sensor before
+      // the axle travels clear_distance. Arm only after seeing ordinary tape;
+      // this rejects the old junction without blindly skipping the next one.
+      const Node &previous = graph.nodes[last_node];
+      // A rendered/physical sensor can briefly see the old junction again
+      // during line reacquisition. On a known long edge its successor cannot
+      // yet be under the forward array. Keep clearing; short edges retain
+      // immediate detection because their next junction really can be nearby.
+      const bool known_long_edge = previous.neighbor[outgoing] >= 0 &&
+          previous.length[outgoing] > config.sensor_offset + config.clear_distance + config.line_width;
+      const bool clearing_old_junction = known_long_edge && travel(p, anchor) < config.clear_distance;
+      if (branch && junction_armed && !clearing_old_junction) { begin_probe(now, p, obs, false); return {}; }
       if (travel(p, anchor) < config.clear_distance) return line ? follow(obs.error, dt, speed * 0.75) : limited(speed * 0.5, 3.0 * wrap(target_yaw - p.yaw));
       motion = Motion::TRACK; reset_pid();
     }
     if (motion == Motion::PROBE) {
+      // At a dead end leave room for the swept wheel/support envelope during
+      // the pivot. Going to the tape endpoint can drop a wheel off the board.
+      // Terminal-node positions are consequently conservative.
+      const double probe_distance = dead_probe ? std::max(0.0, config.sensor_offset - config.wheel_separation / 2 - config.line_width)
+                                              : config.sensor_offset + config.line_width / 2;
+      if (now - action_start > 2 + 2 * probe_distance / std::max(speed * config.probe_speed_ratio, 0.001)) {
+        fail(Fault::LINE_LOST); return {}; // encoder/drive stall or invalid landmark
+      }
       if (obs.flags & LEFT) seen_left = true;
       if (obs.flags & RIGHT) seen_right = true;
       if (obs.flags & WIDE) { if (!white_tracking) { white_anchor = p; white_tracking = true; } }
       else white_tracking = false;
       if (white_tracking && travel(p, white_anchor) >= config.finish_distance &&
           travel(p, anchor) >= config.sensor_offset + config.line_width / 2) { finish(now, p); return {}; }
-      if (travel(p, anchor) < config.sensor_offset + config.line_width / 2) {
-        return limited(speed * 0.65, 3.0 * wrap(heading * PI / 2 - p.yaw));
+      if (travel(p, anchor) < probe_distance) {
+        return limited(speed * config.probe_speed_ratio, 3.0 * wrap(heading * PI / 2 - p.yaw));
       }
       uint8_t ports = uint8_t(1u << opposite(heading));
       if (seen_left) ports |= uint8_t(1u << ((heading + 1) % 4));
@@ -298,8 +358,8 @@ public:
       else if (now - action_start > config.loss_timeout) { fail(Fault::LINE_LOST); return {}; }
       else return limited(0, last_error >= 0 ? 0.35 : -0.35);
     }
-    if ((obs.flags & (LEFT | RIGHT | WIDE)) && travel(p, node_anchor) > config.clear_distance) {
-      begin_probe(now, p, obs, false); return limited(speed * 0.65, 0);
+    if (branch && junction_armed) {
+      begin_probe(now, p, obs, false); return limited(speed * config.probe_speed_ratio, 0);
     }
     if (!line) {
       if (lost_since < 0) lost_since = now;
@@ -320,7 +380,14 @@ public:
     // temporary. This format is local to one compiler/target, not a wire format.
     std::memset(static_cast<void*>(&out), 0, sizeof(out));
     out.magic = 0x4d5a3032; out.version = 2; out.bytes = sizeof(Snapshot);
-    out.graph = graph; out.route = route; out.finish_node = finish_node;
+    out.graph.count = graph.count;
+    for (int i = 0; i < graph.count; ++i) {
+      const Node &source = graph.nodes[i]; Node &dest = out.graph.nodes[i];
+      dest.x = source.x; dest.y = source.y; dest.ports = source.ports;
+      dest.neighbor = source.neighbor; dest.length = source.length; dest.traversals = source.traversals;
+    }
+    out.route.nodes = route.nodes; out.route.count = route.count; out.route.distance = route.distance;
+    out.finish_node = finish_node;
     out.crc = crc32(&out, offsetof(Snapshot, crc));
   }
   bool restore_route(const Snapshot &s) {
@@ -338,22 +405,34 @@ public:
             s.graph.nodes[v].neighbor[opposite(d)] != i || s.graph.nodes[v].length[opposite(d)] != n.length[d]) return false;
       }
     }
-    for (int i = 0; i < s.route.count; ++i) if (s.route.nodes[i] < 0 || s.route.nodes[i] >= s.graph.count ||
-      (i && s.graph.direction_to(s.route.nodes[i - 1], s.route.nodes[i]) < 0)) return false;
+    double route_length = 0;
+    for (int i = 0; i < s.route.count; ++i) {
+      if (s.route.nodes[i] < 0 || s.route.nodes[i] >= s.graph.count) return false;
+      if (i) {
+        int d = s.graph.direction_to(s.route.nodes[i - 1], s.route.nodes[i]);
+        if (d < 0) return false;
+        route_length += s.graph.nodes[s.route.nodes[i - 1]].length[d];
+      }
+    }
     if (s.route.nodes[0] != 0 || s.route.nodes[s.route.count - 1] != s.finish_node) return false;
     Route verified = s.graph.shortest(0, s.finish_node);
-    if (!std::isfinite(s.route.distance) || std::abs(verified.distance - s.route.distance) > 1e-8) return false;
+    if (!std::isfinite(s.route.distance) || std::abs(verified.distance - s.route.distance) > 1e-8 ||
+        std::abs(route_length - s.route.distance) > 1e-8) return false;
     graph = s.graph; route = s.route; finish_node = s.finish_node;
     // Loading a saved route never resurrects a match clock after power loss.
     // Rehearsal/offline import is explicit; the competition adapter disallows it.
     phase = Phase::WAIT_ACTUAL; shortest_certified = graph.fully_explored(); return true;
   }
-  double match_elapsed(double now) const { return has_match ? std::max(0.0, now - match_start) : 0; }
+  double match_elapsed(double now) const {
+    // Logging and shutdown after completion must not inflate the match time.
+    const double end = phase == Phase::COMPLETED ? phase_start + actual_elapsed : now;
+    return has_match ? std::max(0.0, end - match_start) : 0;
+  }
 private:
   Pose origin{}, anchor{}, white_anchor{}, node_anchor{};
   double match_start = 0, phase_start = 0, last_update = 0, action_start = 0, lost_since = -1;
   double target_yaw = 0, integral = 0, last_error = 0, derivative = 0;
-  bool seen_left = false, seen_right = false, dead_probe = false, white_tracking = false, has_match = false;
+  bool seen_left = false, seen_right = false, dead_probe = false, white_tracking = false, has_match = false, junction_armed = false;
   int heading = 0, outgoing = 0, last_node = -1;
   Phase resume_phase = Phase::DRY, last_running_phase = Phase::DRY;
   static bool finite(Pose p) { return std::isfinite(p.x) && std::isfinite(p.y) && std::isfinite(p.yaw); }
@@ -361,8 +440,10 @@ private:
   void fail(Fault f) { fault = f; if (running()) last_running_phase = phase; phase = Phase::FAULT; }
   void reset_pid() { integral = last_error = derivative = 0; }
   void reset_motion(double now, Pose p) {
+    replay_diagnostic = {};
     has_match = true; motion = Motion::TRACK; last_update = action_start = now;
     node_anchor = anchor = p; lost_since = -1; white_tracking = false;
+    junction_armed = false;
     target_yaw = heading * PI / 2; reset_pid();
   }
   void tick_timers(double now) {
@@ -391,10 +472,36 @@ private:
   }
   void begin_probe(double now, Pose p, Observation obs, bool dead) {
     motion = Motion::PROBE; action_start = now; anchor = p; heading = cardinal(p.yaw);
+    junction_armed = false;
     seen_left = obs.flags & LEFT; seen_right = obs.flags & RIGHT; dead_probe = dead;
     white_tracking = obs.flags & WIDE; white_anchor = p; reset_pid();
   }
-  bool arrive(Pose p, uint8_t ports) {
+  bool arrive(Pose& p, uint8_t ports) {
+    if (phase == Phase::ACTUAL) {
+      // Replay localizes from the next learned junction's exit signature and
+      // edge distance. Do not invent new nodes from accumulated encoder drift.
+      const int next = replay_index + 1;
+      if (next >= route.count) { fail(Fault::REPLAY_MISMATCH); return false; }
+      const int expected = route.nodes[next];
+      const Node &node = graph.nodes[expected];
+      const double length = graph.nodes[last_node].length[outgoing];
+      replay_diagnostic = {expected, ports, node.ports, 0, travel(p, node_anchor), length};
+      if (graph.nodes[last_node].neighbor[outgoing] != expected) replay_diagnostic.failed_checks |= 1;
+      if (ports != node.ports) replay_diagnostic.failed_checks |= 2;
+      if (std::abs(replay_diagnostic.observed_distance - length) > config.node_tolerance + 0.10 * length)
+        replay_diagnostic.failed_checks |= 4;
+      if (replay_diagnostic.failed_checks) {
+        fail(Fault::REPLAY_MISMATCH); return false;
+      }
+      // Correct translational odometry at a matched landmark; IMU heading is
+      // unchanged. This uses only our learned map and current onboard inputs.
+      const double dx = p.x - node.x, dy = p.y - node.y;
+      origin.x += std::cos(origin.yaw) * dx - std::sin(origin.yaw) * dy;
+      origin.y += std::sin(origin.yaw) * dx + std::cos(origin.yaw) * dy;
+      p.x = node.x; p.y = node.y;
+      current_node = last_node = expected; node_anchor = p;
+      return true;
+    }
     int node = graph.observe(p.x, p.y, ports, config.node_tolerance);
     if (node < 0) { fail(node == -3 ? Fault::MAP_CAPACITY : Fault::MAP_CONFLICT); return false; }
     if (last_node >= 0 && node != last_node && !graph.connect(last_node, outgoing, node,
@@ -424,6 +531,7 @@ private:
     }
     if (direction < 0) { fail(Fault::REPLAY_MISMATCH); return; }
     outgoing = direction; target_yaw = direction * PI / 2;
+    junction_armed = false;
     action_start = now; anchor = p; reset_pid();
     motion = std::abs(wrap(target_yaw - p.yaw)) < config.heading_tolerance ? Motion::CLEAR : Motion::TURN;
   }
@@ -435,9 +543,10 @@ private:
       shortest_certified = graph.fully_explored(); dry_elapsed = now - phase_start;
       phase = Phase::WAIT_ACTUAL; led = true;
     } else {
-      if (replay_index + 1 != route.count - 1 || travel(p, {graph.nodes[finish_node].x, graph.nodes[finish_node].y, 0}) > config.node_tolerance * 2) {
+      if (replay_index + 1 != route.count - 1 || !arrive(p, uint8_t(1u << opposite(heading)))) {
         fail(Fault::REPLAY_MISMATCH); return;
       }
+      ++replay_index;
       actual_elapsed = now - phase_start; phase = Phase::COMPLETED; led = true;
     }
   }

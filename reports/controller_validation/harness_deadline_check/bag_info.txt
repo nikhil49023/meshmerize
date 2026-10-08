@@ -1,0 +1,20 @@
+
+Files:             bag_0.mcap
+Bag size:          156.4 KiB
+Storage id:        mcap
+ROS Distro:        jazzy
+Duration:          1.995000000s
+Start:             Jan  1 1970 05:30:00.008000000 (0.008000000)
+End:               Jan  1 1970 05:30:02.003000000 (2.003000000)
+Messages:          2858
+Topic information: Topic: /clock | Type: rosgraph_msgs/msg/Clock | Count: 1984 | Serialization Format: cdr
+                   Topic: /cmd_vel | Type: geometry_msgs/msg/Twist | Count: 110 | Serialization Format: cdr
+                   Topic: /imu/data | Type: sensor_msgs/msg/Imu | Count: 200 | Serialization Format: cdr
+                   Topic: /meshmerize/finish_led | Type: std_msgs/msg/Bool | Count: 77 | Serialization Format: cdr
+                   Topic: /meshmerize/reflectance | Type: std_msgs/msg/Float32MultiArray | Count: 75 | Serialization Format: cdr
+                   Topic: /meshmerize/score | Type: std_msgs/msg/String | Count: 4 | Serialization Format: cdr
+                   Topic: /meshmerize/status | Type: std_msgs/msg/String | Count: 8 | Serialization Format: cdr
+                   Topic: /model/meshmerize_bot/odometry | Type: nav_msgs/msg/Odometry | Count: 200 | Serialization Format: cdr
+                   Topic: /odom | Type: nav_msgs/msg/Odometry | Count: 200 | Serialization Format: cdr
+Service:           0
+Service information: 

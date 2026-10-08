@@ -1,0 +1,23 @@
+meshmerize_mission_runner:
+  ros__parameters:
+    # CAD wheel dimensions; 60 rpm and gains need physical calibration.
+    pid_kp: 2.0
+    pid_ki: 0.02
+    pid_kd: 0.06
+    nominal_speed: 0.110
+    actual_run_nominal_speed: 0.125
+    wheel_maximum_speed: 0.15642
+    wheel_separation: 0.1534
+    sensor_offset: 0.110
+    line_width: 0.030
+    node_tolerance: 0.035
+    finish_confirm_distance: 0.075
+    junction_clear_distance: 0.035
+    sensor_count: 6
+    sensor_span_px: 132
+    camera_black_level: 15.0
+    camera_white_level: 190.0
+    sensor_timeout_s: 0.5
+    use_imu: true
+    control_rate_hz: 50.0
+    simulation_autostart: false

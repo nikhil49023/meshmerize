@@ -1,0 +1,75 @@
+Starting >>> meshmerize_controller
+--- output: meshmerize_controller
+[ 50%] Building CXX object CMakeFiles/meshmerize_control.dir/src/controller_api.cpp.o
+[ 50%] Building CXX object CMakeFiles/controller_test.dir/test/controller_test.cpp.o
+[ 75%] Linking CXX shared library libmeshmerize_control.so
+[ 75%] Built target meshmerize_control
+[100%] Linking CXX executable controller_test
+[100%] Built target controller_test
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /mnt/faststorage/MAZE/install/meshmerize_controller/lib/libmeshmerize_control.so
+-- Up-to-date symlink: /mnt/faststorage/MAZE/install/meshmerize_controller/include/meshmerize_controller/controller.hpp
+-- Up-to-date symlink: /mnt/faststorage/MAZE/install/meshmerize_controller/share/meshmerize_controller/environment/library_path.sh
+-- Up-to-date symlink: /mnt/faststorage/MAZE/install/meshmerize_controller/share/meshmerize_controller/environment/library_path.dsv
+-- Up-to-date symlink: /mnt/faststorage/MAZE/install/meshmerize_controller/share/ament_index/resource_index/package_run_dependencies/meshmerize_controller
+-- Up-to-date symlink: /mnt/faststorage/MAZE/install/meshmerize_controller/share/ament_index/resource_index/parent_prefix_path/meshmerize_controller
+-- Up-to-date symlink: /mnt/faststorage/MAZE/install/meshmerize_controller/share/meshmerize_controller/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /mnt/faststorage/MAZE/install/meshmerize_controller/share/meshmerize_controller/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /mnt/faststorage/MAZE/install/meshmerize_controller/share/meshmerize_controller/environment/path.sh
+-- Up-to-date symlink: /mnt/faststorage/MAZE/install/meshmerize_controller/share/meshmerize_controller/environment/path.dsv
+-- Up-to-date symlink: /mnt/faststorage/MAZE/install/meshmerize_controller/share/meshmerize_controller/local_setup.bash
+-- Up-to-date symlink: /mnt/faststorage/MAZE/install/meshmerize_controller/share/meshmerize_controller/local_setup.sh
+-- Up-to-date symlink: /mnt/faststorage/MAZE/install/meshmerize_controller/share/meshmerize_controller/local_setup.zsh
+-- Up-to-date symlink: /mnt/faststorage/MAZE/install/meshmerize_controller/share/meshmerize_controller/local_setup.dsv
+-- Symlinking: /mnt/faststorage/MAZE/install/meshmerize_controller/share/meshmerize_controller/package.dsv
+-- Up-to-date symlink: /mnt/faststorage/MAZE/install/meshmerize_controller/share/ament_index/resource_index/packages/meshmerize_controller
+-- Up-to-date symlink: /mnt/faststorage/MAZE/install/meshmerize_controller/share/meshmerize_controller/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Up-to-date symlink: /mnt/faststorage/MAZE/install/meshmerize_controller/share/meshmerize_controller/cmake/ament_cmake_export_libraries-extras.cmake
+-- Up-to-date symlink: /mnt/faststorage/MAZE/install/meshmerize_controller/share/meshmerize_controller/cmake/meshmerize_controllerConfig.cmake
+-- Up-to-date symlink: /mnt/faststorage/MAZE/install/meshmerize_controller/share/meshmerize_controller/cmake/meshmerize_controllerConfig-version.cmake
+-- Up-to-date symlink: /mnt/faststorage/MAZE/install/meshmerize_controller/share/meshmerize_controller/package.xml
+---
+Finished <<< meshmerize_controller [0.65s]
+Starting >>> meshmerize_core
+/home/nikhil/.local/lib/python3.12/site-packages/setuptools/_distutils/dist.py:287: UserWarning: Unknown distribution option: 'tests_require'
+  warnings.warn(msg)
+--- output: meshmerize_core
+/home/nikhil/.local/lib/python3.12/site-packages/setuptools/_distutils/dist.py:287: UserWarning: Unknown distribution option: 'tests_require'
+  warnings.warn(msg)
+running egg_info
+writing ../../build/meshmerize_core/meshmerize_core.egg-info/PKG-INFO
+writing dependency_links to ../../build/meshmerize_core/meshmerize_core.egg-info/dependency_links.txt
+writing entry points to ../../build/meshmerize_core/meshmerize_core.egg-info/entry_points.txt
+writing requirements to ../../build/meshmerize_core/meshmerize_core.egg-info/requires.txt
+writing top-level names to ../../build/meshmerize_core/meshmerize_core.egg-info/top_level.txt
+reading manifest file '../../build/meshmerize_core/meshmerize_core.egg-info/SOURCES.txt'
+writing manifest file '../../build/meshmerize_core/meshmerize_core.egg-info/SOURCES.txt'
+running build
+running build_py
+copying meshmerize_core/meshmerize_runner.py -> /mnt/faststorage/MAZE/build/meshmerize_core/build/lib/meshmerize_core
+copying meshmerize_core/qtr_emulator.py -> /mnt/faststorage/MAZE/build/meshmerize_core/build/lib/meshmerize_core
+copying meshmerize_core/__init__.py -> /mnt/faststorage/MAZE/build/meshmerize_core/build/lib/meshmerize_core
+copying meshmerize_core/native_controller.py -> /mnt/faststorage/MAZE/build/meshmerize_core/build/lib/meshmerize_core
+running install
+running install_lib
+copying /mnt/faststorage/MAZE/build/meshmerize_core/build/lib/meshmerize_core/native_controller.py -> /mnt/faststorage/MAZE/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core
+byte-compiling /mnt/faststorage/MAZE/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core/native_controller.py to native_controller.cpython-312.pyc
+running install_data
+copying resource/meshmerize_core -> /mnt/faststorage/MAZE/install/meshmerize_core/share/ament_index/resource_index/packages
+copying package.xml -> /mnt/faststorage/MAZE/install/meshmerize_core/share/meshmerize_core
+running install_egg_info
+removing '/mnt/faststorage/MAZE/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core-0.1.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/meshmerize_core/meshmerize_core.egg-info to /mnt/faststorage/MAZE/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core-0.1.0-py3.12.egg-info
+running install_scripts
+Installing meshmerize_runner script to /mnt/faststorage/MAZE/install/meshmerize_core/lib/meshmerize_core
+writing list of installed files to '/mnt/faststorage/MAZE/build/meshmerize_core/install.log'
+---
+--- stderr: meshmerize_core
+/home/nikhil/.local/lib/python3.12/site-packages/setuptools/_distutils/dist.py:287: UserWarning: Unknown distribution option: 'tests_require'
+  warnings.warn(msg)
+---
+Finished <<< meshmerize_core [1.83s]
+
+Summary: 2 packages finished [2.62s]
+  1 package had stderr output: meshmerize_core

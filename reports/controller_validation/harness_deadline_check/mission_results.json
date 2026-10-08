@@ -1,0 +1,312 @@
+{
+  "status": "fail",
+  "stop_reason": "simulation deadline",
+  "output_dir": "/mnt/faststorage/MAZE/reports/controller_validation/harness_deadline_check",
+  "input_files": {
+    "world.sdf": {
+      "source": "/mnt/faststorage/MAZE/src/meshmerize_simulation/worlds/smoke_world.sdf",
+      "sha256": "935e0e6586021cadc780f3f3980076dbe02aa5a7ec1b90ff9ae3fdd8fe4085d6"
+    },
+    "layout.json": {
+      "source": "/mnt/faststorage/MAZE/src/meshmerize_simulation/config/smoke_layout.json",
+      "sha256": "7356b146f8495ae4355b8ff19d7878059183f8c46338eac53fd72a42e1691894"
+    },
+    "mission.yaml": {
+      "source": "/mnt/faststorage/MAZE/src/meshmerize_bringup/config/mission.yaml",
+      "sha256": "2104ccdc5ce1171a649037d6151b60d3247d990a16e466f8f8e1953714e99045"
+    },
+    "model.sdf": {
+      "source": "/mnt/faststorage/MAZE/src/meshmerize_description/models/meshmerize_bot/model.sdf",
+      "sha256": "2b8066f525b53fd6ee072013d730b46eaa262927f8ecb3483116dc96fe0561f9"
+    },
+    "cad_manifest.json": {
+      "source": "/mnt/faststorage/MAZE/src/meshmerize_description/models/meshmerize_bot/cad_manifest.json",
+      "sha256": "43827f5162a784b84033749d5cbd7d5feb3bf1d05a3f3929675a40ea634908a2"
+    },
+    "hardware_config.hpp": {
+      "source": "/mnt/faststorage/MAZE/src/meshmerize_firmware/include/hardware_config.hpp",
+      "sha256": "1ec56aa0171f3ebdf58f06ad0982d6389881bc936c84ee80bbde6472a04cce42"
+    },
+    "libmeshmerize_control.so": {
+      "source": "/mnt/faststorage/MAZE/install/meshmerize_controller/lib/libmeshmerize_control.so",
+      "sha256": "68fd3cbaf551e9b6dafd9e257fc9278c7d87b8d1f7a6b1058c715c7112c92a76"
+    }
+  },
+  "configuration": {
+    "utc_start": "2026-10-08T10:22:04.653418+00:00",
+    "launch_command": [
+      "ros2",
+      "launch",
+      "meshmerize_bringup",
+      "meshmerize.launch.py",
+      "simulation_autostart:=false",
+      "referee:=true",
+      "use_sim_time:=true",
+      "world:=/mnt/faststorage/MAZE/src/meshmerize_simulation/worlds/smoke_world.sdf",
+      "referee_layout:=/mnt/faststorage/MAZE/src/meshmerize_simulation/config/smoke_layout.json",
+      "params_file:=/mnt/faststorage/MAZE/src/meshmerize_bringup/config/mission.yaml",
+      "session_directory:=/mnt/faststorage/MAZE/reports/controller_validation/harness_deadline_check/session",
+      "gz_args:=-r -s --headless-rendering -v 1"
+    ],
+    "ros_domain_id": "61",
+    "gz_partition": "meshmerize-match-173f8b7bf82a48bc8e0019514eb2cecf",
+    "gui": false,
+    "bag_enabled": true,
+    "bag_images": false,
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "prototype_level": "software in loop with CAD/contact and sensor simulation; ESP32 electronics not emulated"
+  },
+  "checks": {
+    "dry_start_accepted": true,
+    "dry_finish_observed": false,
+    "handler_replaced_at_start": false,
+    "actual_start_accepted": false,
+    "both_phases_completed": false,
+    "zero_final_command": false,
+    "finish_led_on": false,
+    "ground_truth_inside_finish": false,
+    "within_match_budget": true,
+    "within_actual_budget": false,
+    "wheel_commands_within_limit": true,
+    "independent_referee_observed_finish": false,
+    "saved_route_exists": false,
+    "clean_shutdown": true
+  },
+  "final": {
+    "linear": 0.11,
+    "angular": 0.0,
+    "phase": "DRY_RUN",
+    "motion": "TRACK",
+    "fault": "NONE",
+    "led": false,
+    "nodes": 1,
+    "current_node": 0,
+    "replay_index": 0,
+    "route_distance": 0.0,
+    "shortest_certified": false,
+    "dry_elapsed": 0.978,
+    "actual_elapsed": 0.0,
+    "restarts": 0,
+    "match_elapsed": 0.978,
+    "pose": [
+      0.08416950778187168,
+      -5.543951372733735e-15,
+      -2.1947621934502194e-12
+    ],
+    "pose_frame": "fused_sensor_odometry",
+    "sensor_error": 0.0,
+    "sensor_flags": 9
+  },
+  "score": {
+    "kind": "simulation estimate",
+    "phase": "DRY_RUN",
+    "A": 0,
+    "B": 0,
+    "C": 0,
+    "S": 0,
+    "L": 0,
+    "T": 0,
+    "P": 0.0,
+    "total": 0.0,
+    "checkpoints": [],
+    "dry_time": null,
+    "actual_time": null,
+    "oracle_distance": 0.6,
+    "actual_distance": 0.0,
+    "shortest_verified_from_ground_truth": false,
+    "restarts": 0,
+    "geometry_source": "Straight two-phase simulator smoke fixture; not a competition arena."
+  },
+  "truth": [
+    -0.4128986877074082,
+    -1.3577372090336186e-14,
+    1.2282066013044601e-06,
+    -2.512108174333176e-12
+  ],
+  "events": [
+    {
+      "time": 0.492,
+      "truth": [
+        -0.4992669802653133,
+        1.2276250095633271e-17,
+        1.1138847999109247e-06,
+        5.224280085197094e-16
+      ],
+      "linear": 0.0,
+      "angular": 0.0,
+      "phase": "READY_DRY",
+      "motion": "TRACK",
+      "fault": "NONE",
+      "led": false,
+      "nodes": 0,
+      "current_node": -1,
+      "replay_index": 0,
+      "route_distance": 0.0,
+      "shortest_certified": false,
+      "dry_elapsed": 0.0,
+      "actual_elapsed": 0.0,
+      "restarts": 0,
+      "match_elapsed": 0.0,
+      "pose": null,
+      "pose_frame": "fused_sensor_odometry",
+      "sensor_error": null,
+      "sensor_flags": 0
+    },
+    {
+      "time": 1.101,
+      "truth": [
+        -0.4983426818465922,
+        1.5040034369161677e-17,
+        1.2278136963181363e-06,
+        2.9592203905113616e-15
+      ],
+      "linear": 0.11,
+      "angular": 0.0,
+      "phase": "DRY_RUN",
+      "motion": "TRACK",
+      "fault": "NONE",
+      "led": false,
+      "nodes": 1,
+      "current_node": 0,
+      "replay_index": 0,
+      "route_distance": 0.0,
+      "shortest_certified": false,
+      "dry_elapsed": 0.09800000000000009,
+      "actual_elapsed": 0.0,
+      "restarts": 0,
+      "match_elapsed": 0.09800000000000009,
+      "pose": [
+        0.0007050077747519032,
+        8.433494467642575e-19,
+        1.8739654280067662e-15
+      ],
+      "pose_frame": "fused_sensor_odometry",
+      "sensor_error": 0.0,
+      "sensor_flags": 9
+    }
+  ],
+  "camera_frames": 100,
+  "truth_inside_finish": false,
+  "led_topic_observed_on": false,
+  "replacement_by_external_fixture": false,
+  "lifecycle": {
+    "ready_sim_s": 1.0,
+    "dry_start_accepted": true
+  },
+  "measurements": {
+    "topic_statistics": {
+      "/clock": {
+        "messages": 1981,
+        "first_sim_s": 0.008,
+        "last_sim_s": 1.999,
+        "observed_hz": 994.4751381215469,
+        "maximum_gap_sim_s": 0.0050000000000001155,
+        "p95_gap_sim_s": 0.0020000000000000018
+      },
+      "/odom": {
+        "messages": 199,
+        "first_sim_s": 0.01,
+        "last_sim_s": 1.99,
+        "observed_hz": 100.0,
+        "maximum_gap_sim_s": 0.01200000000000001,
+        "p95_gap_sim_s": 0.01100000000000012
+      },
+      "/imu/data": {
+        "messages": 199,
+        "first_sim_s": 0.01,
+        "last_sim_s": 1.99,
+        "observed_hz": 100.0,
+        "maximum_gap_sim_s": 0.013000000000000123,
+        "p95_gap_sim_s": 0.01100000000000012
+      },
+      "/model/meshmerize_bot/odometry": {
+        "messages": 199,
+        "first_sim_s": 0.01,
+        "last_sim_s": 1.99,
+        "observed_hz": 100.0,
+        "maximum_gap_sim_s": 0.013000000000000012,
+        "p95_gap_sim_s": 0.01100000000000012
+      },
+      "/meshmerize_bot/downward_camera": {
+        "messages": 100,
+        "first_sim_s": 0.0,
+        "last_sim_s": 1.984,
+        "observed_hz": 49.899193548387096,
+        "maximum_gap_sim_s": 0.030000000000000027,
+        "p95_gap_sim_s": 0.026
+      },
+      "/cmd_vel": {
+        "messages": 111,
+        "first_sim_s": 0.0,
+        "last_sim_s": 1.981,
+        "observed_hz": 55.527511357900046,
+        "maximum_gap_sim_s": 0.1,
+        "p95_gap_sim_s": 0.02400000000000002
+      },
+      "/meshmerize/reflectance": {
+        "messages": 75,
+        "first_sim_s": 0.507,
+        "last_sim_s": 1.985,
+        "observed_hz": 50.06765899864681,
+        "maximum_gap_sim_s": 0.030000000000000027,
+        "p95_gap_sim_s": 0.026000000000000023
+      },
+      "/meshmerize/status": {
+        "messages": 8,
+        "first_sim_s": 0.492,
+        "last_sim_s": 1.981,
+        "observed_hz": 4.701141705842847,
+        "maximum_gap_sim_s": 0.22100000000000009,
+        "p95_gap_sim_s": 0.22100000000000009
+      },
+      "/meshmerize/score": {
+        "messages": 3,
+        "first_sim_s": 0.5,
+        "last_sim_s": 1.502,
+        "observed_hz": 1.996007984031936,
+        "maximum_gap_sim_s": 0.502,
+        "p95_gap_sim_s": 0.502
+      },
+      "/meshmerize/finish_led": {
+        "messages": 76,
+        "first_sim_s": 0.492,
+        "last_sim_s": 1.981,
+        "observed_hz": 50.36937541974479,
+        "maximum_gap_sim_s": 0.02400000000000002,
+        "p95_gap_sim_s": 0.02299999999999991
+      }
+    },
+    "peak_commanded_wheel_speed_m_s": 0.11,
+    "wheel_speed_limit_m_s": 0.15642,
+    "peak_measured_truth_speed_m_s": 55.545863538390414,
+    "ground_height_range_m": [
+      -7.203264663982467e-06,
+      0.00013941311587902308
+    ],
+    "driven_distance_by_phase_m": {
+      "DRY_RUN": 0.08629349434250855,
+      "ACTUAL_RUN": 0.0
+    },
+    "bag_message_counts": {
+      "/clock": 1984,
+      "/odom": 200,
+      "/imu/data": 200,
+      "/model/meshmerize_bot/odometry": 200,
+      "/cmd_vel": 110,
+      "/meshmerize/reflectance": 75,
+      "/meshmerize/status": 8,
+      "/meshmerize/score": 4,
+      "/meshmerize/finish_led": 77
+    }
+  },
+  "shutdown": {
+    "launch_returncode": 0,
+    "signals": [
+      "SIGINT"
+    ],
+    "remaining_pids": []
+  },
+  "wall_seconds": 6.6163407519998145,
+  "simulated_seconds": 2.0,
+  "real_time_factor": 0.3022818919045988
+}

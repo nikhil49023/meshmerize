@@ -1,0 +1,45 @@
+[INFO] [launch]: All log files can be found below /mnt/faststorage/MAZE/reports/tonight/gazebo-baseline-final/ros_logs/2026-10-08-20-07-01-626199-tuf-a15-199583
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [199587]
+[INFO] [parameter_bridge-2]: process started with pid [199588]
+[INFO] [competition_referee.py-3]: process started with pid [199589]
+[INFO] [meshmerize_runner-4]: process started with pid [199590]
+[meshmerize_runner-4] [INFO] [1791470222.485968329] [meshmerize_mission_runner]: Ready; /meshmerize/start begins DRY. Optional simulation_autostart is disabled by default.
+[parameter_bridge-2] [INFO] [1791470222.781157818] [meshmerize_bridge]: Creating GZ->ROS Bridge: [/imu/data (gz.msgs.IMU) -> /imu/data (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791470222.784071534] [meshmerize_bridge]: Creating ROS->GZ Bridge: [/meshmerize/finish_led (std_msgs/msg/Bool) -> /meshmerize/finish_led (gz.msgs.Boolean)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791470222.784894109] [meshmerize_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791470222.785891811] [meshmerize_bridge]: Creating GZ->ROS Bridge: [/model/meshmerize_bot/odometry (gz.msgs.Odometry) -> /model/meshmerize_bot/odometry (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791470222.787450936] [meshmerize_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791470222.788233782] [meshmerize_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791470222.788708878] [meshmerize_bridge]: Creating GZ->ROS Bridge: [/meshmerize_bot/downward_camera (gz.msgs.Image) -> /meshmerize_bot/downward_camera (sensor_msgs/msg/Image)] (Lazy 0)
+[gazebo-1] libEGL warning: pci id for fd 61: 10de:25a2, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 63: 10de:25a2, driver (null)
+[gazebo-1] pci id for fd 64: 10de:25a2, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 61: 10de:25a2, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 63: 10de:25a2, driver (null)
+[gazebo-1] pci id for fd 64: 10de:25a2, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 61: 10de:25a2, driver (null)
+[gazebo-1] 
+[meshmerize_runner-4] [INFO] [1791470225.710712681] [meshmerize_mission_runner]: Phase READY_DRY; fault=NONE; nodes=0
+[parameter_bridge-2] [INFO] [1791470225.711795609] [meshmerize_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[parameter_bridge-2] [INFO] [1791470225.711896748] [meshmerize_bridge]: Passing message from ROS std_msgs/msg/Bool to Gazebo gz.msgs.Boolean (showing msg only once per type)
+[meshmerize_runner-4] [INFO] [1791470225.866512274] [meshmerize_mission_runner]: Phase DRY_RUN; fault=NONE; nodes=1
+[meshmerize_runner-4] [INFO] [1791470408.069334502] [meshmerize_mission_runner]: Phase WAIT_ACTUAL; fault=NONE; nodes=28
+[meshmerize_runner-4] [INFO] [1791470409.328695165] [meshmerize_mission_runner]: Phase ACTUAL_RUN; fault=NONE; nodes=28
+[meshmerize_runner-4] [INFO] [1791470508.302197260] [meshmerize_mission_runner]: Phase COMPLETED; fault=NONE; nodes=28
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [meshmerize_runner-4]: sending signal 'SIGINT' to process[meshmerize_runner-4]
+[INFO] [competition_referee.py-3]: sending signal 'SIGINT' to process[competition_referee.py-3]
+[INFO] [parameter_bridge-2]: sending signal 'SIGINT' to process[parameter_bridge-2]
+[INFO] [gazebo-1]: sending signal 'SIGINT' to process[gazebo-1]
+[parameter_bridge-2] [INFO] [1791470509.441634231] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[parameter_bridge-2] [INFO] [1791470509.445028305] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [parameter_bridge-2]: process has finished cleanly [pid 199588]
+[INFO] [competition_referee.py-3]: process has finished cleanly [pid 199589]
+[INFO] [meshmerize_runner-4]: process has finished cleanly [pid 199590]
+[INFO] [gazebo-1]: process has finished cleanly [pid 199587]
+[INFO] [launch]: process[gazebo-1] was required: shutting down launched system

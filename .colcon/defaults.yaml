@@ -1,8 +1,12 @@
 # scripts/build_workspace.sh selects this through COLCON_DEFAULTS_FILE.
 build:
   symlink-install: true
+  # Jazzy on Ubuntu 24.04 uses the distro Python, not pyenv's newer interpreter.
+  cmake-args:
+    - -DPython3_EXECUTABLE=/usr/bin/python3
   event-handlers:
     - console_cohesion+
 test:
+  python-testing: pytest
   event-handlers:
     - console_cohesion+

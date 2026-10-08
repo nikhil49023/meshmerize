@@ -1,0 +1,6 @@
+[INFO] [1791469924.376511924] [meshmerize_mission_runner]: Ready; /meshmerize/start begins DRY. Optional simulation_autostart is disabled by default.
+[INFO] [1791469927.272451490] [meshmerize_mission_runner]: Phase READY_DRY; fault=NONE; nodes=0
+[INFO] [1791469927.681293142] [meshmerize_mission_runner]: Phase DRY_RUN; fault=NONE; nodes=1
+[INFO] [1791470105.009376448] [meshmerize_mission_runner]: Phase WAIT_ACTUAL; fault=NONE; nodes=28
+[INFO] [1791470106.301596204] [meshmerize_mission_runner]: Phase ACTUAL_RUN; fault=NONE; nodes=28
+[INFO] [1791470202.520233832] [meshmerize_mission_runner]: Phase COMPLETED; fault=NONE; nodes=28

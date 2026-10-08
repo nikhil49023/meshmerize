@@ -12,8 +12,14 @@ install(DIRECTORY config models worlds DESTINATION share/${PROJECT_NAME})
 # Blender helpers are development tools, not ROS nodes.
 install(DIRECTORY scripts DESTINATION share/${PROJECT_NAME}
   FILES_MATCHING PATTERN "*.py" PATTERN "__pycache__" EXCLUDE)
-install(PROGRAMS scripts/build_arena.py scripts/verify_simulation.py
+install(PROGRAMS scripts/build_arena.py scripts/verify_simulation.py scripts/verify_controller.py scripts/competition_referee.py scripts/verify_mission_gazebo.py scripts/render_validation.py scripts/analyze_match.py scripts/benchmark_controller.py scripts/generate_height_gauges.py scripts/render_prototype_layout.py
   DESTINATION lib/${PROJECT_NAME})
-install(FILES scripts/asset_paths.py DESTINATION lib/${PROJECT_NAME})
+install(FILES scripts/asset_paths.py scripts/arena_oracle.py scripts/match_recording.py scripts/score_rules.py DESTINATION lib/${PROJECT_NAME})
+if(BUILD_TESTING)
+  find_package(ament_cmake_pytest REQUIRED)
+  ament_add_pytest_test(arena_oracle test/test_oracle.py)
+  ament_add_pytest_test(match_recording test/test_match_recording.py)
+  ament_add_pytest_test(tonight_tools test/test_tonight_tools.py)
+endif()
 
 ament_package()

@@ -1,0 +1,46 @@
+Starting >>> meshmerize_controller
+UpdateCTestConfiguration  from :/mnt/faststorage/MAZE/build/meshmerize_controller/CTestConfiguration.ini
+Parse Config file:/mnt/faststorage/MAZE/build/meshmerize_controller/CTestConfiguration.ini
+   Site: tuf-a15
+   Build name: (empty)
+ Add coverage exclude regular expressions.
+Create new tag: 20261008-0620 - Experimental
+UpdateCTestConfiguration  from :/mnt/faststorage/MAZE/build/meshmerize_controller/CTestConfiguration.ini
+Parse Config file:/mnt/faststorage/MAZE/build/meshmerize_controller/CTestConfiguration.ini
+Test project /mnt/faststorage/MAZE/build/meshmerize_controller
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: controller_contracts
+
+1: Test command: /mnt/faststorage/MAZE/build/meshmerize_controller/controller_test
+1: Working Directory: /mnt/faststorage/MAZE/build/meshmerize_controller
+1: Test timeout computed to be: 10000000
+1: 39 controller checks passed
+1/1 Test #1: controller_contracts .............   Passed    0.01 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.01 sec
+Finished <<< meshmerize_controller [0.06s]
+Starting >>> meshmerize_core
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.0.2, pluggy-1.6.0
+cachedir: /mnt/faststorage/MAZE/build/meshmerize_core/.pytest_cache
+rootdir: /mnt/faststorage/MAZE/src/meshmerize_core
+plugins: ament-lint-0.17.5, ament-flake8-0.17.5, ament-copyright-0.17.5, ament-xmllint-0.17.5, launch-testing-3.4.11, launch-testing-ros-0.26.12, ament-pep257-0.17.5, asyncio-1.4.0, jaxtyping-0.3.11, anyio-4.12.1, colcon-core-0.21.1, cov-4.1.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collected 6 items
+
+test/test_perception.py ...                                              [ 50%]
+test/test_ros_adapter.py ...                                             [100%]
+
+-- generated xml file: /mnt/faststorage/MAZE/build/meshmerize_core/pytest.xml --
+============================== 6 passed in 0.69s ===============================
+Finished <<< meshmerize_core [1.75s]
+
+Summary: 2 packages finished [1.98s]

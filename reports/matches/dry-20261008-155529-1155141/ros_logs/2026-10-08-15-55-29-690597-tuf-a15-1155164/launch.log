@@ -1,0 +1,6 @@
+1791455129.6921232 [INFO] [launch]: All log files can be found below /mnt/faststorage/MAZE/reports/matches/dry-20261008-155529-1155141/ros_logs/2026-10-08-15-55-29-690597-tuf-a15-1155164
+1791455129.6923225 [INFO] [launch]: Default logging verbosity is set to INFO
+1791455129.8327217 [INFO] [gazebo-1]: process started with pid [1155212]
+1791455129.8330259 [INFO] [parameter_bridge-2]: process started with pid [1155214]
+1791455129.8331981 [INFO] [competition_referee.py-3]: process started with pid [1155215]
+1791455129.8333330 [INFO] [meshmerize_runner-4]: process started with pid [1155217]

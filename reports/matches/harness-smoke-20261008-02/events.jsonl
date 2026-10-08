@@ -1,0 +1,13 @@
+{"sim_s": 0.482, "wall_s": 4.572343184001511, "event": "controller_transition", "phase": "READY_DRY", "motion": "TRACK", "node": -1, "fault": "NONE"}
+{"sim_s": 1.0, "wall_s": 5.112235496999347, "event": "inputs_ready", "topics": ["/clock", "/odom", "/imu/data", "/model/meshmerize_bot/odometry", "/meshmerize_bot/downward_camera", "/cmd_vel", "/meshmerize/reflectance", "/meshmerize/status", "/meshmerize/score", "/meshmerize/finish_led"]}
+{"sim_s": 1.006, "wall_s": 5.115887407999253, "event": "dry_start_accepted", "response": "START accepted"}
+{"sim_s": 1.103, "wall_s": 5.212755202999688, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 0, "fault": "NONE"}
+{"sim_s": 5.742, "wall_s": 9.930979499000387, "event": "controller_transition", "phase": "DRY_RUN", "motion": "PROBE", "node": 0, "fault": "NONE"}
+{"sim_s": 7.403, "wall_s": 11.615983473002416, "event": "controller_transition", "phase": "WAIT_ACTUAL", "motion": "PROBE", "node": 1, "fault": "NONE"}
+{"sim_s": 7.403, "wall_s": 11.616210862001026, "event": "dry_finish_confirmed", "truth": [0.11891423039979211, -9.739507682599348e-13, 0.00019949064441658615, -5.897692036313156e-13], "dry_elapsed": 6.396000000000001}
+{"sim_s": 7.403, "wall_s": 12.033472036000603, "event": "handler_replacement", "start": [-0.4999999999999999, 0.0, 0]}
+{"sim_s": 8.404, "wall_s": 12.746475346000807, "event": "actual_start_accepted", "response": "START accepted"}
+{"sim_s": 8.461, "wall_s": 12.803980636999768, "event": "controller_transition", "phase": "ACTUAL_RUN", "motion": "TRACK", "node": 0, "fault": "NONE"}
+{"sim_s": 10.676, "wall_s": 15.059749451000243, "event": "progress", "phase": "ACTUAL_RUN", "match_elapsed": 9.556000000000001, "missing_inputs": []}
+{"sim_s": 12.681, "wall_s": 17.102214346999972, "event": "controller_transition", "phase": "ACTUAL_RUN", "motion": "PROBE", "node": 0, "fault": "NONE"}
+{"sim_s": 14.141, "wall_s": 18.598757766001654, "event": "controller_transition", "phase": "COMPLETED", "motion": "PROBE", "node": 1, "fault": "NONE"}

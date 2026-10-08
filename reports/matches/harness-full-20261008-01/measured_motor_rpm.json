@@ -1,0 +1,32 @@
+{
+  "source": "Completed full Gazebo match bag; /odom is derived from wheel motion",
+  "maximum_commanded_wheel_rpm": 56.42617815081393,
+  "maximum_measured_abs_wheel_rpm_by_phase": {
+    "STARTUP": 0.05147572000320704,
+    "READY_DRY": 1.5535094984881315,
+    "DRY_RUN": 45.319359775947085,
+    "WAIT_ACTUAL": 3.970079832379658,
+    "ACTUAL_RUN": 48.96518249446199,
+    "COMPLETED": 30.649691922078325
+  },
+  "measured_straight_rpm": {
+    "DRY_RUN": {
+      "samples": 5010,
+      "mean_left": 41.89544797552432,
+      "mean_right": 41.75885037956857
+    },
+    "ACTUAL_RUN": {
+      "samples": 2426,
+      "mean_left": 47.386714012953576,
+      "mean_right": 47.16007744585992
+    }
+  },
+  "samples_by_phase": {
+    "STARTUP": 13,
+    "READY_DRY": 91,
+    "DRY_RUN": 18192,
+    "WAIT_ACTUAL": 82,
+    "ACTUAL_RUN": 9882,
+    "COMPLETED": 97
+  }
+}

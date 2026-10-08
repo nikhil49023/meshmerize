@@ -1,0 +1,59 @@
+{
+  "status": "fail",
+  "stop_reason": "startup failed",
+  "output_dir": "/mnt/faststorage/MAZE/reports/tonight/gazebo-baseline-current",
+  "input_files": {
+    "world.sdf": {
+      "source": "/mnt/faststorage/MAZE/src/meshmerize_simulation/worlds/meshmerize_world.sdf",
+      "sha256": "0b12f565c085783ed3b1409ef67b31c0fcf009eb48c49817938a0c3c09292446"
+    },
+    "layout.json": {
+      "source": "/mnt/faststorage/MAZE/src/meshmerize_simulation/config/arena_layout.json",
+      "sha256": "e6c63b4191cf43c1dad507f6f8892e10a9e4c1a926cb550c6ca1e62782f9d97c"
+    },
+    "mission.yaml": {
+      "source": "/mnt/faststorage/MAZE/src/meshmerize_bringup/config/mission.yaml",
+      "sha256": "4969453a7cfb69b07cda80c25159281c4a10a2383ced37754c745ba994e8e8d8"
+    },
+    "model.sdf": {
+      "source": "/mnt/faststorage/MAZE/src/meshmerize_description/models/meshmerize_bot/model.sdf",
+      "sha256": "2b8066f525b53fd6ee072013d730b46eaa262927f8ecb3483116dc96fe0561f9"
+    },
+    "cad_manifest.json": {
+      "source": "/mnt/faststorage/MAZE/src/meshmerize_description/models/meshmerize_bot/cad_manifest.json",
+      "sha256": "43827f5162a784b84033749d5cbd7d5feb3bf1d05a3f3929675a40ea634908a2"
+    },
+    "hardware_config.hpp": {
+      "source": "/mnt/faststorage/MAZE/src/meshmerize_firmware/include/hardware_config.hpp",
+      "sha256": "1ec56aa0171f3ebdf58f06ad0982d6389881bc936c84ee80bbde6472a04cce42"
+    },
+    "libmeshmerize_control.so": {
+      "source": "/mnt/faststorage/MAZE/install/meshmerize_controller/lib/libmeshmerize_control.so",
+      "sha256": "78c15a81f0f3a0393e5f2f5cb47854f01f2855d882f883968faccd20f408e8cd"
+    }
+  },
+  "configuration": {
+    "utc_start": "2026-10-08T14:20:03.036466+00:00",
+    "launch_command": [
+      "ros2",
+      "launch",
+      "meshmerize_bringup",
+      "meshmerize.launch.py",
+      "simulation_autostart:=false",
+      "referee:=true",
+      "use_sim_time:=true",
+      "world:=/mnt/faststorage/MAZE/src/meshmerize_simulation/worlds/meshmerize_world.sdf",
+      "referee_layout:=/mnt/faststorage/MAZE/src/meshmerize_simulation/config/arena_layout.json",
+      "params_file:=/mnt/faststorage/MAZE/src/meshmerize_bringup/config/mission.yaml",
+      "session_directory:=/mnt/faststorage/MAZE/reports/tonight/gazebo-baseline-current/session",
+      "gz_args:=-r -s --headless-rendering -v 1"
+    ],
+    "ros_domain_id": "60",
+    "gz_partition": "meshmerize-match-4c29f362d9dd4c40aeb1112214f4036c",
+    "gui": false,
+    "bag_enabled": true,
+    "bag_images": false,
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "prototype_level": "software in loop with CAD/contact and sensor simulation; ESP32 electronics not emulated"
+  }
+}

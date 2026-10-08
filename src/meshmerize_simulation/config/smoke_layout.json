@@ -1,0 +1,11 @@
+{
+  "description": "Straight two-phase simulator smoke fixture; not a competition arena.",
+  "arena_size_mm": 2300,
+  "line_width_mm": 30,
+  "start_mm": [650,1150],
+  "start_heading_rad": 0,
+  "finish_rect_mm": [1250,950,1650,1350],
+  "checkpoints_mm": [],
+  "segments_mm": [[650,1150,1250,1150]],
+  "tape_height_m": 0.0002
+}

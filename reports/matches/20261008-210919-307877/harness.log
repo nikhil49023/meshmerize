@@ -1,0 +1,185 @@
+Output: /mnt/faststorage/MAZE/reports/matches/20261008-210919-307877
+Monitor: source /mnt/faststorage/MAZE/reports/matches/20261008-210919-307877/run_environment.sh
+DDS domain 65; Gazebo partition meshmerize-match-09ad64835e6f4bed9a25b96b32ac27bc
+{"sim_s": 0.02, "wall_s": 4.785074596000413, "event": "controller_transition", "phase": "READY_DRY", "motion": "TRACK", "node": -1, "fault": "NONE"}
+{"sim_s": 1.0, "wall_s": 5.792609009999069, "event": "inputs_ready", "topics": ["/clock", "/odom", "/imu/data", "/model/meshmerize_bot/odometry", "/meshmerize_bot/downward_camera", "/cmd_vel", "/meshmerize/reflectance", "/meshmerize/status", "/meshmerize/score", "/meshmerize/finish_led"]}
+{"sim_s": 1.004, "wall_s": 5.7952302640005655, "event": "dry_start_accepted", "response": "START accepted"}
+{"sim_s": 1.063, "wall_s": 5.85381918100029, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 0, "fault": "NONE"}
+{"sim_s": 2.562, "wall_s": 7.398758878000081, "event": "controller_transition", "phase": "DRY_RUN", "motion": "PROBE", "node": 0, "fault": "NONE"}
+{"sim_s": 4.445, "wall_s": 9.321735757999704, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TURN", "node": 1, "fault": "NONE"}
+{"sim_s": 5.921, "wall_s": 10.851447835999352, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 1, "fault": "NONE"}
+{"sim_s": 6.54, "wall_s": 11.481674589998875, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 1, "fault": "NONE"}
+{"sim_s": 6.942, "wall_s": 11.887799246998838, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TURN", "node": 2, "fault": "NONE"}
+{"sim_s": 9.463, "wall_s": 14.433883685000183, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 2, "fault": "NONE"}
+{"sim_s": 10.078, "wall_s": 15.049906702999579, "event": "progress", "phase": "DRY_RUN", "match_elapsed": 8.878, "missing_inputs": []}
+{"sim_s": 10.1, "wall_s": 15.078819066000506, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 2, "fault": "NONE"}
+{"sim_s": 10.522, "wall_s": 15.5034928999994, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 1, "fault": "NONE"}
+{"sim_s": 10.941, "wall_s": 15.928005895999377, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 1, "fault": "NONE"}
+{"sim_s": 14.941, "wall_s": 20.030771698000535, "event": "controller_transition", "phase": "DRY_RUN", "motion": "PROBE", "node": 1, "fault": "NONE"}
+{"sim_s": 16.643, "wall_s": 21.746317496999836, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TURN", "node": 3, "fault": "NONE"}
+{"sim_s": 18.36, "wall_s": 23.475628266000058, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 3, "fault": "NONE"}
+{"sim_s": 19.002, "wall_s": 24.12347496899929, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 3, "fault": "NONE"}
+{"sim_s": 20.284, "wall_s": 25.423770051000247, "event": "controller_transition", "phase": "DRY_RUN", "motion": "PROBE", "node": 3, "fault": "NONE"}
+{"sim_s": 22.001, "wall_s": 27.150513729000522, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TURN", "node": 4, "fault": "NONE"}
+{"sim_s": 23.72, "wall_s": 28.899848253000528, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 4, "fault": "NONE"}
+{"sim_s": 24.141, "wall_s": 29.326041361000534, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 4, "fault": "NONE"}
+{"sim_s": 24.859, "wall_s": 30.050819596999645, "event": "progress", "phase": "DRY_RUN", "match_elapsed": 23.778000000000002, "missing_inputs": []}
+{"sim_s": 27.781, "wall_s": 33.00074809899888, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TURN", "node": 5, "fault": "NONE"}
+{"sim_s": 30.362, "wall_s": 35.59885843699885, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 5, "fault": "NONE"}
+{"sim_s": 31.002, "wall_s": 36.24212723999881, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 5, "fault": "NONE"}
+{"sim_s": 33.34, "wall_s": 38.603471188000185, "event": "controller_transition", "phase": "DRY_RUN", "motion": "PROBE", "node": 5, "fault": "NONE"}
+{"sim_s": 35.061, "wall_s": 40.33865127599893, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TURN", "node": 4, "fault": "NONE"}
+{"sim_s": 36.78, "wall_s": 42.07560496299993, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 4, "fault": "NONE"}
+{"sim_s": 37.422, "wall_s": 42.71639333599887, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 4, "fault": "NONE"}
+{"sim_s": 38.701, "wall_s": 44.00563456300006, "event": "controller_transition", "phase": "DRY_RUN", "motion": "PROBE", "node": 4, "fault": "NONE"}
+{"sim_s": 39.743, "wall_s": 45.051249272999485, "event": "progress", "phase": "DRY_RUN", "match_elapsed": 38.558, "missing_inputs": []}
+{"sim_s": 40.422, "wall_s": 45.73783412100056, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 3, "fault": "NONE"}
+{"sim_s": 40.842, "wall_s": 46.1597240939991, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 3, "fault": "NONE"}
+{"sim_s": 41.282, "wall_s": 46.60772359799921, "event": "controller_transition", "phase": "DRY_RUN", "motion": "PROBE", "node": 3, "fault": "NONE"}
+{"sim_s": 43.002, "wall_s": 48.34052859999974, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TURN", "node": 6, "fault": "NONE"}
+{"sim_s": 44.502, "wall_s": 49.84698253500028, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 6, "fault": "NONE"}
+{"sim_s": 45.141, "wall_s": 50.48746725899946, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 6, "fault": "NONE"}
+{"sim_s": 47.281, "wall_s": 52.6408967339994, "event": "controller_transition", "phase": "DRY_RUN", "motion": "PROBE", "node": 6, "fault": "NONE"}
+{"sim_s": 49.002, "wall_s": 54.368767859999934, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TURN", "node": 7, "fault": "NONE"}
+{"sim_s": 50.701, "wall_s": 56.075814341000296, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 7, "fault": "NONE"}
+{"sim_s": 51.341, "wall_s": 56.73073227399982, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 7, "fault": "NONE"}
+{"sim_s": 53.021, "wall_s": 58.42800480799997, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TURN", "node": 8, "fault": "NONE"}
+{"sim_s": 54.639, "wall_s": 60.05152176400043, "event": "progress", "phase": "DRY_RUN", "match_elapsed": 53.518, "missing_inputs": []}
+{"sim_s": 55.601, "wall_s": 61.02295593099916, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 8, "fault": "NONE"}
+{"sim_s": 56.242, "wall_s": 61.668911290000324, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 8, "fault": "NONE"}
+{"sim_s": 56.882, "wall_s": 62.31216085899905, "event": "controller_transition", "phase": "DRY_RUN", "motion": "PROBE", "node": 8, "fault": "NONE"}
+{"sim_s": 58.601, "wall_s": 64.040647713, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 7, "fault": "NONE"}
+{"sim_s": 59.022, "wall_s": 64.46372285899997, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 7, "fault": "NONE"}
+{"sim_s": 60.32, "wall_s": 65.76725468499899, "event": "controller_transition", "phase": "DRY_RUN", "motion": "PROBE", "node": 7, "fault": "NONE"}
+{"sim_s": 62.021, "wall_s": 67.47463554800015, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TURN", "node": 9, "fault": "NONE"}
+{"sim_s": 63.742, "wall_s": 69.20765846699942, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 9, "fault": "NONE"}
+{"sim_s": 64.182, "wall_s": 69.65168868999899, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 9, "fault": "NONE"}
+{"sim_s": 65.04, "wall_s": 70.51896812799896, "event": "controller_transition", "phase": "DRY_RUN", "motion": "PROBE", "node": 9, "fault": "NONE"}
+{"sim_s": 66.761, "wall_s": 72.2454615989991, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TURN", "node": 10, "fault": "NONE"}
+{"sim_s": 68.261, "wall_s": 73.75038426100036, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 10, "fault": "NONE"}
+{"sim_s": 68.902, "wall_s": 74.40007375799905, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 10, "fault": "NONE"}
+{"sim_s": 69.555, "wall_s": 75.0525500900003, "event": "progress", "phase": "DRY_RUN", "match_elapsed": 68.53800000000001, "missing_inputs": []}
+{"sim_s": 70.181, "wall_s": 75.68029915899933, "event": "controller_transition", "phase": "DRY_RUN", "motion": "PROBE", "node": 10, "fault": "NONE"}
+{"sim_s": 71.901, "wall_s": 77.40364348000003, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TURN", "node": 11, "fault": "NONE"}
+{"sim_s": 73.622, "wall_s": 79.13057438299984, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 11, "fault": "NONE"}
+{"sim_s": 74.262, "wall_s": 79.7724194099992, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 11, "fault": "NONE"}
+{"sim_s": 75.762, "wall_s": 81.2784792399998, "event": "controller_transition", "phase": "DRY_RUN", "motion": "PROBE", "node": 11, "fault": "NONE"}
+{"sim_s": 77.483, "wall_s": 83.01184657799968, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TURN", "node": 12, "fault": "NONE"}
+{"sim_s": 78.902, "wall_s": 84.43905287599955, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 12, "fault": "NONE"}
+{"sim_s": 79.762, "wall_s": 85.30334291799954, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 12, "fault": "NONE"}
+{"sim_s": 81.041, "wall_s": 86.59080232700035, "event": "controller_transition", "phase": "DRY_RUN", "motion": "PROBE", "node": 12, "fault": "NONE"}
+{"sim_s": 82.761, "wall_s": 88.32063896900036, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TURN", "node": 13, "fault": "NONE"}
+{"sim_s": 84.262, "wall_s": 89.8285691380006, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 13, "fault": "NONE"}
+{"sim_s": 84.485, "wall_s": 90.05299899000056, "event": "progress", "phase": "DRY_RUN", "match_elapsed": 83.47800000000001, "missing_inputs": []}
+{"sim_s": 84.901, "wall_s": 90.47105863700017, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 13, "fault": "NONE"}
+{"sim_s": 86.621, "wall_s": 92.20145763499931, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TURN", "node": 14, "fault": "NONE"}
+{"sim_s": 89.182, "wall_s": 94.77659001099892, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 14, "fault": "NONE"}
+{"sim_s": 89.622, "wall_s": 95.21727500700035, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 14, "fault": "NONE"}
+{"sim_s": 90.482, "wall_s": 96.08199894800055, "event": "controller_transition", "phase": "DRY_RUN", "motion": "PROBE", "node": 14, "fault": "NONE"}
+{"sim_s": 92.181, "wall_s": 97.8183524619999, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 13, "fault": "NONE"}
+{"sim_s": 92.621, "wall_s": 98.25860378700054, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 13, "fault": "NONE"}
+{"sim_s": 94.341, "wall_s": 99.98516350600039, "event": "controller_transition", "phase": "DRY_RUN", "motion": "PROBE", "node": 13, "fault": "NONE"}
+{"sim_s": 96.041, "wall_s": 101.6942806219995, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TURN", "node": 15, "fault": "NONE"}
+{"sim_s": 97.542, "wall_s": 103.20401479499924, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 15, "fault": "NONE"}
+{"sim_s": 98.184, "wall_s": 103.84829425099997, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 15, "fault": "NONE"}
+{"sim_s": 99.383, "wall_s": 105.05327767299968, "event": "progress", "phase": "DRY_RUN", "match_elapsed": 98.25800000000001, "missing_inputs": []}
+{"sim_s": 99.681, "wall_s": 105.35194975599916, "event": "controller_transition", "phase": "DRY_RUN", "motion": "PROBE", "node": 15, "fault": "NONE"}
+{"sim_s": 101.402, "wall_s": 107.07690489199922, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TURN", "node": 16, "fault": "NONE"}
+{"sim_s": 102.901, "wall_s": 108.5807476409991, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 16, "fault": "NONE"}
+{"sim_s": 103.541, "wall_s": 109.22544279899921, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 16, "fault": "NONE"}
+{"sim_s": 105.682, "wall_s": 111.37723734999963, "event": "controller_transition", "phase": "DRY_RUN", "motion": "PROBE", "node": 16, "fault": "NONE"}
+{"sim_s": 107.401, "wall_s": 113.10618866299956, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 17, "fault": "NONE"}
+{"sim_s": 107.842, "wall_s": 113.55084186400018, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 17, "fault": "NONE"}
+{"sim_s": 109.121, "wall_s": 114.83684061999884, "event": "controller_transition", "phase": "DRY_RUN", "motion": "PROBE", "node": 17, "fault": "NONE"}
+{"sim_s": 110.842, "wall_s": 116.56740841999999, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TURN", "node": 18, "fault": "NONE"}
+{"sim_s": 112.541, "wall_s": 118.27731389700057, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 18, "fault": "NONE"}
+{"sim_s": 113.182, "wall_s": 118.92424859699895, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 18, "fault": "NONE"}
+{"sim_s": 114.306, "wall_s": 120.0535812019989, "event": "progress", "phase": "DRY_RUN", "match_elapsed": 113.25800000000001, "missing_inputs": []}
+{"sim_s": 115.542, "wall_s": 121.29393017199982, "event": "controller_transition", "phase": "DRY_RUN", "motion": "PROBE", "node": 18, "fault": "NONE"}
+{"sim_s": 117.261, "wall_s": 123.0236639499999, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TURN", "node": 19, "fault": "NONE"}
+{"sim_s": 118.762, "wall_s": 124.53427213899886, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 19, "fault": "NONE"}
+{"sim_s": 119.402, "wall_s": 125.17897676299981, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 19, "fault": "NONE"}
+{"sim_s": 120.681, "wall_s": 126.46248519399887, "event": "controller_transition", "phase": "DRY_RUN", "motion": "PROBE", "node": 19, "fault": "NONE"}
+{"sim_s": 122.4, "wall_s": 128.1892631589999, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TURN", "node": 20, "fault": "NONE"}
+{"sim_s": 124.121, "wall_s": 129.91877349800052, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 20, "fault": "NONE"}
+{"sim_s": 124.542, "wall_s": 130.3416153599992, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 20, "fault": "NONE"}
+{"sim_s": 127.12, "wall_s": 132.93272822499966, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TURN", "node": 21, "fault": "NONE"}
+{"sim_s": 129.229, "wall_s": 135.0540652719992, "event": "progress", "phase": "DRY_RUN", "match_elapsed": 128.058, "missing_inputs": []}
+{"sim_s": 129.721, "wall_s": 135.549126205, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 21, "fault": "NONE"}
+{"sim_s": 130.361, "wall_s": 136.19124250700042, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 21, "fault": "NONE"}
+{"sim_s": 131.902, "wall_s": 137.7534518680004, "event": "controller_transition", "phase": "DRY_RUN", "motion": "PROBE", "node": 21, "fault": "NONE"}
+{"sim_s": 133.442, "wall_s": 139.3045232759996, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TURN", "node": 20, "fault": "NONE"}
+{"sim_s": 135.181, "wall_s": 141.05187755299994, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 20, "fault": "NONE"}
+{"sim_s": 135.841, "wall_s": 141.7175004159999, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 20, "fault": "NONE"}
+{"sim_s": 137.361, "wall_s": 143.24884985899917, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TURN", "node": 22, "fault": "NONE"}
+{"sim_s": 139.782, "wall_s": 145.68209528899934, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 22, "fault": "NONE"}
+{"sim_s": 140.441, "wall_s": 146.3418131590006, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 22, "fault": "NONE"}
+{"sim_s": 141.082, "wall_s": 146.98494403699988, "event": "controller_transition", "phase": "DRY_RUN", "motion": "PROBE", "node": 22, "fault": "NONE"}
+{"sim_s": 142.621, "wall_s": 148.53360790199986, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 20, "fault": "NONE"}
+{"sim_s": 143.061, "wall_s": 148.97634934000052, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 20, "fault": "NONE"}
+{"sim_s": 144.136, "wall_s": 150.0546396970003, "event": "progress", "phase": "DRY_RUN", "match_elapsed": 142.938, "missing_inputs": []}
+{"sim_s": 144.36, "wall_s": 150.28349133600022, "event": "controller_transition", "phase": "DRY_RUN", "motion": "PROBE", "node": 20, "fault": "NONE"}
+{"sim_s": 146.121, "wall_s": 152.0511922099995, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TURN", "node": 19, "fault": "NONE"}
+{"sim_s": 147.662, "wall_s": 153.59832284100048, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 19, "fault": "NONE"}
+{"sim_s": 148.302, "wall_s": 154.241710287999, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 19, "fault": "NONE"}
+{"sim_s": 149.622, "wall_s": 155.56544791899978, "event": "controller_transition", "phase": "DRY_RUN", "motion": "PROBE", "node": 19, "fault": "NONE"}
+{"sim_s": 151.362, "wall_s": 157.31314091400054, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TURN", "node": 23, "fault": "NONE"}
+{"sim_s": 152.901, "wall_s": 158.86355562800054, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 23, "fault": "NONE"}
+{"sim_s": 153.562, "wall_s": 159.52757930999906, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 23, "fault": "NONE"}
+{"sim_s": 154.861, "wall_s": 160.83315227099956, "event": "controller_transition", "phase": "DRY_RUN", "motion": "PROBE", "node": 23, "fault": "NONE"}
+{"sim_s": 156.621, "wall_s": 162.60364056899925, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TURN", "node": 24, "fault": "NONE"}
+{"sim_s": 158.163, "wall_s": 164.15166178599975, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 24, "fault": "NONE"}
+{"sim_s": 158.802, "wall_s": 164.79389792999973, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 24, "fault": "NONE"}
+{"sim_s": 159.063, "wall_s": 165.054845061999, "event": "progress", "phase": "DRY_RUN", "match_elapsed": 158.018, "missing_inputs": []}
+{"sim_s": 160.122, "wall_s": 166.1192939299999, "event": "controller_transition", "phase": "DRY_RUN", "motion": "PROBE", "node": 24, "fault": "NONE"}
+{"sim_s": 161.861, "wall_s": 167.86665308199917, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TURN", "node": 25, "fault": "NONE"}
+{"sim_s": 163.402, "wall_s": 169.41974751599992, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 25, "fault": "NONE"}
+{"sim_s": 164.062, "wall_s": 170.0835393489997, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 25, "fault": "NONE"}
+{"sim_s": 170.843, "wall_s": 176.89350730200022, "event": "controller_transition", "phase": "DRY_RUN", "motion": "PROBE", "node": 25, "fault": "NONE"}
+{"sim_s": 172.581, "wall_s": 178.668210242, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TURN", "node": 26, "fault": "NONE"}
+{"sim_s": 173.962, "wall_s": 180.05507839599886, "event": "progress", "phase": "DRY_RUN", "match_elapsed": 172.898, "missing_inputs": []}
+{"sim_s": 174.342, "wall_s": 180.4366851220002, "event": "controller_transition", "phase": "DRY_RUN", "motion": "CLEAR", "node": 26, "fault": "NONE"}
+{"sim_s": 174.782, "wall_s": 180.8781486079988, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 26, "fault": "NONE"}
+{"sim_s": 176.08, "wall_s": 182.19066994199966, "event": "controller_transition", "phase": "DRY_RUN", "motion": "PROBE", "node": 26, "fault": "NONE"}
+{"sim_s": 177.842, "wall_s": 183.95954707599958, "event": "controller_transition", "phase": "WAIT_ACTUAL", "motion": "PROBE", "node": 27, "fault": "NONE"}
+{"sim_s": 177.842, "wall_s": 183.95978169000045, "event": "dry_finish_confirmed", "truth": [-0.6276877138394329, -0.962286877077283, 0.00019968819481247513, 9.829629868019205e-05], "dry_elapsed": 176.738}
+{"sim_s": 177.842, "wall_s": 184.3444065169988, "event": "handler_replacement", "start": [0.7350000000000001, -0.9650000000000003, 3.141592653589793]}
+{"sim_s": 178.844, "wall_s": 185.0669041429992, "event": "actual_start_accepted", "response": "START accepted"}
+{"sim_s": 178.941, "wall_s": 185.16505955699904, "event": "controller_transition", "phase": "ACTUAL_RUN", "motion": "TRACK", "node": 0, "fault": "NONE"}
+{"sim_s": 180.462, "wall_s": 186.69969769899944, "event": "controller_transition", "phase": "ACTUAL_RUN", "motion": "PROBE", "node": 0, "fault": "NONE"}
+{"sim_s": 181.782, "wall_s": 188.02878894199966, "event": "controller_transition", "phase": "ACTUAL_RUN", "motion": "TURN", "node": 1, "fault": "NONE"}
+{"sim_s": 183.521, "wall_s": 189.77957431399955, "event": "controller_transition", "phase": "ACTUAL_RUN", "motion": "CLEAR", "node": 1, "fault": "NONE"}
+{"sim_s": 183.963, "wall_s": 190.22308354400047, "event": "controller_transition", "phase": "ACTUAL_RUN", "motion": "TRACK", "node": 1, "fault": "NONE"}
+{"sim_s": 187.681, "wall_s": 193.9737690940001, "event": "controller_transition", "phase": "ACTUAL_RUN", "motion": "PROBE", "node": 1, "fault": "NONE"}
+{"sim_s": 188.76, "wall_s": 195.05548117599938, "event": "progress", "phase": "ACTUAL_RUN", "match_elapsed": 187.558, "missing_inputs": []}
+{"sim_s": 189.221, "wall_s": 195.5218446609997, "event": "controller_transition", "phase": "ACTUAL_RUN", "motion": "TURN", "node": 3, "fault": "NONE"}
+{"sim_s": 190.742, "wall_s": 197.04759664099947, "event": "controller_transition", "phase": "ACTUAL_RUN", "motion": "CLEAR", "node": 3, "fault": "NONE"}
+{"sim_s": 191.402, "wall_s": 197.71273986099914, "event": "controller_transition", "phase": "ACTUAL_RUN", "motion": "TRACK", "node": 3, "fault": "NONE"}
+{"sim_s": 191.622, "wall_s": 197.93199482199998, "event": "controller_transition", "phase": "ACTUAL_RUN", "motion": "PROBE", "node": 3, "fault": "NONE"}
+{"sim_s": 193.16, "wall_s": 199.47807870699944, "event": "controller_transition", "phase": "ACTUAL_RUN", "motion": "TURN", "node": 6, "fault": "NONE"}
+{"sim_s": 194.682, "wall_s": 201.0058565799991, "event": "controller_transition", "phase": "ACTUAL_RUN", "motion": "CLEAR", "node": 6, "fault": "NONE"}
+{"sim_s": 195.34, "wall_s": 201.66917052200006, "event": "controller_transition", "phase": "ACTUAL_RUN", "motion": "TRACK", "node": 6, "fault": "NONE"}
+{"sim_s": 197.301, "wall_s": 203.63780315499935, "event": "controller_transition", "phase": "ACTUAL_RUN", "motion": "PROBE", "node": 6, "fault": "NONE"}
+{"sim_s": 198.62, "wall_s": 204.96964854500038, "event": "controller_transition", "phase": "ACTUAL_RUN", "motion": "TURN", "node": 7, "fault": "NONE"}
+{"sim_s": 200.361, "wall_s": 206.72057472099914, "event": "controller_transition", "phase": "ACTUAL_RUN", "motion": "CLEAR", "node": 7, "fault": "NONE"}
+{"sim_s": 201.022, "wall_s": 207.3828805739995, "event": "controller_transition", "phase": "ACTUAL_RUN", "motion": "TRACK", "node": 7, "fault": "NONE"}
+{"sim_s": 202.342, "wall_s": 208.71067310800026, "event": "controller_transition", "phase": "ACTUAL_RUN", "motion": "PROBE", "node": 7, "fault": "NONE"}
+{"sim_s": 203.68, "wall_s": 210.05613293699935, "event": "progress", "phase": "ACTUAL_RUN", "match_elapsed": 202.658, "missing_inputs": []}
+{"sim_s": 203.862, "wall_s": 210.23820635300035, "event": "controller_transition", "phase": "ACTUAL_RUN", "motion": "TURN", "node": 9, "fault": "NONE"}
+{"sim_s": 205.402, "wall_s": 211.7887483939994, "event": "controller_transition", "phase": "ACTUAL_RUN", "motion": "CLEAR", "node": 9, "fault": "NONE"}
+{"sim_s": 206.062, "wall_s": 212.45444666599906, "event": "controller_transition", "phase": "ACTUAL_RUN", "motion": "TRACK", "node": 9, "fault": "NONE"}
+{"sim_s": 209.341, "wall_s": 215.76143743799912, "event": "controller_transition", "phase": "ACTUAL_RUN", "motion": "PROBE", "node": 9, "fault": "NONE"}
+{"sim_s": 210.861, "wall_s": 217.30289952699968, "event": "controller_transition", "phase": "FAULT", "motion": "PROBE", "node": 9, "fault": "REPLAY_MISMATCH"}
+{
+  "status": "fail",
+  "stop_reason": "FAULT",
+  "output_dir": "/mnt/faststorage/MAZE/reports/matches/20261008-210919-307877",
+  "wall_seconds": 218.1907180270009,
+  "shutdown": {
+    "launch_returncode": 0,
+    "signals": [
+      "SIGINT"
+    ],
+    "remaining_pids": []
+  }
+}

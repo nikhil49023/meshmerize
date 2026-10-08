@@ -143,7 +143,7 @@ def main(source, target):
     add(base, "pose", f"0 0 {radius} 0 0 0")
     for link, mass in [(base, 0.38)]:
         inertial = add(link, "inertial")
-        add(inertial, "pose", "0.025 0 0.012 0 0 0")
+        add(inertial, "pose", "0.010 0 0.012 0 0 0")
         add(inertial, "mass", mass)
         inertia = add(inertial, "inertia")
         for name, value in {"ixx": 0.0006, "iyy": 0.0010, "izz": 0.0013, "ixy": 0, "ixz": 0, "iyz": 0}.items():
@@ -191,7 +191,7 @@ def main(source, target):
     primitive(base, "collision", "chassis_collision", [0.060, 0, -0.007, 0, 0, 0], "box", "0.140 0.125 0.018")
     # A provisional low-friction support keeps this two-wheel CAD stable.
     caster = add(model, "link", name="front_caster")
-    add(caster, "pose", f"0.075 0 {0.006 - radius} 0 0 0", relative_to="base_link")
+    add(caster, "pose", f"0.020 0 {0.006 - radius} 0 0 0", relative_to="base_link")
     inertial = add(caster, "inertial"); add(inertial, "mass", 0.01); inertia = add(inertial, "inertia")
     for name, value in {"ixx": 1.44e-7, "iyy": 1.44e-7, "izz": 1.44e-7, "ixy": 0, "ixz": 0, "iyz": 0}.items(): add(inertia, name, value)
     collision = primitive(caster, "collision", "caster_collision", [0, 0, 0, 0, 0, 0], "sphere", 0.006)
@@ -209,6 +209,9 @@ def main(source, target):
     image = add(camera, "image"); add(image, "width", 160); add(image, "height", 120); add(image, "format", "R8G8B8")
     clip = add(camera, "clip"); add(clip, "near", 0.0005); add(clip, "far", 0.10)
     add(sensor, "always_on", "true"); add(sensor, "update_rate", 50); add(sensor, "topic", "/meshmerize_bot/downward_camera")
+    imu = add(base, "sensor", name="heading_imu", type="imu")
+    add(imu, "always_on", "true"); add(imu, "update_rate", 100); add(imu, "topic", "/imu/data")
+    add(imu, "imu")
     drive = add(model, "plugin", filename="gz-sim-diff-drive-system", name="gz::sim::systems::DiffDrive")
     for name, value in {"left_joint": "left_wheel_joint", "right_joint": "right_wheel_joint", "wheel_separation": separation,
                         "wheel_radius": radius, "max_linear_velocity": radius * 2 * math.pi, "min_linear_velocity": -radius * 2 * math.pi,
@@ -228,7 +231,7 @@ def main(source, target):
                 "nominal_rpm_assumption": 60, "wheel_max_m_s": radius * 2 * math.pi, "parts": manifest,
                 "assumptions": ["Mass/inertia and traction are provisional, not derived from CAD materials.",
                                 "60 RPM comes from the project's motor plan; the CAD Mabuchi motor/gear ratio is unknown.",
-                                "A 6 mm ball support is added for stable simulation; actual support must be measured.",
+                                "A 6 mm ball support 20 mm ahead of the axle is added for stable simulation; actual support must be measured.",
                                 "Camera is a diagnostic reflectance proxy; six physical sensor pitch/height require calibration."]}
     (target / "cad_manifest.json").write_text(json.dumps(metadata, indent=2) + "\n")
     print(json.dumps({k: metadata[k] for k in ("envelope_m", "wheel_radius_m", "wheel_separation_m", "wheel_max_m_s")}, indent=2))

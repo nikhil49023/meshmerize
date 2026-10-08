@@ -1,0 +1,1 @@
+motor_id,test_type,supply_voltage_v,driver_input_voltage_v,motor_terminal_voltage_v,pwm_duty,rpm,current_a,startup_peak_current_a,instrument,notes

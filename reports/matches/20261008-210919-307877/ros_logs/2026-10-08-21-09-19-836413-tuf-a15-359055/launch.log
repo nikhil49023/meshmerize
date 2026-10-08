@@ -1,0 +1,16 @@
+1791473959.8377247 [INFO] [launch]: All log files can be found below /mnt/faststorage/MAZE/reports/matches/20261008-210919-307877/ros_logs/2026-10-08-21-09-19-836413-tuf-a15-359055
+1791473959.8379574 [INFO] [launch]: Default logging verbosity is set to INFO
+1791473959.9573624 [INFO] [gazebo-1]: process started with pid [359175]
+1791473959.9576497 [INFO] [parameter_bridge-2]: process started with pid [359176]
+1791473959.9577937 [INFO] [competition_referee.py-3]: process started with pid [359177]
+1791473959.9579434 [INFO] [meshmerize_runner-4]: process started with pid [359178]
+1791474176.7678480 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1791474176.7708590 [INFO] [meshmerize_runner-4]: sending signal 'SIGINT' to process[meshmerize_runner-4]
+1791474176.7716255 [INFO] [competition_referee.py-3]: sending signal 'SIGINT' to process[competition_referee.py-3]
+1791474176.7723055 [INFO] [parameter_bridge-2]: sending signal 'SIGINT' to process[parameter_bridge-2]
+1791474176.7731476 [INFO] [gazebo-1]: sending signal 'SIGINT' to process[gazebo-1]
+1791474176.8839130 [INFO] [parameter_bridge-2]: process has finished cleanly [pid 359176]
+1791474176.9655514 [INFO] [competition_referee.py-3]: process has finished cleanly [pid 359177]
+1791474176.9981465 [INFO] [meshmerize_runner-4]: process has finished cleanly [pid 359178]
+1791474177.4205935 [ERROR] [gazebo-1]: process has died [pid 359175, exit code 1, cmd 'gz sim -r -v 1 /mnt/faststorage/MAZE/src/meshmerize_simulation/worlds/meshmerize_world.sdf'].
+1791474177.4209232 [INFO] [launch]: process[gazebo-1] was required: shutting down launched system

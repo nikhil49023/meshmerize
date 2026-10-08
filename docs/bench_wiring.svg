@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="830" viewBox="0 0 1280 830">
+ <defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#475569"/></marker>
+  <style>text{font-family:DejaVu Sans,Arial,sans-serif;fill:#172554}.title{font-size:25px;font-weight:bold}.head{font-size:19px;font-weight:bold}.label{font-size:15px}.small{font-size:13px}.box{fill:#eff6ff;stroke:#64748b;stroke-width:2}.line{fill:none;stroke:#475569;stroke-width:2;marker-end:url(#arrow)}.power{fill:none;stroke:#dc2626;stroke-width:3;marker-end:url(#arrow)}.ground{fill:none;stroke:#334155;stroke-width:3}</style>
+ </defs>
+ <rect width="1280" height="830" fill="white"/>
+ <text x="40" y="40" class="title">Lab-only L298 + ESP32 + RLS-06 bench circuit</text>
+ <text x="40" y="68" class="label">Proposed routing — board jumpers, supply ratings and sensor voltages require lab verification</text>
+ <rect x="40" y="105" width="260" height="115" rx="10" class="box"/>
+ <text x="58" y="135" class="head">Verified 5 V logic supply</text>
+ <text x="58" y="164" class="label">RLS-06 supply + L298 logic</text>
+ <text x="58" y="191" class="small">Identify board’s 5 V input/output first</text>
+ <rect x="400" y="105" width="350" height="215" rx="10" class="box"/>
+ <text x="420" y="137" class="head">Original ESP32 Devkit</text>
+ <text x="420" y="166" class="label">USB power initially; common GND</text>
+ <text x="420" y="198" class="label">ENA / ENB: GPIO25 / GPIO26</text>
+ <text x="420" y="226" class="label">IN1 / IN2: GPIO18 / GPIO19</text>
+ <text x="420" y="254" class="label">IN3 / IN4: GPIO23 / GPIO27</text>
+ <text x="420" y="282" class="label">ADC1: 36, 39, 34, 35, 32, 33</text>
+ <rect x="930" y="105" width="305" height="120" rx="10" class="box"/>
+ <text x="950" y="136" class="head">RLS-06 sensor board</text>
+ <text x="950" y="168" class="label">Six analogue outputs, left → right</text>
+ <text x="950" y="196" class="label">Emitter height trial: 2–6 mm</text>
+ <path d="M300 130 H355 V90 H1082 V105" class="power"/>
+ <text x="755" y="84" class="small">Regulated sensor supply</text>
+ <rect x="880" y="290" width="355" height="135" rx="10" class="box"/>
+ <text x="900" y="322" class="head">Six conditioning channels</text>
+ <text x="900" y="352" class="label">Trial divider: 10 kΩ / 10 kΩ each</text>
+ <text x="900" y="380" class="label">Measure range, loading and settling</text>
+ <text x="900" y="407" class="small">Do not connect unverified outputs to ADC</text>
+ <path d="M1082 225 V290" class="line"/>
+ <path d="M880 345 H815 V282 H750" class="line"/>
+ <text x="760" y="267" class="small">Conditioned ADC inputs</text>
+ <rect x="40" y="405" width="260" height="140" rx="10" class="box"/>
+ <text x="58" y="435" class="head">Bench motor supply</text>
+ <text x="58" y="466" class="label">Current-limited and adjustable</text>
+ <text x="58" y="495" class="label">Voltage from motor’s actual rating</text>
+ <text x="58" y="522" class="small">No assumed 6 V / battery voltage</text>
+ <rect x="400" y="405" width="350" height="160" rx="10" class="box"/>
+ <text x="420" y="436" class="head">L298 ZX-040 board</text>
+ <text x="420" y="466" class="label">Verify EN, IN, OUT and power labels</text>
+ <text x="420" y="496" class="label">Remove ENA / ENB enable jumpers</text>
+ <text x="420" y="526" class="label">10 kΩ ENA / ENB pull-downs to GND</text>
+ <path d="M300 185 H340 V385 H455 V405" class="power"/>
+ <text x="350" y="369" class="small">Verified logic supply</text>
+ <path d="M300 465 H400" class="power"/>
+ <path d="M575 320 V405" class="line"/>
+ <text x="587" y="354" class="small">6 control signals</text>
+ <rect x="930" y="480" width="305" height="95" rx="10" class="box"/>
+ <text x="950" y="511" class="head">Two motors on a stand</text>
+ <text x="950" y="544" class="label">OUT1/2 left • OUT3/4 right</text>
+ <path d="M750 495 H930" class="line"/>
+ <rect x="40" y="265" width="260" height="90" rx="10" class="box"/>
+ <text x="58" y="296" class="head">Physical STOP button</text>
+ <text x="58" y="325" class="label">GPIO13 → switch → GND</text>
+ <path d="M300 295 H365 V240 H400" class="line"/>
+ <path d="M40 640 H1235 M170 545 V640 M445 565 V640 M730 320 V640 M1205 225 V640" class="ground"/>
+ <text x="40" y="667" class="head">Common ground for ESP32, sensors, driver and supplies</text>
+ <text x="40" y="707" class="label">Bench pin map differs from mission firmware. Never interchange firmware without checking the wiring.</text>
+ <text x="40" y="737" class="label">Motor and sensor gates default OFF. Motors coast on STOP, expired burst or missing PING.</text>
+ <text x="40" y="767" class="label">Motor-current wiring bypasses the breadboard. USB initially powers the ESP32; do not join positive supply outputs.</text>
+ <text x="40" y="800" class="small">See BENCH_TEST_AND_PROTOTYPE.md for verification sequence, measurement templates and exact commands.</text>
+</svg>

@@ -1,0 +1,148 @@
+{
+  "source": "/home/nikhil/Downloads/line-follower-robot-10.snapshot.1/Line Follower/Assem2.STEP",
+  "source_sha256": "c1cfa15ce802a2ea1c75081b74d59385eb42e6215ac902e308e10eb8bc54d4a2",
+  "source_units": "millimetres",
+  "cad_origin_mm": [
+    82.58812578223721,
+    20.930770893851914,
+    45.93292710878823
+  ],
+  "ros_axis_order": [
+    "CAD_Z",
+    "CAD_X",
+    "CAD_Y"
+  ],
+  "envelope_m": [
+    0.18339575934072497,
+    0.17440073840070136,
+    0.07439575900741871
+  ],
+  "fits_220mm_box": true,
+  "wheel_radius_m": 0.024895020706725057,
+  "wheel_separation_m": 0.15339999999999948,
+  "sensor_proxy_offset_m": 0.11,
+  "nominal_rpm_assumption": 60,
+  "wheel_max_m_s": 0.15642002832642643,
+  "parts": [
+    {
+      "name": "Dudukan M Kanan",
+      "mesh": "part_00.stl",
+      "triangles": 4284,
+      "link": "base_link"
+    },
+    {
+      "name": "Mabuchi 60002",
+      "mesh": "part_01.stl",
+      "triangles": 19024,
+      "link": "base_link"
+    },
+    {
+      "name": "velg c",
+      "mesh": "part_02.stl",
+      "triangles": 4272,
+      "link": "right_wheel"
+    },
+    {
+      "name": "Gear 1",
+      "mesh": "part_03.stl",
+      "triangles": 72936,
+      "link": "right_wheel"
+    },
+    {
+      "name": "Gear 2",
+      "mesh": "part_04.stl",
+      "triangles": 21466,
+      "link": "base_link"
+    },
+    {
+      "name": "As",
+      "mesh": "part_05.stl",
+      "triangles": 164,
+      "link": "right_wheel"
+    },
+    {
+      "name": "Framex",
+      "mesh": "part_06.stl",
+      "triangles": 6862,
+      "link": "base_link"
+    },
+    {
+      "name": "Dudukan M Kiri",
+      "mesh": "part_07.stl",
+      "triangles": 4275,
+      "link": "base_link"
+    },
+    {
+      "name": "Mabuchi 60002",
+      "mesh": "part_08.stl",
+      "triangles": 19024,
+      "link": "base_link"
+    },
+    {
+      "name": "Gear 2",
+      "mesh": "part_09.stl",
+      "triangles": 21466,
+      "link": "base_link"
+    },
+    {
+      "name": "As",
+      "mesh": "part_10.stl",
+      "triangles": 164,
+      "link": "left_wheel"
+    },
+    {
+      "name": "Velg",
+      "mesh": "part_11.stl",
+      "triangles": 15334,
+      "link": "left_wheel"
+    },
+    {
+      "name": "Gear 1",
+      "mesh": "part_12.stl",
+      "triangles": 72936,
+      "link": "left_wheel"
+    },
+    {
+      "name": "rubber",
+      "mesh": "part_13.stl",
+      "triangles": 2184,
+      "link": "right_wheel"
+    },
+    {
+      "name": "rubber",
+      "mesh": "part_14.stl",
+      "triangles": 2184,
+      "link": "left_wheel"
+    },
+    {
+      "name": "Sensor",
+      "mesh": "part_15.stl",
+      "triangles": 14028,
+      "link": "base_link"
+    },
+    {
+      "name": "cassing sensor",
+      "mesh": "part_16.stl",
+      "triangles": 2632,
+      "link": "base_link"
+    },
+    {
+      "name": "lcd",
+      "mesh": "part_17.stl",
+      "triangles": 1292,
+      "link": "base_link"
+    },
+    {
+      "name": "ttp",
+      "mesh": "part_18.stl",
+      "triangles": 2068,
+      "link": "base_link"
+    }
+  ],
+  "assumptions": [
+    "Mass/inertia and traction are provisional, not derived from CAD materials.",
+    "60 RPM comes from the project's motor plan; the CAD Mabuchi motor/gear ratio is unknown.",
+    "A 6 mm ball support 20 mm ahead of the axle is added for stable simulation; actual support must be measured.",
+    "Camera is a diagnostic reflectance proxy; six physical sensor pitch/height require calibration."
+  ]
+}

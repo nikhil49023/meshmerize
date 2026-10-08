@@ -1,0 +1,93 @@
+[INFO] [launch]: All log files can be found below /home/nikhil/.ros/log/2026-10-08-12-03-19-817804-tuf-a15-441990
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [442008]
+[INFO] [parameter_bridge-2]: process started with pid [442009]
+[INFO] [competition_referee.py-3]: process started with pid [442010]
+[INFO] [meshmerize_runner-4]: process started with pid [442011]
+[meshmerize_runner-4] [INFO] [1791441200.717791905] [meshmerize_mission_runner]: Ready; /meshmerize/start begins DRY. Optional simulation_autostart is disabled by default.
+[parameter_bridge-2] [INFO] [1791441200.989225153] [meshmerize_bridge]: Creating GZ->ROS Bridge: [/imu/data (gz.msgs.IMU) -> /imu/data (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791441200.992311383] [meshmerize_bridge]: Creating ROS->GZ Bridge: [/meshmerize/finish_led (std_msgs/msg/Bool) -> /meshmerize/finish_led (gz.msgs.Boolean)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791441200.993210988] [meshmerize_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791441200.994306434] [meshmerize_bridge]: Creating GZ->ROS Bridge: [/model/meshmerize_bot/odometry (gz.msgs.Odometry) -> /model/meshmerize_bot/odometry (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791441200.995892258] [meshmerize_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791441200.996636986] [meshmerize_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791441200.997218963] [meshmerize_bridge]: Creating GZ->ROS Bridge: [/meshmerize_bot/downward_camera (gz.msgs.Image) -> /meshmerize_bot/downward_camera (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791441200.997946188] [meshmerize_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[gazebo-1] libEGL warning: pci id for fd 61: 10de:25a2, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 63: 10de:25a2, driver (null)
+[gazebo-1] pci id for fd 64: 10de:25a2, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 61: 10de:25a2, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 63: 10de:25a2, driver (null)
+[gazebo-1] pci id for fd 64: 10de:25a2, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 61: 10de:25a2, driver (null)
+[gazebo-1] 
+[parameter_bridge-2] [INFO] [1791441202.985078972] [meshmerize_bridge]: Passing message from ROS std_msgs/msg/Bool to Gazebo gz.msgs.Boolean (showing msg only once per type)
+[meshmerize_runner-4] [INFO] [1791441202.985615464] [meshmerize_mission_runner]: Phase DRY_RUN; fault=NONE; nodes=1
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [meshmerize_runner-4]: sending signal 'SIGINT' to process[meshmerize_runner-4]
+[INFO] [competition_referee.py-3]: sending signal 'SIGINT' to process[competition_referee.py-3]
+[INFO] [parameter_bridge-2]: sending signal 'SIGINT' to process[parameter_bridge-2]
+[INFO] [gazebo-1]: sending signal 'SIGINT' to process[gazebo-1]
+[parameter_bridge-2] [INFO] [1791441258.032293134] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[meshmerize_runner-4] Traceback (most recent call last):
+[meshmerize_runner-4]   File "/mnt/faststorage/MAZE/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core/meshmerize_runner.py", line 207, in main
+[meshmerize_runner-4]     rclpy.spin(node)
+[meshmerize_runner-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[meshmerize_runner-4]     executor.spin_once()
+[meshmerize_runner-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in spin_once
+[meshmerize_runner-4]     self._spin_once_impl(timeout_sec)
+[meshmerize_runner-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 918, in _spin_once_impl
+[competition_referee.py-3] Traceback (most recent call last):
+[competition_referee.py-3]   File "/mnt/faststorage/MAZE/install/meshmerize_simulation/lib/meshmerize_simulation/competition_referee.py", line 98, in <module>
+[competition_referee.py-3]     if __name__=='__main__':main()
+[competition_referee.py-3]                             ^^^^^^
+[competition_referee.py-3]   File "/mnt/faststorage/MAZE/install/meshmerize_simulation/lib/meshmerize_simulation/competition_referee.py", line 97, in main
+[meshmerize_runner-4]     raise handler.exception()
+[meshmerize_runner-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 286, in _execute_coroutine_step
+[meshmerize_runner-4]     result = coro.send(None)
+[meshmerize_runner-4]              ^^^^^^^^^^^^^^^
+[meshmerize_runner-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 584, in handler
+[meshmerize_runner-4]     call_coroutine = take_from_wait_list(entity)
+[meshmerize_runner-4]                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[meshmerize_runner-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 470, in _take_subscription
+[meshmerize_runner-4]     msg_info = sub.handle.take_message(sub.msg_type, sub.raw)
+[parameter_bridge-2] [INFO] [1791441258.035359061] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[meshmerize_runner-4]                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[meshmerize_runner-4] RuntimeError: Unable to convert call argument '0' to Python object (#define PYBIND11_DETAILED_ERROR_MESSAGES or compile in debug mode for details)
+[meshmerize_runner-4] 
+[meshmerize_runner-4] During handling of the above exception, another exception occurred:
+[meshmerize_runner-4] 
+[meshmerize_runner-4] Traceback (most recent call last):
+[meshmerize_runner-4]   File "/mnt/faststorage/MAZE/install/meshmerize_core/lib/meshmerize_core/meshmerize_runner", line 33, in <module>
+[meshmerize_runner-4]     sys.exit(load_entry_point('meshmerize_core==0.1.0', 'console_scripts', 'meshmerize_runner')())
+[competition_referee.py-3]     finally:node.destroy_node();rclpy.shutdown()
+[competition_referee.py-3]             ^^^^^^^^^^^^^^^^^^^
+[competition_referee.py-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1962, in destroy_node
+[meshmerize_runner-4]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[meshmerize_runner-4]   File "/mnt/faststorage/MAZE/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core/meshmerize_runner.py", line 212, in main
+[meshmerize_runner-4]     node.destroy_node()
+[meshmerize_runner-4]   File "/mnt/faststorage/MAZE/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core/meshmerize_runner.py", line 199, in destroy_node
+[meshmerize_runner-4]     return super().destroy_node()
+[meshmerize_runner-4]            ^^^^^^^^^^^^^^^^^^^^^^
+[meshmerize_runner-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1956, in destroy_node
+[competition_referee.py-3]     self.destroy_service(self._services[0])
+[competition_referee.py-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1886, in destroy_service
+[competition_referee.py-3]     service.destroy()
+[competition_referee.py-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/service.py", line 123, in destroy
+[competition_referee.py-3]     self.__service.destroy_when_not_in_use()
+[competition_referee.py-3] KeyboardInterrupt
+[meshmerize_runner-4]     self.destroy_publisher(self._publishers[0])
+[meshmerize_runner-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1836, in destroy_publisher
+[meshmerize_runner-4]     publisher.destroy()
+[meshmerize_runner-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/publisher.py", line 105, in destroy
+[meshmerize_runner-4]     self.__publisher.destroy_when_not_in_use()
+[meshmerize_runner-4] KeyboardInterrupt
+[ERROR] [competition_referee.py-3]: process has died [pid 442010, exit code -2, cmd '/mnt/faststorage/MAZE/install/meshmerize_simulation/lib/meshmerize_simulation/competition_referee.py --ros-args --params-file /tmp/launch_params_8c8wphsa'].
+[ERROR] [meshmerize_runner-4]: process has died [pid 442011, exit code -2, cmd '/mnt/faststorage/MAZE/install/meshmerize_core/lib/meshmerize_core/meshmerize_runner --ros-args -r __node:=meshmerize_mission_runner --params-file /mnt/faststorage/MAZE/install/meshmerize_bringup/share/meshmerize_bringup/config/mission.yaml --params-file /tmp/launch_params_4g1g3drk'].
+[INFO] [parameter_bridge-2]: process has finished cleanly [pid 442009]
+[INFO] [gazebo-1]: process has finished cleanly [pid 442008]
+[INFO] [launch]: process[gazebo-1] was required: shutting down launched system

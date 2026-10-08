@@ -142,7 +142,7 @@
   "assumptions": [
     "Mass/inertia and traction are provisional, not derived from CAD materials.",
     "60 RPM comes from the project's motor plan; the CAD Mabuchi motor/gear ratio is unknown.",
-    "A 6 mm ball support is added for stable simulation; actual support must be measured.",
+    "A 6 mm ball support 20 mm ahead of the axle is added for stable simulation; actual support must be measured.",
     "Camera is a diagnostic reflectance proxy; six physical sensor pitch/height require calibration."
   ]
 }

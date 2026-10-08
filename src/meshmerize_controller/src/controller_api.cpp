@@ -11,6 +11,16 @@ void* maze_create(const double* v) {
   return new (std::nothrow) Controller(c);
 }
 void maze_destroy(void* h) { delete static_cast<Controller*>(h); }
+// Separate setter preserves the original twelve-double create ABI.
+int maze_configure_motion(void* h,double probe,double gain,double rate,double brake) {
+  auto* c=static_cast<Controller*>(h);
+  if(c->phase!=Phase::READY_DRY) return 0;
+  Config proposed=c->config;
+  proposed.probe_speed_ratio=probe; proposed.turn_gain=gain;
+  proposed.turn_maximum_rate=rate; proposed.turn_brake_seconds=brake;
+  if(!proposed.valid()) return 0;
+  c->config=proposed; return 1;
+}
 int maze_start(void* h,double now,double x,double y,double yaw) { return static_cast<Controller*>(h)->start(now,{x,y,yaw}); }
 int maze_restart(void* h,double now) { return static_cast<Controller*>(h)->restart(now); }
 int maze_relocalize(void* h,unsigned flags,double now,double x,double y,double yaw) { return static_cast<Controller*>(h)->relocalize(flags,{x,y,yaw},now); }
@@ -35,6 +45,11 @@ int maze_node(void* h,int index,double* out) {
   for(int d=0;d<4;++d){out[3+d]=n.neighbor[d];out[7+d]=n.length[d];}return 1;
 }
 int maze_route_node(void* h,int index) {auto* c=static_cast<Controller*>(h);return index>=0&&index<c->route.count?c->route.nodes[index]:-1;}
+void maze_replay_diagnostics(void* h,double* out) {
+  const auto &d=static_cast<Controller*>(h)->replay_diagnostic;
+  out[0]=d.expected_node;out[1]=d.observed_ports;out[2]=d.expected_ports;
+  out[3]=d.failed_checks;out[4]=d.observed_distance;out[5]=d.expected_distance;
+}
 int maze_snapshot(void* h,void* output,int capacity) {
   if(capacity<int(sizeof(Snapshot)))return int(sizeof(Snapshot));
   Snapshot s=static_cast<Controller*>(h)->snapshot();std::memcpy(output,&s,sizeof(s));return int(sizeof(s));

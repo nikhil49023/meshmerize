@@ -1,0 +1,94 @@
+Starting >>> meshmerize_controller
+UpdateCTestConfiguration  from :/mnt/faststorage/MAZE/build/meshmerize_controller/CTestConfiguration.ini
+Parse Config file:/mnt/faststorage/MAZE/build/meshmerize_controller/CTestConfiguration.ini
+   Site: tuf-a15
+   Build name: (empty)
+ Add coverage exclude regular expressions.
+Create new tag: 20261008-0844 - Experimental
+UpdateCTestConfiguration  from :/mnt/faststorage/MAZE/build/meshmerize_controller/CTestConfiguration.ini
+Parse Config file:/mnt/faststorage/MAZE/build/meshmerize_controller/CTestConfiguration.ini
+Test project /mnt/faststorage/MAZE/build/meshmerize_controller
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: controller_contracts
+
+1: Test command: /mnt/faststorage/MAZE/build/meshmerize_controller/controller_test
+1: Working Directory: /mnt/faststorage/MAZE/build/meshmerize_controller
+1: Test timeout computed to be: 10000000
+1: 44 controller checks passed
+1/1 Test #1: controller_contracts .............   Passed    0.01 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.01 sec
+Finished <<< meshmerize_controller [0.06s]
+Starting >>> meshmerize_core
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.0.2, pluggy-1.6.0
+cachedir: /mnt/faststorage/MAZE/build/meshmerize_core/.pytest_cache
+rootdir: /mnt/faststorage/MAZE/src/meshmerize_core
+plugins: ament-lint-0.17.5, ament-flake8-0.17.5, ament-copyright-0.17.5, ament-xmllint-0.17.5, launch-testing-3.4.11, launch-testing-ros-0.26.12, ament-pep257-0.17.5, asyncio-1.4.0, jaxtyping-0.3.11, anyio-4.12.1, colcon-core-0.21.1, cov-4.1.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collected 9 items
+
+test/test_odometry.py ..                                                 [ 22%]
+test/test_perception.py ...                                              [ 55%]
+test/test_ros_adapter.py ....                                            [100%]
+
+-- generated xml file: /mnt/faststorage/MAZE/build/meshmerize_core/pytest.xml --
+============================== 9 passed in 1.00s ===============================
+Finished <<< meshmerize_core [2.46s]
+Starting >>> meshmerize_simulation
+UpdateCTestConfiguration  from :/mnt/faststorage/MAZE/build/meshmerize_simulation/CTestConfiguration.ini
+Parse Config file:/mnt/faststorage/MAZE/build/meshmerize_simulation/CTestConfiguration.ini
+   Site: tuf-a15
+   Build name: (empty)
+ Add coverage exclude regular expressions.
+Create new tag: 20261008-0844 - Experimental
+UpdateCTestConfiguration  from :/mnt/faststorage/MAZE/build/meshmerize_simulation/CTestConfiguration.ini
+Parse Config file:/mnt/faststorage/MAZE/build/meshmerize_simulation/CTestConfiguration.ini
+Test project /mnt/faststorage/MAZE/build/meshmerize_simulation
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: arena_oracle
+
+1: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/mnt/faststorage/MAZE/build/meshmerize_simulation/test_results/meshmerize_simulation/arena_oracle.xunit.xml" "--package-name" "meshmerize_simulation" "--output-file" "/mnt/faststorage/MAZE/build/meshmerize_simulation/ament_cmake_pytest/arena_oracle.txt" "--command" "/usr/bin/python3" "-u" "-m" "pytest" "/mnt/faststorage/MAZE/src/meshmerize_simulation/test/test_oracle.py" "-o" "cache_dir=/mnt/faststorage/MAZE/build/meshmerize_simulation/ament_cmake_pytest/arena_oracle/.cache" "--junit-xml=/mnt/faststorage/MAZE/build/meshmerize_simulation/test_results/meshmerize_simulation/arena_oracle.xunit.xml" "--junit-prefix=meshmerize_simulation"
+1: Working Directory: /mnt/faststorage/MAZE/build/meshmerize_simulation
+1: Test timeout computed to be: 60
+1: -- run_test.py: invoking following command in '/mnt/faststorage/MAZE/build/meshmerize_simulation':
+1:  - /usr/bin/python3 -u -m pytest /mnt/faststorage/MAZE/src/meshmerize_simulation/test/test_oracle.py -o cache_dir=/mnt/faststorage/MAZE/build/meshmerize_simulation/ament_cmake_pytest/arena_oracle/.cache --junit-xml=/mnt/faststorage/MAZE/build/meshmerize_simulation/test_results/meshmerize_simulation/arena_oracle.xunit.xml --junit-prefix=meshmerize_simulation
+1: ============================= test session starts ==============================
+1: platform linux -- Python 3.12.3, pytest-9.0.2, pluggy-1.6.0
+1: cachedir: build/meshmerize_simulation/ament_cmake_pytest/arena_oracle/.cache
+1: rootdir: /mnt/faststorage/MAZE
+1: plugins: ament-lint-0.17.5, ament-flake8-0.17.5, ament-copyright-0.17.5, ament-xmllint-0.17.5, launch-testing-3.4.11, launch-testing-ros-0.26.12, ament-pep257-0.17.5, asyncio-1.4.0, jaxtyping-0.3.11, anyio-4.12.1, colcon-core-0.21.1, cov-4.1.0
+1: asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+1: collected 1 item
+1: 
+1: ../../src/meshmerize_simulation/test/test_oracle.py .                    [100%]
+1: 
+1: - generated xml file: /mnt/faststorage/MAZE/build/meshmerize_simulation/test_results/meshmerize_simulation/arena_oracle.xunit.xml -
+1: ============================== 1 passed in 0.02s ===============================
+1: -- run_test.py: return code 0
+1: -- run_test.py: verify result file '/mnt/faststorage/MAZE/build/meshmerize_simulation/test_results/meshmerize_simulation/arena_oracle.xunit.xml'
+1/1 Test #1: arena_oracle .....................   Passed    1.04 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Label Time Summary:
+pytest    =   1.04 sec*proc (1 test)
+
+Total Test time (real) =   1.04 sec
+Finished <<< meshmerize_simulation [1.09s]
+
+Summary: 3 packages finished [3.80s]

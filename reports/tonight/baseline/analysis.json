@@ -1,0 +1,172 @@
+{
+  "source": "/mnt/faststorage/MAZE/reports/matches/harness-full-20261008-01",
+  "status": "pass",
+  "dry_seconds": 181.83100000000002,
+  "actual_seconds": 98.87699999999998,
+  "motion_seconds_estimated": {
+    "DRY_RUN": {
+      "TRACK": 58.35900000000002,
+      "PROBE": 48.62499999999996,
+      "TURN": 54.906,
+      "CLEAR": 20.03000000000001
+    },
+    "ACTUAL_RUN": {
+      "TRACK": 32.41900000000001,
+      "PROBE": 28.56099999999998,
+      "TURN": 28.236999999999995,
+      "CLEAR": 9.603000000000009
+    }
+  },
+  "motion_entries": {
+    "DRY_RUN": {
+      "TRACK": 35,
+      "PROBE": 31,
+      "TURN": 28,
+      "CLEAR": 34
+    },
+    "ACTUAL_RUN": {
+      "TRACK": 19,
+      "PROBE": 19,
+      "TURN": 16,
+      "CLEAR": 18
+    }
+  },
+  "timing_method": "Previous telemetry sample owns the interval until the next sample; phase boundaries are sampled.",
+  "oracle_distance_m": 6.755000000000001,
+  "learned_distance_m": 6.852997837746985,
+  "referee_actual_distance_m": 7.170293102431397,
+  "distance_excess_percent": 6.147936379443308,
+  "shortest_verified": false,
+  "global_shortest_certified": false,
+  "unexplored_ports": [
+    {
+      "node": 6,
+      "direction": 2
+    },
+    {
+      "node": 10,
+      "direction": 3
+    },
+    {
+      "node": 12,
+      "direction": 2
+    },
+    {
+      "node": 15,
+      "direction": 2
+    },
+    {
+      "node": 16,
+      "direction": 0
+    },
+    {
+      "node": 17,
+      "direction": 0
+    },
+    {
+      "node": 23,
+      "direction": 0
+    },
+    {
+      "node": 23,
+      "direction": 3
+    }
+  ],
+  "first_pad_entry_observed": true,
+  "maximum_centerline_deviation_m": 0.017585964254360414,
+  "samples_outside_25mm_centerline": 0,
+  "actual_samples_to_first_pad_entry": 9859,
+  "actual_distance_by_motion_estimated_m": {
+    "TRACK": 3.904484180006832,
+    "PROBE": 2.288721855589244,
+    "TURN": 0.2095446181527468,
+    "CLEAR": 0.7675424486825684
+  },
+  "oracle_vertex_visit_radius_m": 0.04,
+  "oracle_vertex_visits": [
+    [
+      0.7350000000000001,
+      -0.9650000000000003
+    ],
+    [
+      0.4650000000000001,
+      -0.9650000000000003
+    ],
+    [
+      0.4650000000000001,
+      -0.365
+    ],
+    [
+      0.665,
+      -0.365
+    ],
+    [
+      0.665,
+      0.03499999999999992
+    ],
+    [
+      0.9650000000000003,
+      0.03499999999999992
+    ],
+    [
+      0.9650000000000003,
+      0.2649999999999999
+    ],
+    [
+      0.665,
+      0.2649999999999999
+    ],
+    [
+      0.665,
+      0.585
+    ],
+    [
+      0.365,
+      0.585
+    ],
+    [
+      0.365,
+      0.9349999999999999
+    ],
+    [
+      0.06500000000000017,
+      0.9349999999999999
+    ],
+    [
+      0.06500000000000017,
+      0.5349999999999999
+    ],
+    [
+      0.06500000000000017,
+      0.23499999999999988
+    ],
+    [
+      -0.33499999999999996,
+      0.23499999999999988
+    ],
+    [
+      -0.6349999999999999,
+      0.23499999999999988
+    ],
+    [
+      -0.6349999999999999,
+      -0.06500000000000017
+    ],
+    [
+      -0.9349999999999999,
+      -0.06500000000000017
+    ],
+    [
+      -0.9349999999999999,
+      -0.9650000000000003
+    ],
+    [
+      -0.6499999999999999,
+      -0.9650000000000003
+    ]
+  ],
+  "oracle_vertex_invalid_jumps": [],
+  "nominal_route_from_oracle_vertex_visits_m": 6.755000000000001,
+  "topological_shortest_from_oracle_visits": true,
+  "limits": "CAD/contact model and sensor proxy; no measured motor curve, battery sag or ESP32 timing."
+}

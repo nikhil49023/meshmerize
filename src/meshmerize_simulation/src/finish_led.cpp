@@ -40,6 +40,7 @@ public:
     for(auto* color:{material->mutable_ambient(),material->mutable_diffuse(),material->mutable_emissive()}) {
       color->set_r(on?1:.08);color->set_g(0);color->set_b(0);color->set_a(1);
     }
+    material->mutable_emissive()->set_r(on?1:0);
     ecm.SetComponentData<gz::sim::components::VisualCmd>(visual,message);
   }
 };

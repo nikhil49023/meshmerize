@@ -1,0 +1,13 @@
+{
+  "wheel_radius_mm": 24.895020706725056,
+  "max_60rpm_linear_m_s": 0.15642002832642643,
+  "dry_straight_rpm": 42.19408518598869,
+  "actual_straight_rpm": 47.947824074987146,
+  "phase": "WAIT_ACTUAL",
+  "fault": "NONE",
+  "odom_samples": 403,
+  "maximum_measured_abs_wheel_rpm": 0.0,
+  "tracking_samples": 0,
+  "mean_tracking_left_rpm": null,
+  "mean_tracking_right_rpm": null
+}

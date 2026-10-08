@@ -1,0 +1,10 @@
+{
+  "status": "fail",
+  "stop_reason": "launch exited",
+  "wall_seconds": 0.4023880630002168,
+  "camera_frames": 0,
+  "final": {},
+  "truth": null,
+  "events": [],
+  "replacement_by_external_fixture": false
+}

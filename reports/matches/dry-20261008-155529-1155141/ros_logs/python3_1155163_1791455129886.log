@@ -1,0 +1,19 @@
+[INFO] [1791455129.916071725] [rosbag2_recorder]: Event publisher thread: Started
+[INFO] [1791455129.924664158] [rosbag2_recorder]: Starting recording to '/mnt/faststorage/MAZE/reports/matches/dry-20261008-155529-1155141/bag'
+[INFO] [1791455129.926988751] [rosbag2_recorder]: Listening for topics...
+[INFO] [1791455129.927055524] [rosbag2_recorder]: Recording...
+[INFO] [1791455129.927075461] [rosbag2_recorder]: Topics discovery started.
+[INFO] [1791455129.927119382] [rosbag2_recorder]: use_sim_time set, waiting for /clock before starting recording...
+[INFO] [1791455132.113909783] [rosbag2_recorder]: Sim time /clock found, starting recording.
+[INFO] [1791455132.117544180] [rosbag2_recorder]: Subscribed to topic '/clock'
+[INFO] [1791455132.122028604] [rosbag2_recorder]: Subscribed to topic '/imu/data'
+[INFO] [1791455132.123517858] [rosbag2_recorder]: Subscribed to topic '/meshmerize/score'
+[INFO] [1791455132.127169527] [rosbag2_recorder]: Subscribed to topic '/odom'
+[INFO] [1791455132.128956720] [rosbag2_recorder]: Subscribed to topic '/meshmerize_bot/downward_camera'
+[INFO] [1791455132.129943137] [rosbag2_recorder]: Subscribed to topic '/model/meshmerize_bot/odometry'
+[INFO] [1791455133.512490370] [rosbag2_recorder]: Subscribed to topic '/cmd_vel'
+[INFO] [1791455133.513833815] [rosbag2_recorder]: Subscribed to topic '/meshmerize/finish_led'
+[INFO] [1791455133.514773116] [rosbag2_recorder]: Subscribed to topic '/meshmerize/status'
+[INFO] [1791455133.517463273] [rosbag2_recorder]: Subscribed to topic '/meshmerize/reflectance'
+[INFO] [1791455133.517525628] [rosbag2_recorder]: All requested topics are subscribed. Stopping discovery...
+[INFO] [1791455133.517536748] [rosbag2_recorder]: Topics discovery stopped.

@@ -1,0 +1,256 @@
+{
+  "status": "fail",
+  "stop_reason": "unstable ground contact",
+  "wall_seconds": 10.8833331550004,
+  "camera_frames": 375,
+  "final": {
+    "linear": 0.0,
+    "angular": -1.5,
+    "phase": "DRY_RUN",
+    "motion": "TURN",
+    "fault": "NONE",
+    "led": false,
+    "nodes": 3,
+    "current_node": 2,
+    "replay_index": 0,
+    "route_distance": 0.0,
+    "shortest_certified": false,
+    "dry_elapsed": 7.340000000000001,
+    "actual_elapsed": 0.0,
+    "restarts": 0,
+    "match_elapsed": 7.340000000000001,
+    "pose": [
+      0.2842099006065933,
+      0.17906933146335124,
+      1.528262259797243
+    ],
+    "sensor_error": 0.0,
+    "sensor_flags": 0
+  },
+  "truth": [
+    0.4739322199017243,
+    -1.1630921769739218,
+    -0.016229670493950424,
+    -0.5337521332874219
+  ],
+  "events": [
+    {
+      "time": 0.022,
+      "truth": [
+        0.7346613701023893,
+        -0.965,
+        -7.203264120323599e-06,
+        3.141592653589793
+      ],
+      "linear": 0.0650676249017756,
+      "angular": -0.863186092278094,
+      "phase": "DRY_RUN",
+      "motion": "TRACK",
+      "fault": "NONE",
+      "led": false,
+      "nodes": 1,
+      "current_node": 0,
+      "replay_index": 0,
+      "route_distance": 0.0,
+      "shortest_certified": false,
+      "dry_elapsed": 0.0,
+      "actual_elapsed": 0.0,
+      "restarts": 0,
+      "match_elapsed": 0.0,
+      "pose": [
+        1.207775037153726e-06,
+        -2.731762632285942e-35,
+        -4.141295374450635e-21
+      ],
+      "sensor_error": -0.061656061368347614,
+      "sensor_flags": 9
+    },
+    {
+      "time": 1.72,
+      "truth": [
+        0.5736826956131336,
+        -0.9629737394169738,
+        1.228415150583001e-06,
+        3.138168598314461
+      ],
+      "linear": 0.07150000000000001,
+      "angular": 0.012180353281574883,
+      "phase": "DRY_RUN",
+      "motion": "PROBE",
+      "fault": "NONE",
+      "led": false,
+      "nodes": 1,
+      "current_node": 0,
+      "replay_index": 0,
+      "route_distance": 0.0,
+      "shortest_certified": false,
+      "dry_elapsed": 1.7,
+      "actual_elapsed": 0.0,
+      "restarts": 0,
+      "match_elapsed": 1.7,
+      "pose": [
+        0.16012447878694905,
+        -0.002000394444050266,
+        -0.004060117760524961
+      ],
+      "sensor_error": -1.850371707708594e-17,
+      "sensor_flags": 15
+    },
+    {
+      "time": 3.4,
+      "truth": [
+        0.45433501504839047,
+        -0.9630252889249112,
+        0.0002011765201805349,
+        -3.115822089906749
+      ],
+      "linear": 0.0,
+      "angular": 1.5,
+      "phase": "DRY_RUN",
+      "motion": "TURN",
+      "fault": "NONE",
+      "led": false,
+      "nodes": 2,
+      "current_node": 1,
+      "replay_index": 0,
+      "route_distance": 0.0,
+      "shortest_certified": false,
+      "dry_elapsed": 3.38,
+      "actual_elapsed": 0.0,
+      "restarts": 0,
+      "match_elapsed": 3.38,
+      "pose": [
+        0.2784457329624179,
+        -0.0020632803666509733,
+        0.019998818038238338
+      ],
+      "sensor_error": 0.0,
+      "sensor_flags": 0
+    },
+    {
+      "time": 4.86,
+      "truth": [
+        0.45593690251029106,
+        -0.9588547666371493,
+        0.00011261172038568024,
+        -1.5268819954827997
+      ],
+      "linear": 0.06038488343825064,
+      "angular": 0.45779496668988773,
+      "phase": "DRY_RUN",
+      "motion": "CLEAR",
+      "fault": "NONE",
+      "led": false,
+      "nodes": 2,
+      "current_node": 1,
+      "replay_index": 0,
+      "route_distance": 0.0,
+      "shortest_certified": false,
+      "dry_elapsed": 4.840000000000001,
+      "actual_elapsed": 0.0,
+      "restarts": 0,
+      "match_elapsed": 4.840000000000001,
+      "pose": [
+        0.28093220687542864,
+        -0.001948492776794735,
+        1.516709467366555
+      ],
+      "sensor_error": 0.17604790289566613,
+      "sensor_flags": 9
+    },
+    {
+      "time": 5.48,
+      "truth": [
+        0.45877151513856135,
+        -0.9976885848854685,
+        2.2355479398564193e-07,
+        -1.5044031323170124
+      ],
+      "linear": 0.11,
+      "angular": -7.68482496585934e-18,
+      "phase": "DRY_RUN",
+      "motion": "TRACK",
+      "fault": "NONE",
+      "led": false,
+      "nodes": 2,
+      "current_node": 1,
+      "replay_index": 0,
+      "route_distance": 0.0,
+      "shortest_certified": false,
+      "dry_elapsed": 5.460000000000001,
+      "actual_elapsed": 0.0,
+      "restarts": 0,
+      "match_elapsed": 5.460000000000001,
+      "pose": [
+        0.2818270560165478,
+        0.036269017288742746,
+        1.540852108792002
+      ],
+      "sensor_error": -3.0977204796272605e-18,
+      "sensor_flags": 9
+    },
+    {
+      "time": 5.9,
+      "truth": [
+        0.4613462304787612,
+        -1.0392902430548994,
+        1.2137163603424816e-06,
+        -1.5149779240716674
+      ],
+      "linear": 0.07150000000000001,
+      "angular": 0.12071513931732916,
+      "phase": "DRY_RUN",
+      "motion": "PROBE",
+      "fault": "NONE",
+      "led": false,
+      "nodes": 2,
+      "current_node": 1,
+      "replay_index": 0,
+      "route_distance": 0.0,
+      "shortest_certified": false,
+      "dry_elapsed": 5.880000000000001,
+      "actual_elapsed": 0.0,
+      "restarts": 0,
+      "match_elapsed": 5.880000000000001,
+      "pose": [
+        0.2832415017402268,
+        0.0780419430069063,
+        1.5305579470224535
+      ],
+      "sensor_error": 0.0,
+      "sensor_flags": 0
+    },
+    {
+      "time": 7.36,
+      "truth": [
+        0.47087411325533485,
+        -1.1406285116512969,
+        0.003112831165432633,
+        -1.447634568312341
+      ],
+      "linear": 0.0,
+      "angular": -1.5,
+      "phase": "DRY_RUN",
+      "motion": "TURN",
+      "fault": "NONE",
+      "led": false,
+      "nodes": 3,
+      "current_node": 2,
+      "replay_index": 0,
+      "route_distance": 0.0,
+      "shortest_certified": false,
+      "dry_elapsed": 7.340000000000001,
+      "actual_elapsed": 0.0,
+      "restarts": 0,
+      "match_elapsed": 7.340000000000001,
+      "pose": [
+        0.2842099006065933,
+        0.17906933146335124,
+        1.528262259797243
+      ],
+      "sensor_error": 0.0,
+      "sensor_flags": 0
+    }
+  ],
+  "replacement_by_external_fixture": false
+}

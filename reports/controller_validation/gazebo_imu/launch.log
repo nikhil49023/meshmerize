@@ -1,0 +1,106 @@
+[INFO] [launch]: All log files can be found below /home/nikhil/.ros/log/2026-10-08-11-56-11-025983-tuf-a15-422550
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [422593]
+[INFO] [parameter_bridge-2]: process started with pid [422594]
+[INFO] [competition_referee.py-3]: process started with pid [422595]
+[INFO] [meshmerize_runner-4]: process started with pid [422596]
+[meshmerize_runner-4] [INFO] [1791440771.915830883] [meshmerize_mission_runner]: Ready; /meshmerize/start begins DRY. Optional simulation_autostart is disabled by default.
+[parameter_bridge-2] [INFO] [1791440772.207257841] [meshmerize_bridge]: Creating GZ->ROS Bridge: [/imu/data (gz.msgs.IMU) -> /imu/data (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791440772.210357508] [meshmerize_bridge]: Creating ROS->GZ Bridge: [/meshmerize/finish_led (std_msgs/msg/Bool) -> /meshmerize/finish_led (gz.msgs.Boolean)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791440772.211324306] [meshmerize_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791440772.212462758] [meshmerize_bridge]: Creating GZ->ROS Bridge: [/model/meshmerize_bot/odometry (gz.msgs.Odometry) -> /model/meshmerize_bot/odometry (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791440772.214218588] [meshmerize_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791440772.214898522] [meshmerize_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791440772.215432989] [meshmerize_bridge]: Creating GZ->ROS Bridge: [/meshmerize_bot/downward_camera (gz.msgs.Image) -> /meshmerize_bot/downward_camera (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791440772.295369341] [meshmerize_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[gazebo-1] libEGL warning: pci id for fd 61: 10de:25a2, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 63: 10de:25a2, driver (null)
+[gazebo-1] pci id for fd 64: 10de:25a2, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 61: 10de:25a2, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 63: 10de:25a2, driver (null)
+[gazebo-1] pci id for fd 64: 10de:25a2, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 61: 10de:25a2, driver (null)
+[gazebo-1] 
+[parameter_bridge-2] [INFO] [1791440774.185585205] [meshmerize_bridge]: Passing message from ROS std_msgs/msg/Bool to Gazebo gz.msgs.Boolean (showing msg only once per type)
+[meshmerize_runner-4] [INFO] [1791440774.186117929] [meshmerize_mission_runner]: Phase DRY_RUN; fault=NONE; nodes=1
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [meshmerize_runner-4]: sending signal 'SIGINT' to process[meshmerize_runner-4]
+[INFO] [competition_referee.py-3]: sending signal 'SIGINT' to process[competition_referee.py-3]
+[INFO] [parameter_bridge-2]: sending signal 'SIGINT' to process[parameter_bridge-2]
+[INFO] [gazebo-1]: sending signal 'SIGINT' to process[gazebo-1]
+[parameter_bridge-2] [INFO] [1791440785.010542233] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[meshmerize_runner-4] Traceback (most recent call last):
+[meshmerize_runner-4]   File "/mnt/faststorage/MAZE/install/meshmerize_core/lib/meshmerize_core/meshmerize_runner", line 33, in <module>
+[meshmerize_runner-4]     sys.exit(load_entry_point('meshmerize_core==0.1.0', 'console_scripts', 'meshmerize_runner')())
+[meshmerize_runner-4]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[meshmerize_runner-4]   File "/mnt/faststorage/MAZE/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core/meshmerize_runner.py", line 212, in main
+[meshmerize_runner-4]     node.destroy_node()
+[meshmerize_runner-4]   File "/mnt/faststorage/MAZE/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core/meshmerize_runner.py", line 197, in destroy_node
+[meshmerize_runner-4]     self.publish_stop()
+[meshmerize_runner-4]   File "/mnt/faststorage/MAZE/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core/meshmerize_runner.py", line 194, in publish_stop
+[meshmerize_runner-4]     self.cmd_pub.publish(Twist())
+[meshmerize_runner-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/publisher.py", line 70, in publish
+[meshmerize_runner-4]     self.__publisher.publish(msg)
+[meshmerize_runner-4] rclpy._rclpy_pybind11.RCLError: Failed to publish: publisher's context is invalid, at ./src/rcl/publisher.c:423
+[meshmerize_runner-4] Error in sys.excepthook:
+[meshmerize_runner-4] Traceback (most recent call last):
+[meshmerize_runner-4]   File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 228, in partial_apport_excepthook
+[meshmerize_runner-4]     return apport_excepthook(binary, exc_type, exc_obj, exc_tb)
+[meshmerize_runner-4]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[meshmerize_runner-4]   File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 66, in apport_excepthook
+[meshmerize_runner-4]     import apport.report
+[meshmerize_runner-4]   File "/usr/lib/python3/dist-packages/apport/__init__.py", line 7, in <module>
+[meshmerize_runner-4]     from apport.packaging_impl import impl as packaging
+[meshmerize_runner-4]   File "/usr/lib/python3/dist-packages/apport/packaging_impl/__init__.py", line 7, in <module>
+[meshmerize_runner-4]     from apport.packaging import PackageInfo
+[meshmerize_runner-4]   File "/usr/lib/python3/dist-packages/apport/packaging.py", line 14, in <module>
+[meshmerize_runner-4]     import subprocess
+[meshmerize_runner-4]   File "/usr/lib/python3.12/subprocess.py", line 49, in <module>
+[parameter_bridge-2] [INFO] [1791440785.013463716] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[meshmerize_runner-4]     import signal
+[meshmerize_runner-4]   File "/usr/lib/python3.12/signal.py", line 7, in <module>
+[meshmerize_runner-4]     _IntEnum._convert_(
+[meshmerize_runner-4]   File "/usr/lib/python3.12/enum.py", line 949, in _convert_
+[meshmerize_runner-4]     cls = _simple_enum(etype=cls, boundary=boundary or KEEP)(tmp_cls)
+[meshmerize_runner-4]           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[meshmerize_runner-4]   File "/usr/lib/python3.12/enum.py", line 1747, in convert_class
+[meshmerize_runner-4]     if _is_dunder(name) or _is_private(cls_name, name) or _is_sunder(name) or _is_descriptor(obj):
+[meshmerize_runner-4]                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[meshmerize_runner-4]   File "/usr/lib/python3.12/enum.py", line 79, in _is_private
+[meshmerize_runner-4]     def _is_private(cls_name, name):
+[meshmerize_runner-4]     
+[meshmerize_runner-4] KeyboardInterrupt
+[meshmerize_runner-4] 
+[meshmerize_runner-4] Original exception was:
+[meshmerize_runner-4] Traceback (most recent call last):
+[meshmerize_runner-4]   File "/mnt/faststorage/MAZE/install/meshmerize_core/lib/meshmerize_core/meshmerize_runner", line 33, in <module>
+[meshmerize_runner-4]     sys.exit(load_entry_point('meshmerize_core==0.1.0', 'console_scripts', 'meshmerize_runner')())
+[meshmerize_runner-4]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[meshmerize_runner-4]   File "/mnt/faststorage/MAZE/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core/meshmerize_runner.py", line 212, in main
+[meshmerize_runner-4]     node.destroy_node()
+[meshmerize_runner-4]   File "/mnt/faststorage/MAZE/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core/meshmerize_runner.py", line 197, in destroy_node
+[meshmerize_runner-4]     self.publish_stop()
+[meshmerize_runner-4]   File "/mnt/faststorage/MAZE/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core/meshmerize_runner.py", line 194, in publish_stop
+[meshmerize_runner-4]     self.cmd_pub.publish(Twist())
+[meshmerize_runner-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/publisher.py", line 70, in publish
+[meshmerize_runner-4]     self.__publisher.publish(msg)
+[meshmerize_runner-4] rclpy._rclpy_pybind11.RCLError: Failed to publish: publisher's context is invalid, at ./src/rcl/publisher.c:423
+[competition_referee.py-3] Traceback (most recent call last):
+[competition_referee.py-3]   File "/mnt/faststorage/MAZE/install/meshmerize_simulation/lib/meshmerize_simulation/competition_referee.py", line 98, in <module>
+[competition_referee.py-3]     if __name__=='__main__':main()
+[competition_referee.py-3]                             ^^^^^^
+[competition_referee.py-3]   File "/mnt/faststorage/MAZE/install/meshmerize_simulation/lib/meshmerize_simulation/competition_referee.py", line 97, in main
+[competition_referee.py-3]     finally:node.destroy_node();rclpy.shutdown()
+[competition_referee.py-3]             ^^^^^^^^^^^^^^^^^^^
+[competition_referee.py-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1968, in destroy_node
+[competition_referee.py-3]     self.__node.destroy_when_not_in_use()
+[competition_referee.py-3] KeyboardInterrupt
+[ERROR] [competition_referee.py-3]: process has died [pid 422595, exit code -2, cmd '/mnt/faststorage/MAZE/install/meshmerize_simulation/lib/meshmerize_simulation/competition_referee.py --ros-args --params-file /tmp/launch_params_rj6chumx'].
+[INFO] [parameter_bridge-2]: process has finished cleanly [pid 422594]
+[ERROR] [meshmerize_runner-4]: process has died [pid 422596, exit code 1, cmd '/mnt/faststorage/MAZE/install/meshmerize_core/lib/meshmerize_core/meshmerize_runner --ros-args -r __node:=meshmerize_mission_runner --params-file /mnt/faststorage/MAZE/install/meshmerize_bringup/share/meshmerize_bringup/config/mission.yaml --params-file /tmp/launch_params_tjm6gyxv'].
+[INFO] [gazebo-1]: process has finished cleanly [pid 422593]
+[INFO] [launch]: process[gazebo-1] was required: shutting down launched system

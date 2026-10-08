@@ -1,0 +1,270 @@
+{
+  "results": [
+    {
+      "variant": "baseline",
+      "seed": 0,
+      "status": "pass",
+      "fault": "NONE",
+      "dry_s": 176.7000000000166,
+      "actual_s": 94.86000000002355,
+      "independent_shortest_verified": true,
+      "on_track": true,
+      "wheel_cap_obeyed": true
+    },
+    {
+      "variant": "baseline",
+      "seed": 1,
+      "status": "pass",
+      "fault": "NONE",
+      "dry_s": 182.2000000000194,
+      "actual_s": 98.4200000000125,
+      "independent_shortest_verified": true,
+      "on_track": true,
+      "wheel_cap_obeyed": true
+    },
+    {
+      "variant": "baseline",
+      "seed": 2,
+      "status": "pass",
+      "fault": "NONE",
+      "dry_s": 181.440000000019,
+      "actual_s": 98.18000000001379,
+      "independent_shortest_verified": true,
+      "on_track": true,
+      "wheel_cap_obeyed": true
+    },
+    {
+      "variant": "baseline",
+      "seed": 3,
+      "status": "pass",
+      "fault": "NONE",
+      "dry_s": 181.36000000001897,
+      "actual_s": 98.50000000001361,
+      "independent_shortest_verified": true,
+      "on_track": true,
+      "wheel_cap_obeyed": true
+    },
+    {
+      "variant": "baseline",
+      "seed": 4,
+      "status": "pass",
+      "fault": "NONE",
+      "dry_s": 182.04000000001932,
+      "actual_s": 98.42000000001272,
+      "independent_shortest_verified": true,
+      "on_track": true,
+      "wheel_cap_obeyed": true
+    },
+    {
+      "variant": "probe_only",
+      "seed": 0,
+      "status": "pass",
+      "fault": "NONE",
+      "dry_s": 166.66000000001145,
+      "actual_s": 88.7200000000434,
+      "independent_shortest_verified": true,
+      "on_track": true,
+      "wheel_cap_obeyed": true
+    },
+    {
+      "variant": "probe_only",
+      "seed": 1,
+      "status": "fail",
+      "fault": "REPLAY_MISMATCH",
+      "dry_s": 173.26000000001483,
+      "actual_s": 15.260000000007807,
+      "independent_shortest_verified": false,
+      "on_track": true,
+      "wheel_cap_obeyed": true
+    },
+    {
+      "variant": "probe_only",
+      "seed": 2,
+      "status": "pass",
+      "fault": "NONE",
+      "dry_s": 173.0200000000147,
+      "actual_s": 93.70000000002983,
+      "independent_shortest_verified": true,
+      "on_track": true,
+      "wheel_cap_obeyed": true
+    },
+    {
+      "variant": "probe_only",
+      "seed": 3,
+      "status": "pass",
+      "fault": "NONE",
+      "dry_s": 173.12000000001476,
+      "actual_s": 93.28000000003007,
+      "independent_shortest_verified": true,
+      "on_track": true,
+      "wheel_cap_obeyed": true
+    },
+    {
+      "variant": "probe_only",
+      "seed": 4,
+      "status": "fail",
+      "fault": "REPLAY_MISMATCH",
+      "dry_s": 173.30000000001485,
+      "actual_s": 15.420000000007889,
+      "independent_shortest_verified": false,
+      "on_track": true,
+      "wheel_cap_obeyed": true
+    },
+    {
+      "variant": "turn_only",
+      "seed": 0,
+      "status": "pass",
+      "fault": "NONE",
+      "dry_s": 171.74000000001405,
+      "actual_s": 91.96000000003323,
+      "independent_shortest_verified": true,
+      "on_track": true,
+      "wheel_cap_obeyed": true
+    },
+    {
+      "variant": "turn_only",
+      "seed": 1,
+      "status": "pass",
+      "fault": "NONE",
+      "dry_s": 177.46000000001698,
+      "actual_s": 95.80000000002161,
+      "independent_shortest_verified": true,
+      "on_track": true,
+      "wheel_cap_obeyed": true
+    },
+    {
+      "variant": "turn_only",
+      "seed": 2,
+      "status": "pass",
+      "fault": "NONE",
+      "dry_s": 177.1200000000168,
+      "actual_s": 95.78000000002211,
+      "independent_shortest_verified": true,
+      "on_track": true,
+      "wheel_cap_obeyed": true
+    },
+    {
+      "variant": "turn_only",
+      "seed": 3,
+      "status": "pass",
+      "fault": "NONE",
+      "dry_s": 176.64000000001656,
+      "actual_s": 95.68000000002289,
+      "independent_shortest_verified": true,
+      "on_track": true,
+      "wheel_cap_obeyed": true
+    },
+    {
+      "variant": "turn_only",
+      "seed": 4,
+      "status": "pass",
+      "fault": "NONE",
+      "dry_s": 177.34000000001691,
+      "actual_s": 95.86000000002173,
+      "independent_shortest_verified": true,
+      "on_track": true,
+      "wheel_cap_obeyed": true
+    },
+    {
+      "variant": "combined",
+      "seed": 0,
+      "status": "pass",
+      "fault": "NONE",
+      "dry_s": 161.6800000000089,
+      "actual_s": 85.8200000000439,
+      "independent_shortest_verified": true,
+      "on_track": true,
+      "wheel_cap_obeyed": true
+    },
+    {
+      "variant": "combined",
+      "seed": 1,
+      "status": "pass",
+      "fault": "NONE",
+      "dry_s": 168.48000000001238,
+      "actual_s": 91.56000000003823,
+      "independent_shortest_verified": true,
+      "on_track": true,
+      "wheel_cap_obeyed": true
+    },
+    {
+      "variant": "combined",
+      "seed": 2,
+      "status": "fail",
+      "fault": "REPLAY_MISMATCH",
+      "dry_s": 168.56000000001242,
+      "actual_s": 30.22000000001546,
+      "independent_shortest_verified": false,
+      "on_track": true,
+      "wheel_cap_obeyed": true
+    },
+    {
+      "variant": "combined",
+      "seed": 3,
+      "status": "pass",
+      "fault": "NONE",
+      "dry_s": 168.40000000001234,
+      "actual_s": 90.36000000003943,
+      "independent_shortest_verified": true,
+      "on_track": true,
+      "wheel_cap_obeyed": true
+    },
+    {
+      "variant": "combined",
+      "seed": 4,
+      "status": "fail",
+      "fault": "REPLAY_MISMATCH",
+      "dry_s": 168.5400000000124,
+      "actual_s": 15.020000000007684,
+      "independent_shortest_verified": false,
+      "on_track": true,
+      "wheel_cap_obeyed": true
+    }
+  ],
+  "summary": {
+    "baseline": {
+      "completed": 5,
+      "attempted": 5,
+      "shortest_verified": 5,
+      "on_track": 5,
+      "median_actual_s": 98.4200000000125,
+      "worst_actual_s": 98.50000000001361,
+      "parameters": {}
+    },
+    "probe_only": {
+      "completed": 3,
+      "attempted": 5,
+      "shortest_verified": 3,
+      "on_track": 3,
+      "median_actual_s": 93.28000000003007,
+      "worst_actual_s": 93.70000000002983,
+      "parameters": {
+        "probe_speed_ratio": 0.82
+      }
+    },
+    "turn_only": {
+      "completed": 5,
+      "attempted": 5,
+      "shortest_verified": 5,
+      "on_track": 5,
+      "median_actual_s": 95.78000000002211,
+      "worst_actual_s": 95.86000000002173,
+      "parameters": {
+        "turn_gain": 4.0
+      }
+    },
+    "combined": {
+      "completed": 3,
+      "attempted": 5,
+      "shortest_verified": 3,
+      "on_track": 3,
+      "median_actual_s": 90.36000000003943,
+      "worst_actual_s": 91.56000000003823,
+      "parameters": {
+        "probe_speed_ratio": 0.82,
+        "turn_gain": 4.0
+      }
+    }
+  },
+  "scope": "One training topology; seeded noise, response and imbalance assumptions. No hardware or competition readiness claim."
+}

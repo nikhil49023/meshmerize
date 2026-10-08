@@ -2,27 +2,34 @@
 
 The original project was a loose collection of Python modules and Gazebo files.
 It had no ROS package manifests, ament installation or colcon workspace source
-tree. It is now a ROS 2 Jazzy workspace with four independently discoverable
+tree. It is now a ROS 2 Jazzy workspace with six independently discoverable
 packages under `src/`.
 
 ## Package boundaries
+
+- `meshmerize_controller` owns the dependency-free shared C++ controller, C ABI
+  library and host tests. Both the ROS adapter and ESP32 target use this logic.
+- `meshmerize_firmware` owns the standalone PlatformIO ESP32 adapter and measured
+  hardware configuration, separate L298 bench target, serial capture tools and
+  blank measurement sheets. Firmware build output goes under root `build/`.
 
 - `meshmerize_core` is an `ament_python` package. Python sources belong under
   `meshmerize_core/meshmerize_core/`. `setup.py` registers the mission executable;
   `setup.cfg` installs it under `lib/meshmerize_core` for `ros2 run`.
 - `meshmerize_description` owns the robot SDF and its Gazebo model metadata.
   Keep robot meshes and textures inside this model directory as they are added.
+  The separate `models/hardware_prototype/` directory holds the adjustable
+  OpenSCAD study layout; it does not replace the reference CAD model.
 - `meshmerize_simulation` owns arena models, textures, worlds, metric layout
-  configuration and generation/verification scripts. Runtime assets are
+configuration, independent referee, LED system and generation/verification scripts. Runtime assets are
   installed under `share/meshmerize_simulation`.
 - `meshmerize_bringup` owns launch files, the bridge topic mappings and mission
   parameters. It composes the other packages and contains no control algorithm.
 
-Dependencies flow from bringup to core and simulation, and from simulation to
-description. Core does not import arena geometry or installed model resources.
-Its existing scoring helper is retained as part of the current prototype; the
-future independent simulator referee specified in the project plan is separate
-work.
+Dependencies flow from bringup to core and simulation, from core/firmware to
+controller, and from simulation to description/core. Core does not import
+arena geometry or referee resources. The simulator referee independently
+observes ground truth and never supplies a map to the robot.
 
 ## Relocation map
 

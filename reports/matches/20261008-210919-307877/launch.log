@@ -1,0 +1,65 @@
+[INFO] [launch]: All log files can be found below /mnt/faststorage/MAZE/reports/matches/20261008-210919-307877/ros_logs/2026-10-08-21-09-19-836413-tuf-a15-359055
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [359175]
+[INFO] [parameter_bridge-2]: process started with pid [359176]
+[INFO] [competition_referee.py-3]: process started with pid [359177]
+[INFO] [meshmerize_runner-4]: process started with pid [359178]
+[gazebo-1] QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-nikhil'
+[parameter_bridge-2] [INFO] [1791473961.061732237] [meshmerize_bridge]: Creating GZ->ROS Bridge: [/imu/data (gz.msgs.IMU) -> /imu/data (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791473961.068681024] [meshmerize_bridge]: Creating ROS->GZ Bridge: [/meshmerize/finish_led (std_msgs/msg/Bool) -> /meshmerize/finish_led (gz.msgs.Boolean)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791473961.071302838] [meshmerize_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791473961.074284499] [meshmerize_bridge]: Creating GZ->ROS Bridge: [/model/meshmerize_bot/odometry (gz.msgs.Odometry) -> /model/meshmerize_bot/odometry (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791473961.078141631] [meshmerize_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791473961.079640356] [meshmerize_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791473961.081090562] [meshmerize_bridge]: Creating GZ->ROS Bridge: [/meshmerize_bot/downward_camera (gz.msgs.Image) -> /meshmerize_bot/downward_camera (sensor_msgs/msg/Image)] (Lazy 0)
+[meshmerize_runner-4] [INFO] [1791473961.085529811] [meshmerize_mission_runner]: Ready; /meshmerize/start begins DRY. Optional simulation_autostart is disabled by default.
+[gazebo-1] libEGL warning: pci id for fd 76: 10de:25a2, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 77: 10de:25a2, driver (null)
+[gazebo-1] pci id for fd 78: 10de:25a2, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 76: 10de:25a2, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 77: 10de:25a2, driver (null)
+[gazebo-1] pci id for fd 78: 10de:25a2, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 76: 10de:25a2, driver (null)
+[gazebo-1] 
+[gazebo-1] libEGL warning: pci id for fd 105: 10de:25a2, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 106: 10de:25a2, driver (null)
+[gazebo-1] pci id for fd 107: 10de:25a2, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 105: 10de:25a2, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 106: 10de:25a2, driver (null)
+[gazebo-1] pci id for fd 107: 10de:25a2, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 105: 10de:25a2, driver (null)
+[gazebo-1] 
+[parameter_bridge-2] [INFO] [1791473963.754122236] [meshmerize_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[parameter_bridge-2] [INFO] [1791473964.173064908] [meshmerize_bridge]: Passing message from ROS std_msgs/msg/Bool to Gazebo gz.msgs.Boolean (showing msg only once per type)
+[meshmerize_runner-4] [INFO] [1791473964.173737554] [meshmerize_mission_runner]: Phase READY_DRY; fault=NONE; nodes=0
+[meshmerize_runner-4] [INFO] [1791473965.201858444] [meshmerize_mission_runner]: Phase DRY_RUN; fault=NONE; nodes=1
+[meshmerize_runner-4] [INFO] [1791474143.248712817] [meshmerize_mission_runner]: Phase WAIT_ACTUAL; fault=NONE; nodes=28
+[meshmerize_runner-4] [INFO] [1791474144.474390622] [meshmerize_mission_runner]: Phase ACTUAL_RUN; fault=NONE; nodes=28
+[meshmerize_runner-4] [INFO] [1791474176.631076919] [meshmerize_mission_runner]: Phase FAULT; fault=REPLAY_MISMATCH; nodes=28
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [meshmerize_runner-4]: sending signal 'SIGINT' to process[meshmerize_runner-4]
+[INFO] [competition_referee.py-3]: sending signal 'SIGINT' to process[competition_referee.py-3]
+[INFO] [parameter_bridge-2]: sending signal 'SIGINT' to process[parameter_bridge-2]
+[INFO] [gazebo-1]: sending signal 'SIGINT' to process[gazebo-1]
+[parameter_bridge-2] [INFO] [1791474176.767655822] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[parameter_bridge-2] [INFO] [1791474176.772514726] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [parameter_bridge-2]: process has finished cleanly [pid 359176]
+[INFO] [competition_referee.py-3]: process has finished cleanly [pid 359177]
+[INFO] [meshmerize_runner-4]: process has finished cleanly [pid 359178]
+[gazebo-1] /opt/ros/jazzy/opt/gz_sim_vendor/lib/ruby/gz/cmdsim8.rb:201:in `kill': No such process (Errno::ESRCH)
+[gazebo-1] 	from /opt/ros/jazzy/opt/gz_sim_vendor/lib/ruby/gz/cmdsim8.rb:201:in `killProcess'
+[gazebo-1] 	from /opt/ros/jazzy/opt/gz_sim_vendor/lib/ruby/gz/cmdsim8.rb:569:in `handle_signal'
+[gazebo-1] 	from /opt/ros/jazzy/opt/gz_sim_vendor/lib/ruby/gz/cmdsim8.rb:574:in `block in execute'
+[gazebo-1] 	from /opt/ros/jazzy/opt/gz_sim_vendor/lib/ruby/gz/cmdsim8.rb:584:in `wait2'
+[gazebo-1] 	from /opt/ros/jazzy/opt/gz_sim_vendor/lib/ruby/gz/cmdsim8.rb:584:in `execute'
+[gazebo-1] 	from /opt/ros/jazzy/opt/gz_tools_vendor/bin/gz:316:in `<main>'
+[ERROR] [gazebo-1]: process has died [pid 359175, exit code 1, cmd 'gz sim -r -v 1 /mnt/faststorage/MAZE/src/meshmerize_simulation/worlds/meshmerize_world.sdf'].
+[INFO] [launch]: process[gazebo-1] was required: shutting down launched system

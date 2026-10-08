@@ -1,0 +1,16 @@
+1791468728.7170730 [INFO] [launch]: All log files can be found below /mnt/faststorage/MAZE/reports/tonight/gazebo-candidate-02/ros_logs/2026-10-08-19-42-08-716041-tuf-a15-131953
+1791468728.7172523 [INFO] [launch]: Default logging verbosity is set to INFO
+1791468728.7971299 [INFO] [gazebo-1]: process started with pid [131956]
+1791468728.7972879 [INFO] [parameter_bridge-2]: process started with pid [131957]
+1791468728.7973700 [INFO] [competition_referee.py-3]: process started with pid [131958]
+1791468728.7974401 [INFO] [meshmerize_runner-4]: process started with pid [131959]
+1791468804.6362343 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1791468804.6380601 [INFO] [meshmerize_runner-4]: sending signal 'SIGINT' to process[meshmerize_runner-4]
+1791468804.6385355 [INFO] [competition_referee.py-3]: sending signal 'SIGINT' to process[competition_referee.py-3]
+1791468804.6389494 [INFO] [parameter_bridge-2]: sending signal 'SIGINT' to process[parameter_bridge-2]
+1791468804.6393626 [INFO] [gazebo-1]: sending signal 'SIGINT' to process[gazebo-1]
+1791468804.7483981 [INFO] [parameter_bridge-2]: process has finished cleanly [pid 131957]
+1791468804.7989922 [INFO] [competition_referee.py-3]: process has finished cleanly [pid 131958]
+1791468804.8225656 [INFO] [meshmerize_runner-4]: process has finished cleanly [pid 131959]
+1791468804.8454406 [INFO] [gazebo-1]: process has finished cleanly [pid 131956]
+1791468804.8457301 [INFO] [launch]: process[gazebo-1] was required: shutting down launched system

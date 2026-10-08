@@ -18,7 +18,7 @@ class SensorSample:
 
 
 class QTREmulator:
-    def __init__(self, num_sensors=6, span_px=110, y_sample_ratio=0.50,
+    def __init__(self, num_sensors=6, span_px=132, y_sample_ratio=0.50,
                  black_level=15.0, white_level=190.0):
         if num_sensors < 3 or span_px <= 0 or not 0 <= y_sample_ratio < 1:
             raise ValueError("Invalid sensor sampling geometry")
@@ -42,16 +42,18 @@ class QTREmulator:
                                     max(0, int(x) - 1):min(w, int(x) + 2)].mean()) for x in xs)
         total, flags = sum(readings), 0
         error = 0.0
-        if total > 0.4:
+        contrast = max(readings) - min(readings)
+        if total > 0.4 and (contrast > 0.25 or min(readings) > 0.65):
             flags |= LINE
             error = sum((1 - 2 * i / (self.num_sensors - 1)) * v for i, v in enumerate(readings)) / total
         middle = self.num_sensors // 2
-        center_active = max(readings[max(0, middle - 1):middle + 1]) > 0.60
+        center_active = bool(flags & LINE) and max(readings[max(0, middle - 1):middle + 1]) > 0.60
         if center_active:
             flags |= STRAIGHT
-        if readings[0] > 0.60 and center_active:
+        both_center = flags & LINE and min(readings[max(0, middle - 1):middle + 1]) > 0.60
+        if readings[0] > 0.60 and both_center:
             flags |= LEFT
-        if readings[-1] > 0.60 and center_active:
+        if readings[-1] > 0.60 and both_center:
             flags |= RIGHT
         roi = norm[h // 8:h * 7 // 8, w // 8:w * 7 // 8]
         if float((roi > 0.65).mean()) > 0.90 and all(v > 0.65 for v in readings):

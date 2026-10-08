@@ -1,0 +1,14 @@
+Output: /mnt/faststorage/MAZE/reports/matches/harness-smoke-20261008-01
+Monitor: source /mnt/faststorage/MAZE/reports/matches/harness-smoke-20261008-01/run_environment.sh
+DDS domain 76; Gazebo partition meshmerize-match-19ffc09628074da4b15d36bb590bd25f
+{
+  "status": "fail",
+  "stop_reason": "module 'rosbag2_py' has no attribute 'QoS'",
+  "output_dir": "/mnt/faststorage/MAZE/reports/matches/harness-smoke-20261008-01",
+  "wall_seconds": 0.16557804100011708,
+  "shutdown": {
+    "launch_returncode": null,
+    "signals": [],
+    "remaining_pids": []
+  }
+}

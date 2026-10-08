@@ -1,0 +1,20 @@
+Output: /mnt/faststorage/MAZE/reports/controller_validation/harness_deadline_check
+Monitor: source /mnt/faststorage/MAZE/reports/controller_validation/harness_deadline_check/run_environment.sh
+DDS domain 61; Gazebo partition meshmerize-match-173f8b7bf82a48bc8e0019514eb2cecf
+{"sim_s": 0.492, "wall_s": 4.485805469998013, "event": "controller_transition", "phase": "READY_DRY", "motion": "TRACK", "node": -1, "fault": "NONE"}
+{"sim_s": 1.0, "wall_s": 5.023699387998931, "event": "inputs_ready", "topics": ["/clock", "/odom", "/imu/data", "/model/meshmerize_bot/odometry", "/meshmerize_bot/downward_camera", "/cmd_vel", "/meshmerize/reflectance", "/meshmerize/status", "/meshmerize/score", "/meshmerize/finish_led"]}
+{"sim_s": 1.003, "wall_s": 5.027457151998533, "event": "dry_start_accepted", "response": "START accepted"}
+{"sim_s": 1.101, "wall_s": 5.12703810399762, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 0, "fault": "NONE"}
+{
+  "status": "fail",
+  "stop_reason": "simulation deadline",
+  "output_dir": "/mnt/faststorage/MAZE/reports/controller_validation/harness_deadline_check",
+  "wall_seconds": 6.6163407519998145,
+  "shutdown": {
+    "launch_returncode": 0,
+    "signals": [
+      "SIGINT"
+    ],
+    "remaining_pids": []
+  }
+}

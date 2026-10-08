@@ -1,0 +1,64 @@
+{
+  "status": {
+    "linear": 0.0,
+    "angular": 0.0,
+    "phase": "COMPLETED",
+    "motion": "PROBE",
+    "fault": "NONE",
+    "led": true,
+    "nodes": 2,
+    "current_node": 1,
+    "replay_index": 1,
+    "route_distance": 0.6177723232764919,
+    "shortest_certified": true,
+    "dry_elapsed": 6.380000000000001,
+    "actual_elapsed": 5.6819999999999995,
+    "restarts": 0,
+    "match_elapsed": 13.202
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": 0,
+        "x": 0.0,
+        "y": 0.0,
+        "ports": 1,
+        "neighbors": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "lengths": [
+          0.6177723232764919,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": 1,
+        "x": 0.6177723232764919,
+        "y": -1.5233192117561273e-12,
+        "ports": 4,
+        "neighbors": [
+          -1,
+          -1,
+          0,
+          -1
+        ],
+        "lengths": [
+          0.0,
+          0.0,
+          0.6177723232764919,
+          0.0
+        ]
+      }
+    ],
+    "route": [
+      0,
+      1
+    ]
+  },
+  "clock_resume_supported": false
+}

@@ -1,0 +1,59 @@
+{
+  "status": "fail",
+  "stop_reason": "startup failed",
+  "output_dir": "/mnt/faststorage/MAZE/reports/matches/harness-smoke-20261008-01",
+  "input_files": {
+    "world.sdf": {
+      "source": "/mnt/faststorage/MAZE/src/meshmerize_simulation/worlds/smoke_world.sdf",
+      "sha256": "935e0e6586021cadc780f3f3980076dbe02aa5a7ec1b90ff9ae3fdd8fe4085d6"
+    },
+    "layout.json": {
+      "source": "/mnt/faststorage/MAZE/src/meshmerize_simulation/config/smoke_layout.json",
+      "sha256": "7356b146f8495ae4355b8ff19d7878059183f8c46338eac53fd72a42e1691894"
+    },
+    "mission.yaml": {
+      "source": "/mnt/faststorage/MAZE/src/meshmerize_bringup/config/mission.yaml",
+      "sha256": "2104ccdc5ce1171a649037d6151b60d3247d990a16e466f8f8e1953714e99045"
+    },
+    "model.sdf": {
+      "source": "/mnt/faststorage/MAZE/src/meshmerize_description/models/meshmerize_bot/model.sdf",
+      "sha256": "2b8066f525b53fd6ee072013d730b46eaa262927f8ecb3483116dc96fe0561f9"
+    },
+    "cad_manifest.json": {
+      "source": "/mnt/faststorage/MAZE/src/meshmerize_description/models/meshmerize_bot/cad_manifest.json",
+      "sha256": "43827f5162a784b84033749d5cbd7d5feb3bf1d05a3f3929675a40ea634908a2"
+    },
+    "hardware_config.hpp": {
+      "source": "/mnt/faststorage/MAZE/src/meshmerize_firmware/include/hardware_config.hpp",
+      "sha256": "1ec56aa0171f3ebdf58f06ad0982d6389881bc936c84ee80bbde6472a04cce42"
+    },
+    "libmeshmerize_control.so": {
+      "source": "/mnt/faststorage/MAZE/install/meshmerize_controller/lib/libmeshmerize_control.so",
+      "sha256": "68fd3cbaf551e9b6dafd9e257fc9278c7d87b8d1f7a6b1058c715c7112c92a76"
+    }
+  },
+  "configuration": {
+    "utc_start": "2026-10-08T09:43:55.640112+00:00",
+    "launch_command": [
+      "ros2",
+      "launch",
+      "meshmerize_bringup",
+      "meshmerize.launch.py",
+      "simulation_autostart:=false",
+      "referee:=true",
+      "use_sim_time:=true",
+      "world:=/mnt/faststorage/MAZE/src/meshmerize_simulation/worlds/smoke_world.sdf",
+      "referee_layout:=/mnt/faststorage/MAZE/src/meshmerize_simulation/config/smoke_layout.json",
+      "params_file:=/mnt/faststorage/MAZE/src/meshmerize_bringup/config/mission.yaml",
+      "session_directory:=/mnt/faststorage/MAZE/reports/matches/harness-smoke-20261008-01/session",
+      "gz_args:=-r -s --headless-rendering -v 1"
+    ],
+    "ros_domain_id": "76",
+    "gz_partition": "meshmerize-match-19ffc09628074da4b15d36bb590bd25f",
+    "gui": false,
+    "bag_enabled": true,
+    "bag_images": true,
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "prototype_level": "software in loop with CAD/contact and sensor simulation; ESP32 electronics not emulated"
+  }
+}

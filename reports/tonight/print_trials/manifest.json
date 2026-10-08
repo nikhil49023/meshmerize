@@ -1,0 +1,46 @@
+{
+  "units": "mm",
+  "calibrated": false,
+  "parts": [
+    {
+      "file": "sensor_height_2mm.stl",
+      "dimensions_mm": [
+        20,
+        10,
+        2
+      ]
+    },
+    {
+      "file": "sensor_height_3mm.stl",
+      "dimensions_mm": [
+        20,
+        10,
+        3
+      ]
+    },
+    {
+      "file": "sensor_height_4mm.stl",
+      "dimensions_mm": [
+        20,
+        10,
+        4
+      ]
+    },
+    {
+      "file": "sensor_height_5mm.stl",
+      "dimensions_mm": [
+        20,
+        10,
+        5
+      ]
+    },
+    {
+      "file": "sensor_height_6mm.stl",
+      "dimensions_mm": [
+        20,
+        10,
+        6
+      ]
+    }
+  ]
+}

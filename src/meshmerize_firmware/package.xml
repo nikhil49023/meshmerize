@@ -5,5 +5,8 @@
   <maintainer email="nikhil@localhost.localdomain">Nikhil</maintainer><license>Proprietary</license>
   <buildtool_depend>ament_cmake</buildtool_depend>
   <depend>meshmerize_controller</depend>
+  <exec_depend>python3-serial</exec_depend>
+  <test_depend>ament_cmake_pytest</test_depend>
+  <test_depend>python3-pytest</test_depend>
   <export><build_type>ament_cmake</build_type></export>
 </package>

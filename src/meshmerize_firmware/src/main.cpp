@@ -4,6 +4,7 @@
 #include <Arduino.h>
 #include <Preferences.h>
 #include <WiFi.h>
+#include <Wire.h>
 #include <esp_task_wdt.h>
 #include "hardware_config.hpp"
 using namespace meshmerize;
@@ -23,9 +24,12 @@ struct Calibration { uint32_t magic=0x43414c32; double black[6]{},white[6]{}; ui
 std::array<double,6> minimum{},maximum{};
 bool calibrating=false, saved_route=false;
 double calibration_start=0, left_integral=0, right_integral=0;
+bool imu_ready=false;
+double gyro_bias=0;
 volatile int32_t left_ticks=0,right_ticks=0;
 volatile uint8_t left_ab=0,right_ab=0;
 portMUX_TYPE encoder_lock=portMUX_INITIALIZER_UNLOCKED;
+DRAM_ATTR int8_t encoder_transitions[16]={0,-1,1,0,1,0,0,-1,-1,0,0,1,0,1,-1,0};
 int32_t previous_left=0,previous_right=0;
 uint32_t last_control=0,last_telemetry=0,last_micros=0;
 uint64_t elapsed_micros=0;
@@ -33,12 +37,11 @@ uint64_t elapsed_micros=0;
 // Both edges of both signals are counted (x4 quadrature). Invalid two-bit
 // transitions contribute zero. Use pull-ups appropriate to encoder voltage.
 void IRAM_ATTR encoder(bool left) {
-  static const int8_t transitions[16]={0,-1,1,0,1,0,0,-1,-1,0,0,1,0,1,-1,0};
   const uint8_t next=(digitalRead(left?hw::LEFT_ENC_A:hw::RIGHT_ENC_A)<<1)|
                       digitalRead(left?hw::LEFT_ENC_B:hw::RIGHT_ENC_B);
   portENTER_CRITICAL_ISR(&encoder_lock);
-  if(left) { left_ticks+=transitions[(left_ab<<2)|next]*hw::LEFT_ENCODER_SIGN; left_ab=next; }
-  else { right_ticks+=transitions[(right_ab<<2)|next]*hw::RIGHT_ENCODER_SIGN; right_ab=next; }
+  if(left) { left_ticks+=encoder_transitions[(left_ab<<2)|next]*hw::LEFT_ENCODER_SIGN; left_ab=next; }
+  else { right_ticks+=encoder_transitions[(right_ab<<2)|next]*hw::RIGHT_ENCODER_SIGN; right_ab=next; }
   portEXIT_CRITICAL_ISR(&encoder_lock);
 }
 void IRAM_ATTR left_encoder(){encoder(true);}
@@ -59,7 +62,27 @@ void motor(bool left,double duty) {
 }
 void stop_motors() { motor(true,0);motor(false,0);left_integral=right_integral=0; }
 bool hardware_ready() {
-  return hw::WIRING_VERIFIED && hw::ENCODER_TICKS_PER_REV>0 && sensors.valid() && !calibrating;
+  return hw::WIRING_VERIFIED && hw::ENCODER_TICKS_PER_REV>0 && sensors.valid() && !calibrating && (!hw::USE_IMU || imu_ready);
+}
+bool imu_write(uint8_t reg,uint8_t value) {
+  Wire.beginTransmission(hw::IMU_ADDRESS);Wire.write(reg);Wire.write(value);
+  return Wire.endTransmission()==0;
+}
+bool gyro_z(double& rate) {
+  Wire.beginTransmission(hw::IMU_ADDRESS);Wire.write(0x47);
+  if(Wire.endTransmission(false)!=0 || Wire.requestFrom(hw::IMU_ADDRESS,2)!=2)return false;
+  const int16_t value=int16_t((Wire.read()<<8)|Wire.read());
+  rate=hw::IMU_YAW_SIGN*value/65.5*PI/180;
+  return true;
+}
+void initialize_imu() {
+  if(!hw::USE_IMU)return;
+  Wire.begin(hw::IMU_SDA,hw::IMU_SCL);Wire.setClock(400000);Wire.setTimeOut(20);
+  if(!imu_write(0x6b,0) || !imu_write(0x1a,3) || !imu_write(0x1b,8))return;
+  delay(100);Serial.println("Keep robot STATIONARY for two-second gyro bias calibration");
+  double sum=0;
+  for(int i=0;i<500;++i){double sample;if(!gyro_z(sample))return;sum+=sample;delay(4);}
+  gyro_bias=sum/500;imu_ready=true;
 }
 double speed_duty(double target,double measured,double dt,double& integral) {
   if(std::abs(target)<.0001) {integral=0;return 0;}
@@ -112,10 +135,11 @@ void buttons(double now) {
   if(action==2) {stop_motors();controller.restart(now);}
   if(action==1) {
     if(!hardware_ready()){Serial.println("START blocked: verify wiring, encoders and calibration");return;}
+    const auto observation=sensors.process(raw_readings());
     if(controller.phase==Phase::RESTART_WAIT) {
-      const auto observation=sensors.process(raw_readings());
       if(controller.relocalize(observation.flags,odometry,now)) return;
     }
+    if(!(observation.flags&LINE) || (observation.flags&WIDE)){Serial.println("Place robot on START tape before START");return;}
     if(!controller.start(now,odometry)) Serial.println("START rejected by phase or ambiguous localization");
   }
   if(calibrate_button.poll(millis()) && controller.phase==Phase::READY_DRY) {
@@ -147,6 +171,7 @@ void setup() {
 #endif
   stop_motors();analogReadResolution(12);analogSetAttenuation(ADC_11db);
   WiFi.mode(WIFI_OFF);btStop(); // no remote control or map download in a match
+  initialize_imu();
   storage.begin("meshmerize",false);
   if(storage.getBytesLength("cal")==sizeof(calibration) && storage.getBytes("cal",&calibration,sizeof(calibration))==sizeof(calibration) &&
      calibration.magic==0x43414c32 && calibration.crc==crc32(&calibration,offsetof(Calibration,crc))) {
@@ -178,7 +203,13 @@ void loop() {
   const double dl=(int32_t(uint32_t(l)-uint32_t(previous_left)))*metres_per_tick;
   const double dr=(int32_t(uint32_t(r)-uint32_t(previous_right)))*metres_per_tick;
   previous_left=l;previous_right=r;
-  const double ds=(dl+dr)/2,dyaw=(dr-dl)/hw::WHEEL_SEPARATION;
+  const double ds=(dl+dr)/2;
+  double dyaw=(dr-dl)/hw::WHEEL_SEPARATION;
+  if(hw::USE_IMU) {
+    double rate;
+    if(!imu_ready || !gyro_z(rate)) {imu_ready=false;controller.stale();stop_motors();}
+    else dyaw=(rate-gyro_bias)*dt;
+  }
   odometry.x+=ds*std::cos(odometry.yaw+dyaw/2);odometry.y+=ds*std::sin(odometry.yaw+dyaw/2);
   odometry.yaw=wrap(odometry.yaw+dyaw);
   const auto raw=raw_readings();if(calibrating)calibrate(raw,now);

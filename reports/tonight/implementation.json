@@ -1,0 +1,88 @@
+{
+  "status": "implemented_and_software_validated",
+  "utc": "2026-10-08T14:39:38.043926+00:00",
+  "implemented": [
+    "saved-match timing and route audit",
+    "bounded motion tuning parameters",
+    "junction arming regressions and replay diagnostics",
+    "literal event score arithmetic",
+    "running-phase truth-speed measurement",
+    "independent L298 bench firmware",
+    "serial JSONL/CSV capture with keepalive",
+    "blank hardware measurement sheets",
+    "adjustable OpenSCAD prototype layout",
+    "2\u20136 mm reference gauge STLs"
+  ],
+  "physical_measurements_performed": false,
+  "firmware_uploaded": false,
+  "default_motion_parameters_changed": false,
+  "contact_candidate": "turn-only gain 4.0, probe ratio retained at 0.65",
+  "remaining_physical_work": [
+    "lab wiring and voltage verification",
+    "motor/sensor/power characterization",
+    "loaded rolling prototype tests",
+    "fitted chassis dimensions and calibrated firmware"
+  ],
+  "contact_runs": {
+    "gazebo-baseline-final": {
+      "status": "pass",
+      "dry_seconds": 181.879,
+      "actual_seconds": 98.87799999999999,
+      "match_seconds": 281.899,
+      "checks": {
+        "dry_start_accepted": true,
+        "dry_finish_observed": true,
+        "handler_replaced_at_start": true,
+        "actual_start_accepted": true,
+        "both_phases_completed": true,
+        "zero_final_command": true,
+        "finish_led_on": true,
+        "ground_truth_inside_finish": true,
+        "within_match_budget": true,
+        "within_actual_budget": true,
+        "wheel_commands_within_limit": true,
+        "independent_referee_observed_finish": true,
+        "saved_route_exists": true,
+        "clean_shutdown": true
+      },
+      "shortest_estimate": false,
+      "on_track": true
+    },
+    "gazebo-turn-only-final": {
+      "status": "pass",
+      "dry_seconds": 177.119,
+      "actual_seconds": 96.138,
+      "match_seconds": 274.41900000000004,
+      "checks": {
+        "dry_start_accepted": true,
+        "dry_finish_observed": true,
+        "handler_replaced_at_start": true,
+        "actual_start_accepted": true,
+        "both_phases_completed": true,
+        "zero_final_command": true,
+        "finish_led_on": true,
+        "ground_truth_inside_finish": true,
+        "within_match_budget": true,
+        "within_actual_budget": true,
+        "wheel_commands_within_limit": true,
+        "independent_referee_observed_finish": true,
+        "saved_route_exists": true,
+        "clean_shutdown": true
+      },
+      "shortest_estimate": false,
+      "on_track": true
+    }
+  },
+  "hardware_competition_ready": false,
+  "verification": {
+    "colcon_summary": "Summary: 24 tests, 0 errors, 0 failures, 0 skipped",
+    "controller_assertions": 54,
+    "bench_policy_assertions": 14,
+    "firmware_targets": [
+      "esp32dev",
+      "bench_esp32dev"
+    ],
+    "gpio_or_motor_tests_on_real_hardware": false,
+    "stl_mesh_validation": "print_trials/validation.json"
+  }
+}

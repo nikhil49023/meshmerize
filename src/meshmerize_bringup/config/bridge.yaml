@@ -1,4 +1,9 @@
 # Keep each transport direction explicit to avoid feedback loops.
+- ros_topic_name: /imu/data
+  gz_topic_name: /imu/data
+  ros_type_name: sensor_msgs/msg/Imu
+  gz_type_name: gz.msgs.IMU
+  direction: GZ_TO_ROS
 - ros_topic_name: /meshmerize/finish_led
   gz_topic_name: /meshmerize/finish_led
   ros_type_name: std_msgs/msg/Bool
@@ -8,6 +13,11 @@
   gz_topic_name: /clock
   ros_type_name: rosgraph_msgs/msg/Clock
   gz_type_name: gz.msgs.Clock
+  direction: GZ_TO_ROS
+- ros_topic_name: /model/meshmerize_bot/odometry
+  gz_topic_name: /model/meshmerize_bot/odometry
+  ros_type_name: nav_msgs/msg/Odometry
+  gz_type_name: gz.msgs.Odometry
   direction: GZ_TO_ROS
 - ros_topic_name: /cmd_vel
   gz_topic_name: /cmd_vel

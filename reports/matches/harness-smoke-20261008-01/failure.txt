@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/mnt/faststorage/MAZE/install/meshmerize_simulation/lib/meshmerize_simulation/verify_mission_gazebo.py", line 391, in run_match
+    observer = Observer(output, arena, parameters, not args.no_bag, args.record_images)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/faststorage/MAZE/install/meshmerize_simulation/lib/meshmerize_simulation/verify_mission_gazebo.py", line 80, in __init__
+    self._subscribe(Clock, "/clock", lambda _: None)
+  File "/mnt/faststorage/MAZE/install/meshmerize_simulation/lib/meshmerize_simulation/verify_mission_gazebo.py", line 97, in _subscribe
+    self.bag.add_topic(topic, message_type, latched)
+  File "/mnt/faststorage/MAZE/src/meshmerize_simulation/scripts/match_recording.py", line 61, in add_topic
+    qos = self.api.QoS(10).reliable().transient_local() if latched else self.api.QoS(10).best_effort()
+                                                                        ^^^^^^^^^^^^
+AttributeError: module 'rosbag2_py' has no attribute 'QoS'

@@ -15,3 +15,9 @@ __pycache__/
 
 # Retain checked inspection evidence; ignore disposable runtime output.
 /reports/runtime/
+
+# Machine-local run pointer and downloaded third-party inspection caches.
+/reports/matches/latest
+/reports/video_comparison/*/source.*
+/reports/video_comparison/*/storyboard-*.jpg
+/reports/planning/meshmerize-improvements/techfest-public-bundle.js

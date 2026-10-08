@@ -1,0 +1,90 @@
+[INFO] [launch]: All log files can be found below /home/nikhil/.ros/log/2026-10-08-11-44-04-981618-tuf-a15-388875
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [388913]
+[INFO] [parameter_bridge-2]: process started with pid [388914]
+[INFO] [meshmerize_runner-3]: process started with pid [388915]
+[meshmerize_runner-3] [INFO] [1791440045.846646781] [meshmerize_mission_runner]: Ready; /meshmerize/start begins DRY. Optional simulation_autostart is disabled by default.
+[parameter_bridge-2] [INFO] [1791440046.139840606] [meshmerize_bridge]: Creating ROS->GZ Bridge: [/meshmerize/finish_led (std_msgs/msg/Bool) -> /meshmerize/finish_led (gz.msgs.Boolean)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791440046.141858108] [meshmerize_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791440046.143176236] [meshmerize_bridge]: Creating GZ->ROS Bridge: [/model/meshmerize_bot/odometry (gz.msgs.Odometry) -> /model/meshmerize_bot/odometry (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791440046.145235854] [meshmerize_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791440046.145902519] [meshmerize_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791440046.146500506] [meshmerize_bridge]: Creating GZ->ROS Bridge: [/meshmerize_bot/downward_camera (gz.msgs.Image) -> /meshmerize_bot/downward_camera (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1791440046.225822539] [meshmerize_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[gazebo-1] libEGL warning: pci id for fd 61: 10de:25a2, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 63: 10de:25a2, driver (null)
+[gazebo-1] pci id for fd 64: 10de:25a2, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 61: 10de:25a2, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 63: 10de:25a2, driver (null)
+[gazebo-1] pci id for fd 64: 10de:25a2, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 61: 10de:25a2, driver (null)
+[gazebo-1] 
+[parameter_bridge-2] [INFO] [1791440048.178182650] [meshmerize_bridge]: Passing message from ROS std_msgs/msg/Bool to Gazebo gz.msgs.Boolean (showing msg only once per type)
+[meshmerize_runner-3] [INFO] [1791440048.178599075] [meshmerize_mission_runner]: Phase DRY_RUN; fault=NONE; nodes=1
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [meshmerize_runner-3]: sending signal 'SIGINT' to process[meshmerize_runner-3]
+[INFO] [parameter_bridge-2]: sending signal 'SIGINT' to process[parameter_bridge-2]
+[INFO] [gazebo-1]: sending signal 'SIGINT' to process[gazebo-1]
+[parameter_bridge-2] [INFO] [1791440103.216440109] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[meshmerize_runner-3] Traceback (most recent call last):
+[meshmerize_runner-3]   File "/mnt/faststorage/MAZE/install/meshmerize_core/lib/meshmerize_core/meshmerize_runner", line 33, in <module>
+[meshmerize_runner-3]     sys.exit(load_entry_point('meshmerize_core==0.1.0', 'console_scripts', 'meshmerize_runner')())
+[meshmerize_runner-3]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[meshmerize_runner-3]   File "/mnt/faststorage/MAZE/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core/meshmerize_runner.py", line 193, in main
+[meshmerize_runner-3]     node.destroy_node()
+[meshmerize_runner-3]   File "/mnt/faststorage/MAZE/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core/meshmerize_runner.py", line 178, in destroy_node
+[meshmerize_runner-3]     self.publish_stop()
+[meshmerize_runner-3]   File "/mnt/faststorage/MAZE/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core/meshmerize_runner.py", line 175, in publish_stop
+[parameter_bridge-2] [INFO] [1791440103.218848149] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[meshmerize_runner-3]     self.cmd_pub.publish(Twist())
+[meshmerize_runner-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/publisher.py", line 70, in publish
+[meshmerize_runner-3]     self.__publisher.publish(msg)
+[meshmerize_runner-3] rclpy._rclpy_pybind11.RCLError: Failed to publish: publisher's context is invalid, at ./src/rcl/publisher.c:423
+[meshmerize_runner-3] Error in sys.excepthook:
+[meshmerize_runner-3] Traceback (most recent call last):
+[meshmerize_runner-3]   File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 228, in partial_apport_excepthook
+[meshmerize_runner-3]     return apport_excepthook(binary, exc_type, exc_obj, exc_tb)
+[meshmerize_runner-3]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[meshmerize_runner-3]   File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 66, in apport_excepthook
+[meshmerize_runner-3]     import apport.report
+[meshmerize_runner-3]   File "/usr/lib/python3/dist-packages/apport/__init__.py", line 7, in <module>
+[meshmerize_runner-3]     from apport.packaging_impl import impl as packaging
+[meshmerize_runner-3]   File "/usr/lib/python3/dist-packages/apport/packaging_impl/__init__.py", line 7, in <module>
+[meshmerize_runner-3]     from apport.packaging import PackageInfo
+[meshmerize_runner-3]   File "/usr/lib/python3/dist-packages/apport/packaging.py", line 14, in <module>
+[meshmerize_runner-3]     import subprocess
+[meshmerize_runner-3]   File "/usr/lib/python3.12/subprocess.py", line 49, in <module>
+[meshmerize_runner-3]     import signal
+[meshmerize_runner-3]   File "/usr/lib/python3.12/signal.py", line 7, in <module>
+[meshmerize_runner-3]     _IntEnum._convert_(
+[meshmerize_runner-3]   File "/usr/lib/python3.12/enum.py", line 949, in _convert_
+[meshmerize_runner-3]     cls = _simple_enum(etype=cls, boundary=boundary or KEEP)(tmp_cls)
+[meshmerize_runner-3]           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[meshmerize_runner-3]   File "/usr/lib/python3.12/enum.py", line 1767, in convert_class
+[meshmerize_runner-3]     setattr(enum_class, name, enum_method)
+[meshmerize_runner-3]   File "/usr/lib/python3.12/enum.py", line 861, in __setattr__
+[meshmerize_runner-3]     super().__setattr__(name, value)
+[meshmerize_runner-3] KeyboardInterrupt
+[meshmerize_runner-3] 
+[meshmerize_runner-3] Original exception was:
+[meshmerize_runner-3] Traceback (most recent call last):
+[meshmerize_runner-3]   File "/mnt/faststorage/MAZE/install/meshmerize_core/lib/meshmerize_core/meshmerize_runner", line 33, in <module>
+[meshmerize_runner-3]     sys.exit(load_entry_point('meshmerize_core==0.1.0', 'console_scripts', 'meshmerize_runner')())
+[meshmerize_runner-3]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[meshmerize_runner-3]   File "/mnt/faststorage/MAZE/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core/meshmerize_runner.py", line 193, in main
+[meshmerize_runner-3]     node.destroy_node()
+[meshmerize_runner-3]   File "/mnt/faststorage/MAZE/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core/meshmerize_runner.py", line 178, in destroy_node
+[meshmerize_runner-3]     self.publish_stop()
+[meshmerize_runner-3]   File "/mnt/faststorage/MAZE/install/meshmerize_core/lib/python3.12/site-packages/meshmerize_core/meshmerize_runner.py", line 175, in publish_stop
+[meshmerize_runner-3]     self.cmd_pub.publish(Twist())
+[meshmerize_runner-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/publisher.py", line 70, in publish
+[meshmerize_runner-3]     self.__publisher.publish(msg)
+[meshmerize_runner-3] rclpy._rclpy_pybind11.RCLError: Failed to publish: publisher's context is invalid, at ./src/rcl/publisher.c:423
+[INFO] [parameter_bridge-2]: process has finished cleanly [pid 388914]
+[ERROR] [meshmerize_runner-3]: process has died [pid 388915, exit code 1, cmd '/mnt/faststorage/MAZE/install/meshmerize_core/lib/meshmerize_core/meshmerize_runner --ros-args -r __node:=meshmerize_mission_runner --params-file /mnt/faststorage/MAZE/install/meshmerize_bringup/share/meshmerize_bringup/config/mission.yaml --params-file /tmp/launch_params_1lc6yxmk'].
+[INFO] [gazebo-1]: process has finished cleanly [pid 388913]
+[INFO] [launch]: process[gazebo-1] was required: shutting down launched system

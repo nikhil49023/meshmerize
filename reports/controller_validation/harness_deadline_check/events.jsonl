@@ -1,0 +1,4 @@
+{"sim_s": 0.492, "wall_s": 4.485805469998013, "event": "controller_transition", "phase": "READY_DRY", "motion": "TRACK", "node": -1, "fault": "NONE"}
+{"sim_s": 1.0, "wall_s": 5.023699387998931, "event": "inputs_ready", "topics": ["/clock", "/odom", "/imu/data", "/model/meshmerize_bot/odometry", "/meshmerize_bot/downward_camera", "/cmd_vel", "/meshmerize/reflectance", "/meshmerize/status", "/meshmerize/score", "/meshmerize/finish_led"]}
+{"sim_s": 1.003, "wall_s": 5.027457151998533, "event": "dry_start_accepted", "response": "START accepted"}
+{"sim_s": 1.101, "wall_s": 5.12703810399762, "event": "controller_transition", "phase": "DRY_RUN", "motion": "TRACK", "node": 0, "fault": "NONE"}
