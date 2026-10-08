@@ -28,10 +28,10 @@ enum class Fault : int { NONE, INPUT, STALE, TURN_TIMEOUT, LINE_LOST, MAP_CAPACI
 struct Config {
   double kp = 2.0, ki = 0.02, kd = 0.06;
   double dry_speed = 0.065, actual_speed = 0.085;
-  double wheel_max = 0.1068, wheel_separation = 0.110;
-  double sensor_offset = 0.090, line_width = 0.030;
+  double wheel_max = 0.15642, wheel_separation = 0.1534;
+  double sensor_offset = 0.110, line_width = 0.030;
   double node_tolerance = 0.035, heading_tolerance = 0.055;
-  double finish_distance = 0.075, clear_distance = 0.090;
+  double finish_distance = 0.075, clear_distance = 0.035;
   double turn_timeout = 5.0, loss_timeout = 1.0;
   double match_limit = 330.0, actual_limit = 150.0;
   bool valid() const {
@@ -189,6 +189,7 @@ public:
   }
   bool start(double now, Pose world_pose) {
     if (!std::isfinite(now) || !finite(world_pose) || !config.valid()) { fail(Fault::INPUT); return false; }
+    tick(now);
     if (phase == Phase::READY_DRY) {
       graph = Graph{}; route = Route{}; origin = world_pose; match_start = phase_start = now;
       current_node = graph.observe(0, 0, 1, config.node_tolerance);
@@ -213,6 +214,7 @@ public:
     return false;
   }
   bool restart(double now) {
+    tick(now);
     if ((!running() && phase != Phase::FAULT) || restarts >= 3 || !std::isfinite(now)) return false;
     if (phase == Phase::FAULT && !has_match) return false;
     resume_phase = last_running_phase;
@@ -244,6 +246,11 @@ public:
   }
   void stale() { if (running()) fail(Fault::STALE); }
   void stop() { if (running()) fail(Fault::INPUT); }
+  // Adapter clocks advance even when no new camera frame is available.
+  void tick(double now) {
+    if (!std::isfinite(now) || (has_match && now < last_update)) { fail(Fault::INPUT); return; }
+    tick_timers(now);
+  }
   Command update(double now, Pose world_pose, Observation obs) {
     if (!std::isfinite(now) || !finite(world_pose) || !std::isfinite(obs.error) || std::abs(obs.error) > 1.01) {
       fail(Fault::INPUT); return {};
@@ -306,8 +313,15 @@ public:
     return follow(obs.error, dt, speed);
   }
   Snapshot snapshot() const {
-    Snapshot out; out.bytes = sizeof(Snapshot); out.graph = graph; out.route = route; out.finish_node = finish_node;
-    out.crc = crc32(&out, offsetof(Snapshot, crc)); return out;
+    Snapshot out{}; write_snapshot(out); return out;
+  }
+  void write_snapshot(Snapshot& out) const {
+    // Deterministic padding and caller-owned storage avoid a large ESP32 stack
+    // temporary. This format is local to one compiler/target, not a wire format.
+    std::memset(static_cast<void*>(&out), 0, sizeof(out));
+    out.magic = 0x4d5a3032; out.version = 2; out.bytes = sizeof(Snapshot);
+    out.graph = graph; out.route = route; out.finish_node = finish_node;
+    out.crc = crc32(&out, offsetof(Snapshot, crc));
   }
   bool restore_route(const Snapshot &s) {
     if (s.magic != 0x4d5a3032 || s.version != 2 || s.bytes != sizeof(Snapshot) ||
@@ -316,14 +330,19 @@ public:
     for (int i = 0; i < s.graph.count; ++i) {
       const Node &n = s.graph.nodes[i];
       if (!std::isfinite(n.x) || !std::isfinite(n.y) || (n.ports & ~15u)) return false;
-      for (int d = 0; d < 4; ++d) if (n.neighbor[d] >= 0) {
+      for (int d = 0; d < 4; ++d) {
+        if (n.neighbor[d] < -1) return false;
+        if (n.neighbor[d] < 0) continue;
         int v = n.neighbor[d];
-        if (v >= s.graph.count || !std::isfinite(n.length[d]) || n.length[d] <= 0 || s.graph.nodes[v].neighbor[opposite(d)] != i) return false;
+        if (v == i || v >= s.graph.count || !(n.ports & (1u << d)) || !std::isfinite(n.length[d]) || n.length[d] <= 0 ||
+            s.graph.nodes[v].neighbor[opposite(d)] != i || s.graph.nodes[v].length[opposite(d)] != n.length[d]) return false;
       }
     }
     for (int i = 0; i < s.route.count; ++i) if (s.route.nodes[i] < 0 || s.route.nodes[i] >= s.graph.count ||
       (i && s.graph.direction_to(s.route.nodes[i - 1], s.route.nodes[i]) < 0)) return false;
     if (s.route.nodes[0] != 0 || s.route.nodes[s.route.count - 1] != s.finish_node) return false;
+    Route verified = s.graph.shortest(0, s.finish_node);
+    if (!std::isfinite(s.route.distance) || std::abs(verified.distance - s.route.distance) > 1e-8) return false;
     graph = s.graph; route = s.route; finish_node = s.finish_node;
     // Loading a saved route never resurrects a match clock after power loss.
     // Rehearsal/offline import is explicit; the competition adapter disallows it.
@@ -348,11 +367,11 @@ private:
   }
   void tick_timers(double now) {
     if (!has_match) return;
-    if (phase == Phase::DRY || (phase == Phase::RESTART_WAIT && resume_phase == Phase::DRY)) dry_elapsed = now - phase_start;
-    if (phase == Phase::ACTUAL || (phase == Phase::RESTART_WAIT && resume_phase == Phase::ACTUAL)) actual_elapsed = now - phase_start;
+    const Phase active = phase == Phase::RESTART_WAIT ? resume_phase : (phase == Phase::FAULT ? last_running_phase : phase);
+    if (active == Phase::DRY) dry_elapsed = now - phase_start;
+    if (active == Phase::ACTUAL) actual_elapsed = now - phase_start;
     if (phase != Phase::COMPLETED && phase != Phase::READY_DRY &&
-        (now - match_start >= config.match_limit || ((phase == Phase::ACTUAL ||
-          (phase == Phase::RESTART_WAIT && resume_phase == Phase::ACTUAL)) && actual_elapsed >= config.actual_limit))) phase = Phase::TIMEOUT;
+        (now - match_start >= config.match_limit || (active == Phase::ACTUAL && actual_elapsed >= config.actual_limit))) phase = Phase::TIMEOUT;
   }
   Command limited(double v, double w) const {
     // Saturate WHEEL speeds together, preserving curvature. Independent v/w

@@ -16,12 +16,18 @@ int maze_restart(void* h,double now) { return static_cast<Controller*>(h)->resta
 int maze_relocalize(void* h,unsigned flags,double now,double x,double y,double yaw) { return static_cast<Controller*>(h)->relocalize(flags,{x,y,yaw},now); }
 void maze_stale(void* h) { static_cast<Controller*>(h)->stale(); }
 void maze_stop(void* h) { static_cast<Controller*>(h)->stop(); }
-void maze_update(void* h,double now,double x,double y,double yaw,double error,unsigned flags,double* out) {
-  auto* c=static_cast<Controller*>(h); Command cmd=c->update(now,{x,y,yaw},{error,flags});
+void telemetry(Controller* c, double now, Command cmd, double* out) {
   out[0]=cmd.linear;out[1]=cmd.angular;out[2]=int(c->phase);out[3]=int(c->motion);
   out[4]=int(c->fault);out[5]=c->led;out[6]=c->graph.count;out[7]=c->current_node;
   out[8]=c->replay_index;out[9]=c->route.distance;out[10]=c->shortest_certified;
   out[11]=c->dry_elapsed;out[12]=c->actual_elapsed;out[13]=c->restarts;out[14]=c->match_elapsed(now);
+}
+void maze_tick(void* h,double now,double* out) {
+  auto* c=static_cast<Controller*>(h); c->tick(now); telemetry(c,now,{},out);
+}
+void maze_update(void* h,double now,double x,double y,double yaw,double error,unsigned flags,double* out) {
+  auto* c=static_cast<Controller*>(h); Command cmd=c->update(now,{x,y,yaw},{error,flags});
+  telemetry(c,now,cmd,out);
 }
 int maze_node(void* h,int index,double* out) {
   auto* c=static_cast<Controller*>(h);if(index<0||index>=c->graph.count)return 0;

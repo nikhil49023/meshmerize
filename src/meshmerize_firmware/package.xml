@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>meshmerize_firmware</name><version>0.2.0</version>
+  <description>Standalone ESP32 reflectance and encoder controller.</description>
+  <maintainer email="nikhil@localhost.localdomain">Nikhil</maintainer><license>Proprietary</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>meshmerize_controller</depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

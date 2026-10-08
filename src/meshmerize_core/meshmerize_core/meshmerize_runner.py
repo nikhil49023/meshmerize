@@ -8,7 +8,7 @@ import json
 import math
 from pathlib import Path
 import time
-from cv_bridge import CvBridge
+from cv_bridge import CvBridge, CvBridgeError
 from geometry_msgs.msg import Twist
 from nav_msgs.msg import Odometry
 import rclpy
@@ -76,7 +76,7 @@ class MeshmerizeMissionRunner(Node):
             readings = Float32MultiArray()
             readings.data = list(self.sample.readings)
             self.sensor_pub.publish(readings)
-        except (ValueError, TypeError, RuntimeError) as error:
+        except (ValueError, TypeError, RuntimeError, CvBridgeError) as error:
             self.sample = None
             self.publish_stop()
             self.get_logger().error(f"Invalid camera frame: {error}")
@@ -123,6 +123,17 @@ class MeshmerizeMissionRunner(Node):
                 self.controller.stale()
 
     def control_loop(self):
+        status = self.controller.tick(self.now())
+        if status['phase'] in ('FAULT', 'TIMEOUT', 'RESTART_WAIT', 'WAIT_ACTUAL', 'COMPLETED'):
+            self.publish_stop()
+        if status['phase'] != self.last_phase:
+            self.get_logger().info(f"Phase {status['phase']}; fault={status['fault']}; nodes={status['nodes']}")
+            self.last_phase = status['phase']
+            self.save_session(status)
+        self.led_pub.publish(Bool(data=status['led']))
+        if self.now() - self.last_status_time >= 0.20:
+            self.status_pub.publish(String(data=json.dumps(status)))
+            self.last_status_time = self.now()
         if self.pose is None or self.sample is None:
             self.publish_stop()
             return

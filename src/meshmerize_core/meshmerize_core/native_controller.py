@@ -8,8 +8,8 @@ PHASES = ("READY_DRY", "DRY_RUN", "WAIT_ACTUAL", "ACTUAL_RUN", "COMPLETED", "RES
 MOTIONS = ("TRACK", "PROBE", "TURN", "REACQUIRE", "CLEAR", "RECOVER")
 FAULTS = ("NONE", "INVALID_INPUT", "STALE_SENSOR", "TURN_TIMEOUT", "LINE_LOST", "MAP_CAPACITY", "MAP_CONFLICT", "REPLAY_MISMATCH", "RELOCALIZATION_REQUIRED")
 DEFAULTS = {"pid_kp": 2.0, "pid_ki": 0.02, "pid_kd": 0.06, "nominal_speed": 0.065,
-            "actual_run_nominal_speed": 0.085, "wheel_maximum_speed": 0.1068,
-            "wheel_separation": 0.110, "sensor_offset": 0.090, "line_width": 0.030,
+            "actual_run_nominal_speed": 0.085, "wheel_maximum_speed": 0.15642,
+            "wheel_separation": 0.1534, "sensor_offset": 0.110, "line_width": 0.030,
             "node_tolerance": 0.035, "finish_confirm_distance": 0.075, "junction_clear_distance": 0.035}
 
 
@@ -27,6 +27,7 @@ class NativeController:
             "maze_relocalize": ([p, ct.c_uint, d, d, d, d], ct.c_int),
             "maze_stale": ([p], None), "maze_stop": ([p], None),
             "maze_update": ([p, d, d, d, d, d, ct.c_uint, vector], None),
+            "maze_tick": ([p, d, vector], None),
             "maze_node": ([p, ct.c_int, vector], ct.c_int), "maze_route_node": ([p, ct.c_int], ct.c_int),
             "maze_snapshot": ([p, p, ct.c_int], ct.c_int), "maze_restore": ([p, p, ct.c_int], ct.c_int),
         }
@@ -61,6 +62,14 @@ class NativeController:
     def update(self, now, pose, error, flags):
         out = (ct.c_double * 15)()
         self.lib.maze_update(self.handle, now, *pose, error, flags, out)
+        return self._telemetry(out)
+
+    def tick(self, now):
+        out = (ct.c_double * 15)()
+        self.lib.maze_tick(self.handle, now, out)
+        return self._telemetry(out)
+
+    def _telemetry(self, out):
         self.last = {"linear": out[0], "angular": out[1], "phase": PHASES[int(out[2])],
                      "motion": MOTIONS[int(out[3])], "fault": FAULTS[int(out[4])], "led": bool(out[5]),
                      "nodes": int(out[6]), "current_node": int(out[7]), "replay_index": int(out[8]),

@@ -1,4 +1,9 @@
 # Keep each transport direction explicit to avoid feedback loops.
+- ros_topic_name: /meshmerize/finish_led
+  gz_topic_name: /meshmerize/finish_led
+  ros_type_name: std_msgs/msg/Bool
+  gz_type_name: gz.msgs.Boolean
+  direction: ROS_TO_GZ
 - ros_topic_name: /clock
   gz_topic_name: /clock
   ros_type_name: rosgraph_msgs/msg/Clock

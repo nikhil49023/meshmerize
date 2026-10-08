@@ -16,12 +16,13 @@ def generate_launch_description():
     
     return LaunchDescription([
         # 1. Declare Launch Arguments:
-        # Keep wall-time control semantics (false by default) used by Python mission clock
         DeclareLaunchArgument(
             'use_sim_time',
-            default_value='false',
+            default_value='true',
             description='Use the bridged /clock topic instead of wall time'
         ),
+        DeclareLaunchArgument('simulation_autostart', default_value='false',
+                              description='Start dry automatically after fresh sensors (simulation only)'),
         # Path to mission YAML containing PID gains, nominal velocities, and control rate
         DeclareLaunchArgument(
             'params_file',
@@ -55,6 +56,7 @@ def generate_launch_description():
                 LaunchConfiguration('params_file'),
                 {
                     'use_sim_time': ParameterValue(LaunchConfiguration('use_sim_time'), value_type=bool),
+                    'simulation_autostart': ParameterValue(LaunchConfiguration('simulation_autostart'), value_type=bool),
                 }
             ],
             output='screen',

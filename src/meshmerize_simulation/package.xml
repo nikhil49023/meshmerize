@@ -6,9 +6,11 @@
   <maintainer email="nikhil@localhost.localdomain">Nikhil</maintainer>
   <license>Proprietary</license>
   <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>gz_sim_vendor</depend>
   <exec_depend>meshmerize_description</exec_depend>
   <exec_depend>ros_gz_sim</exec_depend>
   <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>meshmerize_core</exec_depend>
   <exec_depend>python3-numpy</exec_depend>
   <exec_depend>python3-opencv</exec_depend>
   <exec_depend>python3-pil</exec_depend>
