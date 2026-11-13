@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Meshmerize Robot Circuit Diagram & Pin Mapping Guide</title>
+  <!-- KaTeX CSS & JS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.8/katex.min.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.8/katex.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.8/contrib/auto-render.min.js"
+          onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}]});"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+    :root {
+      --text-primary:   #0f172a;
+      --text-secondary: #334155;
+      --text-muted:     #64748b;
+      --text-faint:     #94a3b8;
+      --border:         #cbd5e1;
+      --border-light:   #e2e8f0;
+      --bg-subtle:      #f8fafc;
+      --bg-lighter:     #ffffff;
+      --blue:           #1d4ed8;
+      --blue-light:     #eff6ff;
+      --green:          #15803d;
+      --green-light:    #f0fdf4;
+      --amber:          #b45309;
+      --amber-light:    #fffbeb;
+      --red:            #be123c;
+      --red-light:      #fff1f2;
+      --purple:         #6d28d9;
+      --purple-light:   #faf5ff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 8.8pt;
+      line-height: 1.45;
+      color: var(--text-primary);
+      background-color: #ffffff;
+      padding: 20px 32px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    /* Print & Page Break Management */
+    @media print {
+      body {
+        padding: 14px 18px;
+        max-width: 100%;
+      }
+    }
+
+    .page {
+      page-break-after: always;
+      break-after: page;
+      min-height: 980px;
+      position: relative;
+      padding-bottom: 24px;
+    }
+
+    .page:last-child {
+      page-break-after: avoid;
+      break-after: avoid;
+    }
+
+    .avoid-break {
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    h1, h2, h3, h4 {
+      color: var(--text-primary);
+      font-weight: 700;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+
+    h1 {
+      font-size: 16pt;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      margin-bottom: 2px;
+    }
+
+    h2 {
+      font-size: 11pt;
+      line-height: 1.25;
+      border-bottom: 1.5px solid var(--border-light);
+      padding-bottom: 3px;
+      margin-top: 10px;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    h2 .section-num {
+      background: var(--blue);
+      color: white;
+      font-size: 7.5pt;
+      padding: 1px 5px;
+      border-radius: 3px;
+      font-weight: 600;
+    }
+
+    h3 {
+      font-size: 9.5pt;
+      margin-top: 8px;
+      margin-bottom: 5px;
+      color: var(--text-secondary);
+    }
+
+    p {
+      margin-bottom: 5px;
+      color: var(--text-secondary);
+      orphans: 3;
+      widows: 3;
+    }
+
+    code, pre {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 7.8pt;
+    }
+
+    code {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-light);
+      padding: 1px 3.5px;
+      border-radius: 3px;
+      color: #094c9e;
+    }
+
+    /* Header Banner */
+    .header-banner {
+      border-bottom: 2px double var(--border);
+      padding-bottom: 8px;
+      margin-bottom: 10px;
+    }
+
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 3px;
+    }
+
+    .badge-bar {
+      display: flex;
+      gap: 5px;
+      flex-wrap: wrap;
+      margin-top: 5px;
+    }
+
+    .badge {
+      font-size: 6.8pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 2px 6px;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+    }
+
+    .badge-blue { background: var(--blue-light); color: var(--blue); border: 1px solid #bfdbfe; }
+    .badge-amber { background: var(--amber-light); color: var(--amber); border: 1px solid #fde68a; }
+    .badge-green { background: var(--green-light); color: var(--green); border: 1px solid #bbf7d0; }
+    .badge-purple { background: var(--purple-light); color: var(--purple); border: 1px solid #ddd6fe; }
+
+    .doc-meta {
+      font-size: 7.2pt;
+      color: var(--text-muted);
+      font-family: 'JetBrains Mono', monospace;
+      line-height: 1.3;
+    }
+
+    /* Cards and Grids */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 9px;
+      margin: 6px 0;
+    }
+
+    .card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-light);
+      border-radius: 5px;
+      padding: 7px 10px;
+    }
+
+    .card-title {
+      font-size: 8.2pt;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 3px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    /* Tables */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 7.2pt;
+      margin: 4px 0 8px 0;
+    }
+
+    thead {
+      display: table-header-group;
+    }
+
+    tr {
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    th {
+      background: #f1f5f9;
+      color: var(--text-primary);
+      text-align: left;
+      padding: 3.5px 5.5px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      font-size: 7.2pt;
+      letter-spacing: 0.01em;
+    }
+
+    td {
+      padding: 2.2px 5.5px;
+      border: 1px solid var(--border-light);
+      color: var(--text-secondary);
+      vertical-align: middle;
+      orphans: 3;
+      widows: 3;
+    }
+
+    tr:nth-child(even) td {
+      background-color: #fafbfc;
+    }
+
+    .pin-col {
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 600;
+      color: var(--blue);
+      white-space: nowrap;
+    }
+
+    .gpio-col {
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 600;
+      color: #334155;
+      white-space: nowrap;
+    }
+
+    .highlight-cell {
+      background-color: #fef2f2 !important;
+      color: var(--red);
+      font-weight: 600;
+    }
+
+    .verified-cell {
+      background-color: #f0fdf4 !important;
+      color: var(--green);
+      font-weight: 600;
+    }
+
+    /* Callouts / Alerts */
+    .alert-box {
+      border-radius: 4px;
+      padding: 5px 9px;
+      margin: 5px 0;
+      font-size: 7.5pt;
+      line-height: 1.4;
+      display: flex;
+      gap: 7px;
+    }
+
+    .alert-icon {
+      font-size: 10pt;
+      line-height: 1;
+    }
+
+    .alert-warning {
+      background: var(--amber-light);
+      border-left: 3.5px solid var(--amber);
+      color: #78350f;
+    }
+
+    .alert-danger {
+      background: var(--red-light);
+      border-left: 3.5px solid var(--red);
+      color: #881337;
+    }
+
+    .alert-info {
+      background: var(--blue-light);
+      border-left: 3.5px solid var(--blue);
+      color: #1e3a8a;
+    }
+
+    .alert-success {
+      background: var(--green-light);
+      border-left: 3.5px solid var(--green);
+      color: #14532d;
+    }
+
+    /* Circuit Diagram Container */
+    .circuit-diagram-container {
+      background: #ffffff;
+      border: 1.2px solid var(--border);
+      border-radius: 5px;
+      padding: 8px 10px;
+      margin: 6px 0 4px 0;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+    }
+
+    .circuit-caption {
+      font-size: 7.2pt;
+      color: var(--text-muted);
+      text-align: center;
+      margin-top: 4px;
+      font-style: italic;
+    }
+
+    /* Checklists */
+    .checklist {
+      list-style: none;
+      margin: 5px 0;
+    }
+
+    .checklist li {
+      padding: 3px 0 3px 18px;
+      position: relative;
+      font-size: 7.8pt;
+      color: var(--text-secondary);
+    }
+
+    .checklist li::before {
+      content: '☐';
+      position: absolute;
+      left: 2px;
+      color: var(--blue);
+      font-weight: bold;
+    }
+
+    /* Math display */
+    .math-block {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-light);
+      border-radius: 4px;
+      padding: 5px 8px;
+      margin: 5px 0;
+      text-align: center;
+    }
+
+    .page-footer {
+      position: absolute;
+      bottom: 4px;
+      left: 0;
+      right: 0;
+      padding-top: 4px;
+      border-top: 1px solid var(--border-light);
+      font-size: 6.8pt;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== PAGE 1 ==================== -->
+  <div class="page">
+    <div class="header-banner">
+      <div class="header-top">
+        <div>
+          <h1>Meshmerize Autonomous Robot</h1>
+          <p style="font-size: 9.5pt; font-weight: 600; color: var(--blue); margin-bottom: 1px;">
+            Circuit Diagram, Electrical Architecture & ESP32 Pin Mapping Specification
+          </p>
+        </div>
+        <div class="doc-meta" style="text-align: right;">
+          <div>DOC ID: MM-ELEC-2026-V2</div>
+          <div>TARGET: ESP32 DevKit (30-Pin)</div>
+          <div>DATE: 10 October 2026</div>
+        </div>
+      </div>
+      <div class="badge-bar">
+        <span class="badge badge-blue">Dual Isolated Rails</span>
+        <span class="badge badge-purple">30-Pin ESP-WROOM-32</span>
+        <span class="badge badge-green">RLS-06 Line Array (6x Analog)</span>
+        <span class="badge badge-amber">L298N Dual H-Bridge</span>
+        <span class="badge badge-blue">MPU-6050 6-DoF IMU</span>
+        <span class="badge badge-green">Quadrature Encoders</span>
+      </div>
+    </div>
+
+    <h2><span class="section-num">01</span> System Electrical Architecture & Power Strategy</h2>
+    <p>
+      The Meshmerize robot implements a <strong>Dual-Domain Isolated Power Topology</strong> engineered to protect digital logic from voltage dips, inductive kickback, and electrical noise induced by twin yellow TT BO gearmotors under load.
+    </p>
+
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-title">
+          <span>⚡ Logic Power Domain (3.3V / 5.0V)</span>
+          <span class="badge badge-blue">Clean Rail</span>
+        </div>
+        <p style="font-size: 7.5pt; margin-bottom: 2px;">
+          <strong>Source:</strong> 9V Transistor Battery (or USB during bench testing) fed into ESP32 <code>VIN</code>. Onboard AMS1117-3.3 regulator provides 3.3V rail powering ESP32 MCU and MPU-6050 IMU.
+        </p>
+        <p style="font-size: 7.5pt; margin-bottom: 0;">
+          <strong>Auxiliary 5V Rail:</strong> A verified regulated 5.0V source supplies SmartElex RLS-06 sensor array and L298N logic circuits ($V_{SS}$).
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <span>⚙️ Motor Power Domain (6.0V Nominal)</span>
+          <span class="badge badge-amber">Dirty Rail</span>
+        </div>
+        <p style="font-size: 7.5pt; margin-bottom: 2px;">
+          <strong>Source:</strong> 4x AAA Alkaline pack (nominal 6.0V, ~4.8V loaded) routed through a physical master motor switch directly to L298N <code>12V</code> terminal.
+        </p>
+        <p style="font-size: 7.5pt; margin-bottom: 0;">
+          <strong>Separation:</strong> Motor drive currents up to 1.0A stall bypass the digital perfboard entirely, preventing MCU brownouts during simultaneous motor starts.
+        </p>
+      </div>
+    </div>
+
+    <div class="alert-box alert-warning">
+      <div class="alert-icon">⚠️</div>
+      <div>
+        <strong>CRITICAL STAR-GROUND BONDING REQUIREMENT:</strong> Positive voltage rails ($+9\text{V}$, $+6\text{V}$, $+5\text{V}$, $+3.3\text{V}$) must remain strictly separated with zero cross-ties. <strong>All Ground lines must tie together at a single, low-impedance Common Star Ground bus</strong> (ESP32 GND, L298N GND, 4xAAA (−), 9V (−), Sensor GND, Divider GND). Failure to bond grounds results in floating signal references and erratic motor gate triggering.
+      </div>
+    </div>
+
+    <div class="alert-box alert-danger">
+      <div class="alert-icon">🛑</div>
+      <div>
+        <strong>L298N 78M05 REGULATOR HEADROOM WARNING:</strong> Standard L298N modules incorporate an onboard 78M05 regulator requiring $V_d \ge 2.0\text{V}$ dropout headroom ($V_M \ge 7.0\text{V}$). Under a 6.0V pack, the regulator operates in severe dropout and cannot produce 5.0V. <em>The RLS-06 sensor array must be powered from a dedicated, verified regulated 5V supply</em>, and the L298N 5V regulator jumper configured accordingly.
+      </div>
+    </div>
+
+    <h2><span class="section-num">02</span> Master Interconnection Circuit Diagram</h2>
+    <div class="circuit-diagram-container">
+      <svg viewBox="0 0 880 405" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M0 0L10 5L0 10Z" fill="#3b82f6"/>
+          </marker>
+          <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M0 0L10 5L0 10Z" fill="#ef4444"/>
+          </marker>
+          <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+            <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.08"/>
+          </filter>
+        </defs>
+
+        <!-- BACKGROUND -->
+        <rect width="880" height="405" fill="#f8fafc" rx="6"/>
+
+        <!-- POWER RAILS / STAR BUS BAR (BOTTOM) -->
+        <rect x="25" y="370" width="830" height="26" rx="4" fill="#1e293b"/>
+        <text x="440" y="387" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="10" font-weight="700" text-anchor="middle" letter-spacing="1">COMMON STAR GROUND BUS (0V ELECTRICAL REFERENCE)</text>
+
+        <!-- ESP32 DEVKIT MODULE (CENTER) -->
+        <g id="esp32-box">
+          <rect x="315" y="44" width="250" height="312" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="2" filter="url(#shadow)"/>
+          <rect x="315" y="44" width="250" height="24" rx="6" fill="#2563eb"/>
+          <text x="440" y="60" fill="#ffffff" font-family="'Inter', sans-serif" font-size="10.5" font-weight="700" text-anchor="middle">ESP32 Dev Module (30-Pin)</text>
+          
+          <!-- Left Pin Header -->
+          <text x="323" y="83" fill="#475569" font-family="'JetBrains Mono', monospace" font-size="7.5">EN</text>
+          <text x="323" y="98" fill="#1d4ed8" font-family="'JetBrains Mono', monospace" font-size="7.5" font-weight="600">VP / GPIO 36</text>
+          <text x="323" y="113" fill="#1d4ed8" font-family="'JetBrains Mono', monospace" font-size="7.5" font-weight="600">VN / GPIO 39</text>
+          <text x="323" y="128" fill="#1d4ed8" font-family="'JetBrains Mono', monospace" font-size="7.5" font-weight="600">D34 / GPIO 34</text>
+          <text x="323" y="143" fill="#1d4ed8" font-family="'JetBrains Mono', monospace" font-size="7.5" font-weight="600">D35 / GPIO 35</text>
+          <text x="323" y="158" fill="#1d4ed8" font-family="'JetBrains Mono', monospace" font-size="7.5" font-weight="600">D32 / GPIO 32</text>
+          <text x="323" y="173" fill="#1d4ed8" font-family="'JetBrains Mono', monospace" font-size="7.5" font-weight="600">D33 / GPIO 33</text>
+          <text x="323" y="193" fill="#b45309" font-family="'JetBrains Mono', monospace" font-size="7.5" font-weight="600">D25 (Left PWM)</text>
+          <text x="323" y="211" fill="#b45309" font-family="'JetBrains Mono', monospace" font-size="7.5" font-weight="600">D26 (Right PWM)</text>
+          <text x="323" y="229" fill="#0f766e" font-family="'JetBrains Mono', monospace" font-size="7.5" font-weight="600">D27 (Right Enc B)</text>
+          <text x="323" y="247" fill="#4338ca" font-family="'JetBrains Mono', monospace" font-size="7.5" font-weight="600">D14 (CAL button)</text>
+          <text x="323" y="265" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="7.5">D12 (N/C)</text>
+          <text x="323" y="283" fill="#4338ca" font-family="'JetBrains Mono', monospace" font-size="7.5" font-weight="600">D13 (START button)</text>
+          <text x="323" y="301" fill="#1e293b" font-family="'JetBrains Mono', monospace" font-size="7.5" font-weight="700">GND</text>
+          <text x="323" y="319" fill="#be123c" font-family="'JetBrains Mono', monospace" font-size="7.5" font-weight="700">VIN (9V In)</text>
+
+          <!-- Right Pin Header -->
+          <text x="557" y="83" fill="#0f766e" font-family="'JetBrains Mono', monospace" font-size="7.5" font-weight="600" text-anchor="end">GPIO 23 (R Enc A)</text>
+          <text x="557" y="98" fill="#0f766e" font-family="'JetBrains Mono', monospace" font-size="7.5" font-weight="600" text-anchor="end">GPIO 22 (L Enc B)</text>
+          <text x="557" y="113" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="7.5" text-anchor="end">GPIO 1 (TX0)</text>
+          <text x="557" y="128" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="7.5" text-anchor="end">GPIO 3 (RX0)</text>
+          <text x="557" y="143" fill="#0f766e" font-family="'JetBrains Mono', monospace" font-size="7.5" font-weight="600" text-anchor="end">GPIO 21 (L Enc A)</text>
+          <text x="557" y="163" fill="#b45309" font-family="'JetBrains Mono', monospace" font-size="7.5" font-weight="600" text-anchor="end">GPIO 19 (R-DIR / IN2)</text>
+          <text x="557" y="183" fill="#b45309" font-family="'JetBrains Mono', monospace" font-size="7.5" font-weight="600" text-anchor="end">GPIO 18 (L-DIR / IN1)</text>
+          <text x="557" y="201" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="7.5" text-anchor="end">GPIO 5 (N/C)</text>
+          <text x="557" y="219" fill="#7e22ce" font-family="'JetBrains Mono', monospace" font-size="7.5" font-weight="600" text-anchor="end">GPIO 17 (I2C SCL)</text>
+          <text x="557" y="237" fill="#7e22ce" font-family="'JetBrains Mono', monospace" font-size="7.5" font-weight="600" text-anchor="end">GPIO 16 (I2C SDA)</text>
+          <text x="557" y="255" fill="#be123c" font-family="'JetBrains Mono', monospace" font-size="7.5" font-weight="600" text-anchor="end">GPIO 4 (Red LED)</text>
+          <text x="557" y="273" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="7.5" text-anchor="end">GPIO 2 (LED_BUILTIN)</text>
+          <text x="557" y="291" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="7.5" text-anchor="end">GPIO 15 (N/C)</text>
+          <text x="557" y="307" fill="#1e293b" font-family="'JetBrains Mono', monospace" font-size="7.5" font-weight="700" text-anchor="end">GND</text>
+          <text x="557" y="323" fill="#be123c" font-family="'JetBrains Mono', monospace" font-size="7.5" font-weight="700" text-anchor="end">3V3 Output</text>
+        </g>
+
+        <!-- SENSOR ARRAY & VOLTAGE DIVIDERS (TOP LEFT) -->
+        <g id="rls06-box">
+          <rect x="25" y="26" width="235" height="135" rx="5" fill="#ffffff" stroke="#16a34a" stroke-width="1.8" filter="url(#shadow)"/>
+          <rect x="25" y="26" width="235" height="20" rx="5" fill="#16a34a"/>
+          <text x="142" y="40" fill="#ffffff" font-family="'Inter', sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">SmartElex RLS-06 Line Sensor</text>
+          <text x="35" y="58" fill="#15803d" font-family="'JetBrains Mono', monospace" font-size="7.5">VCC: +5.0V Reg Rail | GND: Star GND</text>
+
+          <rect x="33" y="65" width="219" height="88" rx="3" fill="#f0fdf4" stroke="#86efac"/>
+          <text x="142" y="77" fill="#166534" font-family="'Inter', sans-serif" font-size="8" font-weight="700" text-anchor="middle">6x Matched 10k:10k Dividers</text>
+          <text x="42" y="91" fill="#166534" font-family="'JetBrains Mono', monospace" font-size="7.2">S1 → Div → Pin 2 (GPIO36)</text>
+          <text x="42" y="102" fill="#166534" font-family="'JetBrains Mono', monospace" font-size="7.2">S2 → Div → Pin 3 (GPIO39)</text>
+          <text x="42" y="113" fill="#166534" font-family="'JetBrains Mono', monospace" font-size="7.2">S3 → Div → Pin 4 (GPIO34)</text>
+          <text x="42" y="124" fill="#166534" font-family="'JetBrains Mono', monospace" font-size="7.2">S4..S6 → Div → GPIO35,32,33</text>
+          <text x="42" y="139" fill="#b45309" font-family="'JetBrains Mono', monospace" font-size="7.2" font-weight="600">Max Conditioned ADC = 2.50V</text>
+        </g>
+        <path d="M 252 108 H 285 V 128 H 315" stroke="#16a34a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+
+        <!-- USER CONTROLS & LED (BOTTOM LEFT) -->
+        <g id="ui-box">
+          <rect x="25" y="174" width="235" height="135" rx="5" fill="#ffffff" stroke="#4338ca" stroke-width="1.8" filter="url(#shadow)"/>
+          <rect x="25" y="174" width="235" height="20" rx="5" fill="#4338ca"/>
+          <text x="142" y="188" fill="#ffffff" font-family="'Inter', sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">User Interface & Status</text>
+          
+          <text x="35" y="209" fill="#1e1b4b" font-family="'Inter', sans-serif" font-size="8" font-weight="600">START Button (SW1):</text>
+          <text x="45" y="222" fill="#475569" font-family="'JetBrains Mono', monospace" font-size="7.5">GPIO 13 ──[NO Switch]── GND</text>
+
+          <text x="35" y="240" fill="#1e1b4b" font-family="'Inter', sans-serif" font-size="8" font-weight="600">CALIBRATE Button (SW2):</text>
+          <text x="45" y="253" fill="#475569" font-family="'JetBrains Mono', monospace" font-size="7.5">GPIO 14 ──[NO Switch]── GND</text>
+
+          <text x="35" y="271" fill="#1e1b4b" font-family="'Inter', sans-serif" font-size="8" font-weight="600">Finish / Status Red LED:</text>
+          <text x="45" y="284" fill="#be123c" font-family="'JetBrains Mono', monospace" font-size="7.5">GPIO 4 ──[220Ω]──▷|── GND</text>
+          <text x="45" y="299" fill="#64748b" font-family="'JetBrains Mono', monospace" font-size="7">Internal pull-ups enabled for SW1/SW2</text>
+        </g>
+        <path d="M 260 222 H 285 V 283 H 315" stroke="#4338ca" stroke-width="1.5" fill="none"/>
+        <path d="M 260 253 H 295 V 247 H 315" stroke="#4338ca" stroke-width="1.5" fill="none"/>
+
+        <!-- MPU-6050 IMU (TOP RIGHT) -->
+        <g id="imu-box">
+          <rect x="620" y="26" width="235" height="120" rx="5" fill="#ffffff" stroke="#7e22ce" stroke-width="1.8" filter="url(#shadow)"/>
+          <rect x="620" y="26" width="235" height="20" rx="5" fill="#7e22ce"/>
+          <text x="737" y="40" fill="#ffffff" font-family="'Inter', sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">GY-521 (MPU-6050 6-DoF)</text>
+          <text x="632" y="60" fill="#581c87" font-family="'JetBrains Mono', monospace" font-size="7.5">VCC ── Tied to ESP32 3V3</text>
+          <text x="632" y="74" fill="#581c87" font-family="'JetBrains Mono', monospace" font-size="7.5">GND ── Tied to Star GND</text>
+          <text x="632" y="88" fill="#581c87" font-family="'JetBrains Mono', monospace" font-size="7.5">SCL ── GPIO 17 (I2C Clock)</text>
+          <text x="632" y="102" fill="#581c87" font-family="'JetBrains Mono', monospace" font-size="7.5">SDA ── GPIO 16 (I2C Data)</text>
+          <text x="632" y="116" fill="#581c87" font-family="'JetBrains Mono', monospace" font-size="7.5">AD0 ── GND (Addr 0x68) | 400kHz</text>
+        </g>
+        <path d="M 620 88 H 590 V 219 H 565" stroke="#7e22ce" stroke-width="1.5" fill="none"/>
+        <path d="M 620 102 H 580 V 237 H 565" stroke="#7e22ce" stroke-width="1.5" fill="none"/>
+
+        <!-- QUADRATURE ENCODERS (MID RIGHT) -->
+        <g id="encoders-box">
+          <rect x="620" y="156" width="235" height="85" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="1.8" filter="url(#shadow)"/>
+          <rect x="620" y="156" width="235" height="18" rx="5" fill="#0f766e"/>
+          <text x="737" y="169" fill="#ffffff" font-family="'Inter', sans-serif" font-size="9" font-weight="700" text-anchor="middle">Dual Quadrature Encoders</text>
+          <text x="632" y="189" fill="#134e4a" font-family="'JetBrains Mono', monospace" font-size="7.2">Left Enc A ── GPIO 21</text>
+          <text x="632" y="201" fill="#134e4a" font-family="'JetBrains Mono', monospace" font-size="7.2">Left Enc B ── GPIO 22</text>
+          <text x="632" y="213" fill="#134e4a" font-family="'JetBrains Mono', monospace" font-size="7.2">Right Enc A ── GPIO 23</text>
+          <text x="632" y="225" fill="#134e4a" font-family="'JetBrains Mono', monospace" font-size="7.2">Right Enc B ── GPIO 27</text>
+        </g>
+
+        <!-- L298N DUAL H-BRIDGE DRIVER (BOTTOM RIGHT) -->
+        <g id="l298n-box">
+          <rect x="620" y="250" width="235" height="120" rx="5" fill="#ffffff" stroke="#b45309" stroke-width="1.8" filter="url(#shadow)"/>
+          <rect x="620" y="250" width="235" height="20" rx="5" fill="#b45309"/>
+          <text x="737" y="264" fill="#ffffff" font-family="'Inter', sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">L298N Dual H-Bridge Driver</text>
+
+          <text x="632" y="284" fill="#78350f" font-family="'JetBrains Mono', monospace" font-size="7.2">ENA (Left PWM) ── GPIO 25</text>
+          <text x="632" y="296" fill="#78350f" font-family="'JetBrains Mono', monospace" font-size="7.2">IN1 / IN2 ── GPIO 18 / 19</text>
+          <text x="632" y="308" fill="#78350f" font-family="'JetBrains Mono', monospace" font-size="7.2">ENB (Right PWM) ── GPIO 26</text>
+          <text x="632" y="320" fill="#78350f" font-family="'JetBrains Mono', monospace" font-size="7.2">OUT1/2 Left Motor | OUT3/4 Right</text>
+          <text x="632" y="332" fill="#b91c1c" font-family="'JetBrains Mono', monospace" font-size="7.2">12V Term ── 4xAAA (+) via SW</text>
+          <text x="632" y="344" fill="#1e293b" font-family="'JetBrains Mono', monospace" font-size="7.2">GND Term ── Common Star GND</text>
+          <text x="632" y="358" fill="#b45309" font-family="'JetBrains Mono', monospace" font-size="7.2" font-weight="600">10kΩ pull-downs on ENA / ENB</text>
+        </g>
+        <path d="M 620 284 H 600 V 193 H 565" stroke="#b45309" stroke-width="1.5" fill="none"/>
+        <path d="M 620 308 H 605 V 211 H 565" stroke="#b45309" stroke-width="1.5" fill="none"/>
+
+        <!-- GROUND CONNECTIONS TO BUS BAR -->
+        <path d="M 142 309 V 370" stroke="#334155" stroke-width="2" stroke-dasharray="3,3"/>
+        <path d="M 440 356 V 370" stroke="#334155" stroke-width="2.5"/>
+        <path d="M 737 370 V 370" stroke="#334155" stroke-width="2.5"/>
+
+        <!-- 9V BATTERY BOX -->
+        <g id="batt9v">
+          <rect x="360" y="6" width="160" height="26" rx="3" fill="#fef2f2" stroke="#ef4444" stroke-width="1.2"/>
+          <text x="440" y="18" fill="#b91c1c" font-family="'Inter', sans-serif" font-size="7.5" font-weight="700" text-anchor="middle">HW 9V Battery (Logic Power)</text>
+          <text x="440" y="27" fill="#7f1d1d" font-family="'JetBrains Mono', monospace" font-size="6.5" text-anchor="middle">(+) to ESP32 VIN | (-) to Star GND</text>
+        </g>
+        <path d="M 440 32 V 44" stroke="#ef4444" stroke-width="2" marker-end="url(#arrow-red)"/>
+      </svg>
+      <div class="circuit-caption">Figure 1: Complete Meshmerize Electrical Interconnect Schematic (Clean logic vs Dirty motor rails with unified Star Ground).</div>
+    </div>
+
+    <div class="page-footer">
+      <div>Meshmerize Robot • Electrical Engineering Specification</div>
+      <div>Page 1 of 4</div>
+    </div>
+  </div>
+
+  <!-- ==================== PAGE 2 ==================== -->
+  <div class="page">
+    <h2><span class="section-num">03</span> Comprehensive ESP32 Pin Mapping Table</h2>
+    <p>
+      The 30-pin ESP-WROOM-32 Dev Module exposes 25 accessible GPIO lines. Pin allocations are strictly partitioned according to electrical domain, ADC channel linearity, and internal boot-strapping constraints.
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 48px;">Pin #</th>
+          <th style="width: 88px;">Module Label</th>
+          <th style="width: 68px;">ESP32 GPIO</th>
+          <th style="width: 132px;">Connected Hardware</th>
+          <th style="width: 62px;">Signal Type</th>
+          <th style="width: 72px;">Voltage Level</th>
+          <th>Hardware & Circuit Design Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="pin-col">Pin 1</td>
+          <td class="gpio-col">EN</td>
+          <td>CHIP_PU</td>
+          <td>Reset Circuit</td>
+          <td>Input</td>
+          <td>3.3V</td>
+          <td>Tied to onboard EN button & RC reset delay circuit. Leave N/C.</td>
+        </tr>
+        <tr>
+          <td class="pin-col">Pin 2</td>
+          <td class="gpio-col">VP / SENSOR_VP</td>
+          <td>GPIO 36</td>
+          <td>RLS-06 Sensor 1 (Far Left)</td>
+          <td>Analog In</td>
+          <td>0 – 2.5V Safe</td>
+          <td>ADC1 Channel 0. Fed via matched $10\text{k}\Omega : 10\text{k}\Omega$ voltage divider.</td>
+        </tr>
+        <tr>
+          <td class="pin-col">Pin 3</td>
+          <td class="gpio-col">VN / SENSOR_VN</td>
+          <td>GPIO 39</td>
+          <td>RLS-06 Sensor 2 (Mid Left)</td>
+          <td>Analog In</td>
+          <td>0 – 2.5V Safe</td>
+          <td>ADC1 Channel 3. Fed via matched $10\text{k}\Omega : 10\text{k}\Omega$ voltage divider.</td>
+        </tr>
+        <tr>
+          <td class="pin-col">Pin 4</td>
+          <td class="gpio-col">D34</td>
+          <td>GPIO 34</td>
+          <td>RLS-06 Sensor 3 (Center Left)</td>
+          <td>Analog In</td>
+          <td>0 – 2.5V Safe</td>
+          <td>ADC1 Channel 6. Input-only GPIO (no software pull-ups).</td>
+        </tr>
+        <tr>
+          <td class="pin-col">Pin 5</td>
+          <td class="gpio-col">D35</td>
+          <td>GPIO 35</td>
+          <td>RLS-06 Sensor 4 (Center Right)</td>
+          <td>Analog In</td>
+          <td>0 – 2.5V Safe</td>
+          <td>ADC1 Channel 7. Input-only GPIO (no software pull-ups).</td>
+        </tr>
+        <tr>
+          <td class="pin-col">Pin 6</td>
+          <td class="gpio-col">D32</td>
+          <td>GPIO 32</td>
+          <td>RLS-06 Sensor 5 (Mid Right)</td>
+          <td>Analog In</td>
+          <td>0 – 2.5V Safe</td>
+          <td>ADC1 Channel 4. Fed via matched $10\text{k}\Omega : 10\text{k}\Omega$ voltage divider.</td>
+        </tr>
+        <tr>
+          <td class="pin-col">Pin 7</td>
+          <td class="gpio-col">D33</td>
+          <td>GPIO 33</td>
+          <td>RLS-06 Sensor 6 (Far Right)</td>
+          <td>Analog In</td>
+          <td>0 – 2.5V Safe</td>
+          <td>ADC1 Channel 5. Fed via matched $10\text{k}\Omega : 10\text{k}\Omega$ voltage divider.</td>
+        </tr>
+        <tr>
+          <td class="pin-col">Pin 8</td>
+          <td class="gpio-col">D25</td>
+          <td>GPIO 25</td>
+          <td>L298N ENA (Left PWM)</td>
+          <td>PWM Out</td>
+          <td>3.3V Logic</td>
+          <td>$20\text{ kHz}$ 10-bit PWM. External $10\text{ k}\Omega$ pull-down to GND prevents floating boot.</td>
+        </tr>
+        <tr>
+          <td class="pin-col">Pin 9</td>
+          <td class="gpio-col">D26</td>
+          <td>GPIO 26</td>
+          <td>L298N ENB (Right PWM)</td>
+          <td>PWM Out</td>
+          <td>3.3V Logic</td>
+          <td>$20\text{ kHz}$ 10-bit PWM. External $10\text{ k}\Omega$ pull-down to GND prevents floating boot.</td>
+        </tr>
+        <tr>
+          <td class="pin-col">Pin 10</td>
+          <td class="gpio-col">D27</td>
+          <td>GPIO 27</td>
+          <td>Right Encoder B (Mission)</td>
+          <td>Digital In</td>
+          <td>3.3V Logic</td>
+          <td class="highlight-cell">Mission: Right Encoder B (interrupt). Bench test: used as L298 IN4.</td>
+        </tr>
+        <tr>
+          <td class="pin-col">Pin 11</td>
+          <td class="gpio-col">D14</td>
+          <td>GPIO 14</td>
+          <td>CALIBRATE Pushbutton</td>
+          <td>Digital In</td>
+          <td>3.3V Logic</td>
+          <td>Momentary pushbutton to Star GND. Firmware configures <code>INPUT_PULLUP</code>.</td>
+        </tr>
+        <tr>
+          <td class="pin-col">Pin 12</td>
+          <td class="gpio-col">D12</td>
+          <td>GPIO 12</td>
+          <td>Reserved / Not Connected</td>
+          <td>N/C</td>
+          <td>—</td>
+          <td><strong>Strapping Pin MTDI:</strong> Must NOT be pulled HIGH during boot. Leave open.</td>
+        </tr>
+        <tr>
+          <td class="pin-col">Pin 13</td>
+          <td class="gpio-col">D13</td>
+          <td>GPIO 13</td>
+          <td>START Pushbutton</td>
+          <td>Digital In</td>
+          <td>3.3V Logic</td>
+          <td>Momentary pushbutton to Star GND. Firmware configures <code>INPUT_PULLUP</code>.</td>
+        </tr>
+        <tr>
+          <td class="pin-col">Pin 14</td>
+          <td class="gpio-col">GND</td>
+          <td>GND</td>
+          <td>Common Star Ground</td>
+          <td>Power</td>
+          <td>0.0V Ref</td>
+          <td>Low-impedance ground return bus. Tied directly to L298N and battery negatives.</td>
+        </tr>
+        <tr>
+          <td class="pin-col">Pin 15</td>
+          <td class="gpio-col">VIN</td>
+          <td>VIN / 5V</td>
+          <td>9V Logic Battery (+)</td>
+          <td>Power In</td>
+          <td>7.0 – 9.0V</td>
+          <td>Feeds onboard AMS1117-3.3 regulator. Strictly isolated from the 6V motor pack!</td>
+        </tr>
+        <tr>
+          <td class="pin-col">Pin 16</td>
+          <td class="gpio-col">D23</td>
+          <td>GPIO 23</td>
+          <td>Right Encoder A (Mission)</td>
+          <td>Digital In</td>
+          <td>3.3V Logic</td>
+          <td class="highlight-cell">Mission: Right Encoder A (interrupt). Bench test: used as L298 IN3.</td>
+        </tr>
+        <tr>
+          <td class="pin-col">Pin 17</td>
+          <td class="gpio-col">D22</td>
+          <td>GPIO 22</td>
+          <td>Left Encoder B (Mission)</td>
+          <td>Digital In</td>
+          <td>3.3V Logic</td>
+          <td>Quadrature phase B interrupt pin for Left wheel odometry.</td>
+        </tr>
+        <tr>
+          <td class="pin-col">Pin 18</td>
+          <td class="gpio-col">TX0</td>
+          <td>GPIO 1</td>
+          <td>USB UART TX</td>
+          <td>Serial Out</td>
+          <td>3.3V Logic</td>
+          <td>Hardware UART0 serial monitor / debugging link (115200 baud).</td>
+        </tr>
+        <tr>
+          <td class="pin-col">Pin 19</td>
+          <td class="gpio-col">RX0</td>
+          <td>GPIO 3</td>
+          <td>USB UART RX</td>
+          <td>Serial In</td>
+          <td>3.3V Logic</td>
+          <td>Hardware UART0 serial command receiver.</td>
+        </tr>
+        <tr>
+          <td class="pin-col">Pin 20</td>
+          <td class="gpio-col">D21</td>
+          <td>GPIO 21</td>
+          <td>Left Encoder A (Mission)</td>
+          <td>Digital In</td>
+          <td>3.3V Logic</td>
+          <td>Quadrature phase A interrupt pin for Left wheel odometry.</td>
+        </tr>
+        <tr>
+          <td class="pin-col">Pin 21</td>
+          <td class="gpio-col">D19</td>
+          <td>GPIO 19</td>
+          <td>Right Motor Direction (DIR)</td>
+          <td>Digital Out</td>
+          <td>3.3V Logic</td>
+          <td class="highlight-cell">Mission: Right DIR signal. Bench test: used as Left IN2.</td>
+        </tr>
+        <tr>
+          <td class="pin-col">Pin 22</td>
+          <td class="gpio-col">D18</td>
+          <td>GPIO 18</td>
+          <td>Left Motor Direction (DIR)</td>
+          <td>Digital Out</td>
+          <td>3.3V Logic</td>
+          <td>Mission: Left DIR signal. Bench test: used as Left IN1.</td>
+        </tr>
+        <tr>
+          <td class="pin-col">Pin 23</td>
+          <td class="gpio-col">D5</td>
+          <td>GPIO 5</td>
+          <td>Spare / Expansion</td>
+          <td>I/O</td>
+          <td>3.3V Logic</td>
+          <td><strong>Strapping Pin:</strong> Outputs PWM during boot. Leave open for default boot.</td>
+        </tr>
+        <tr>
+          <td class="pin-col">Pin 24</td>
+          <td class="gpio-col">TX2 / D17</td>
+          <td>GPIO 17</td>
+          <td>MPU-6050 SCL</td>
+          <td>I2C Clock</td>
+          <td>3.3V Logic</td>
+          <td>Hardware I2C clock line ($400\text{ kHz}$ Fast Mode).</td>
+        </tr>
+        <tr>
+          <td class="pin-col">Pin 25</td>
+          <td class="gpio-col">RX2 / D16</td>
+          <td>GPIO 16</td>
+          <td>MPU-6050 SDA</td>
+          <td>I2C Data</td>
+          <td>3.3V Logic</td>
+          <td>Hardware I2C bidirectional data line ($400\text{ kHz}$ Fast Mode).</td>
+        </tr>
+        <tr>
+          <td class="pin-col">Pin 26</td>
+          <td class="gpio-col">D4</td>
+          <td>GPIO 4</td>
+          <td>Red Status / Finish LED</td>
+          <td>Digital Out</td>
+          <td>3.3V Logic</td>
+          <td>Drives LED through $220\,\Omega$ series resistor to GND ($I_{LED} \approx 6.8\text{ mA}$).</td>
+        </tr>
+        <tr>
+          <td class="pin-col">Pin 27</td>
+          <td class="gpio-col">D2</td>
+          <td>GPIO 2</td>
+          <td>Onboard LED / Strapping</td>
+          <td>Internal</td>
+          <td>3.3V Logic</td>
+          <td>Connected to onboard blue LED. Must float during flashing.</td>
+        </tr>
+        <tr>
+          <td class="pin-col">Pin 28</td>
+          <td class="gpio-col">D15</td>
+          <td>GPIO 15</td>
+          <td>Spare / Expansion</td>
+          <td>I/O</td>
+          <td>3.3V Logic</td>
+          <td><strong>Strapping Pin:</strong> Outputs boot log. Keep open.</td>
+        </tr>
+        <tr>
+          <td class="pin-col">Pin 29</td>
+          <td class="gpio-col">GND</td>
+          <td>GND</td>
+          <td>Common Star Ground</td>
+          <td>Power</td>
+          <td>0.0V Ref</td>
+          <td>Secondary ground pin, internally bonded on Dev Module substrate to Pin 14.</td>
+        </tr>
+        <tr>
+          <td class="pin-col">Pin 30</td>
+          <td class="gpio-col">3V3</td>
+          <td>3V3</td>
+          <td>Clean 3.3V Output Rail</td>
+          <td>Power Out</td>
+          <td>3.30V Reg</td>
+          <td>Regulated 3.3V output from AMS1117 (max 500mA). Powers MPU-6050 VCC.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="page-footer">
+      <div>Meshmerize Robot • Electrical Engineering Specification</div>
+      <div>Page 2 of 4</div>
+    </div>
+  </div>
+
+  <!-- ==================== PAGE 3 ==================== -->
+  <div class="page">
+    <h2><span class="section-num">04</span> Mission vs. Bench Test Firmware Discrepancy Matrix</h2>
+    <p>
+      The <strong>Autonomous Competition Mission</strong> (<code>hardware_config.hpp</code>) and <strong>Bench Characterization Harness</strong> (<code>bench_config.hpp</code>) utilize differing pin assignments. Engineers must never flash alternative firmware without rechecking physical wiring.
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>GPIO Pin</th>
+          <th>Physical Target</th>
+          <th>Autonomous Mission Assignment</th>
+          <th>Bench Diagnostic Assignment</th>
+          <th>Conflict & Safety Analysis</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="gpio-col">GPIO 19</td>
+          <td>L298 Header / Bridge</td>
+          <td class="verified-cell">Right Motor DIR Signal</td>
+          <td class="highlight-cell">Left Motor IN2 Signal</td>
+          <td>Interchanging firmware causes cross-talk between left and right direction gates.</td>
+        </tr>
+        <tr>
+          <td class="gpio-col">GPIO 23</td>
+          <td>Encoder / Driver</td>
+          <td class="verified-cell">Right Encoder Channel A (Input)</td>
+          <td class="highlight-cell">Right Motor IN3 Signal (Output)</td>
+          <td>Driving GPIO23 as an output will damage attached encoder sensor outputs!</td>
+        </tr>
+        <tr>
+          <td class="gpio-col">GPIO 27</td>
+          <td>Encoder / Driver</td>
+          <td class="verified-cell">Right Encoder Channel B (Input)</td>
+          <td class="highlight-cell">Right Motor IN4 Signal (Output)</td>
+          <td>Driving GPIO27 as an output will short the encoder phototransistor line.</td>
+        </tr>
+        <tr>
+          <td class="gpio-col">GPIO 13</td>
+          <td>Pushbutton</td>
+          <td>START Mission Button (NO switch)</td>
+          <td>EMERGENCY STOP Button</td>
+          <td>Active-low trigger performs opposing functions (Initiate Run vs Halt Power).</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2><span class="section-num">05</span> Subsystem Circuit Design & Calculations</h2>
+
+    <!-- 5.1 SENSOR VOLTAGE DIVIDERS -->
+    <div style="margin-bottom: 10px;">
+      <h3>5.1 SmartElex RLS-06 Line Sensor & 2:1 Voltage Divider Network</h3>
+      <p>
+        The SmartElex RLS-06 operates from $V_{CC} = 5.0\text{V}$, outputting analog voltages between $0.0\text{V}$ (white vinyl) and $\approx 4.8\text{V} - 5.0\text{V}$ (black floor). Because ESP32 ADC inputs are rated for $3.3\text{V}$ maximum (with non-linear saturation occurring above $2.6\text{V}$), six identical matched precision voltage divider circuits step down the signal to a safe $0 - 2.5\text{V}$ span.
+      </p>
+
+      <div class="math-block">
+        $$V_{\text{ADC}} = V_{\text{RLS}} \times \left( \frac{R_2}{R_1 + R_2} \right) = 5.0\,\text{V} \times \left( \frac{10\,\text{k}\Omega}{10\,\text{k}\Omega + 10\,\text{k}\Omega} \right) = 2.50\,\text{V}$$
+      </div>
+
+      <div class="card" style="margin: 5px 0;">
+        <div style="font-family: 'JetBrains Mono', monospace; font-size: 7.5pt; color: #1e293b; line-height: 1.35;">
+          RLS-06 Analog Out [0 - 5.0V] ────+<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[R1 = 10kΩ, 1%]<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+───────────────&gt; To ESP32 ADC1 Pin (0 - 2.5V Safe)<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[R2 = 10kΩ, 1%]<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|<br>
+          Common Star Ground (0V) ─────────+
+        </div>
+      </div>
+      <p style="font-size: 7.5pt;">
+        <strong>Thevenin Equivalent Resistance:</strong> $R_{\text{th}} = R_1 \parallel R_2 = 5.0\,\text{k}\Omega$. This satisfies the ESP32 SAR ADC requirement ($R_{\text{source}} < 10\,\text{k}\Omega$) ensuring zero sample-and-hold voltage sag during conversion.
+      </p>
+    </div>
+
+    <!-- 5.2 L298N MOTOR DRIVER -->
+    <div>
+      <h3>5.2 L298N Dual H-Bridge Motor Driver Subsystem</h3>
+      <div class="card-grid">
+        <div class="card">
+          <div class="card-title"><span>Voltage Drop & Effective Motor Voltage</span></div>
+          <p style="font-size: 7.2pt; margin-bottom: 2px;">
+            Due to bipolar Darlington transistors, saturation drop across the high-side and low-side transistors is:
+          </p>
+          <div class="math-block" style="padding: 3px; margin: 2px 0;">
+            $$V_{\text{drop}} = V_{CE(\text{sat, high})} + V_{CE(\text{sat, low})} \approx 1.8\,\text{V} - 2.0\,\text{V}$$
+          </div>
+          <p style="font-size: 7.2pt; margin-bottom: 2px;">
+            For a 4x AAA pack ($V_{\text{pack}} = 6.0\,\text{V}$, sagging to $5.2\,\text{V}$ loaded):
+          </p>
+          <div class="math-block" style="padding: 3px; margin: 2px 0;">
+            $$V_{\text{motor, effective}} = 5.2\,\text{V} - 1.9\,\text{V} = 3.3\,\text{V}$$
+          </div>
+          <p style="font-size: 6.8pt; color: var(--text-muted);">
+            Yields $\approx 35 - 45\,\text{RPM}$ under friction for TT gearmotors.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-title"><span>L298 H-Bridge Switching Truth Table</span></div>
+          <table>
+            <thead>
+              <tr>
+                <th>ENA/B</th>
+                <th>IN1 / IN3</th>
+                <th>IN2 / IN4</th>
+                <th>Motor Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>PWM</code></td>
+                <td><code>HIGH</code></td>
+                <td><code>LOW</code></td>
+                <td><strong>Forward Drive</strong></td>
+              </tr>
+              <tr>
+                <td><code>PWM</code></td>
+                <td><code>LOW</code></td>
+                <td><code>HIGH</code></td>
+                <td><strong>Reverse Drive</strong></td>
+              </tr>
+              <tr>
+                <td><code>PWM</code></td>
+                <td><code>HIGH</code></td>
+                <td><code>HIGH</code></td>
+                <td>Fast Brake (Low)</td>
+              </tr>
+              <tr>
+                <td><code>LOW</code></td>
+                <td><code>X</code></td>
+                <td><code>X</code></td>
+                <td>Coast / Free Stop</td>
+              </tr>
+            </tbody>
+          </table>
+          <p style="font-size: 6.8pt; color: var(--text-muted); margin-top: 1px;">
+            $10\,\text{k}\Omega$ pull-downs on ENA/ENB enforce <code>LOW</code> on reset.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="page-footer">
+      <div>Meshmerize Robot • Electrical Engineering Specification</div>
+      <div>Page 3 of 4</div>
+    </div>
+  </div>
+
+  <!-- ==================== PAGE 4 ==================== -->
+  <div class="page">
+    <h3>5.3 MPU-6050 IMU & User Interface Electrical Circuits</h3>
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-title"><span>GY-521 (MPU-6050) I2C Interconnect</span></div>
+        <p style="font-size: 7.5pt;">
+          The MPU-6050 communicates via standard 2-wire I2C bus at $400\,\text{kHz}$ powered from ESP32 $3.3\,\text{V}$ rail.
+        </p>
+        <ul style="font-size: 7.5pt; padding-left: 14px; color: var(--text-secondary); margin: 3px 0;">
+          <li><strong>SCL (Clock):</strong> Connected to ESP32 Pin 24 (GPIO 17).</li>
+          <li><strong>SDA (Data):</strong> Connected to ESP32 Pin 25 (GPIO 16).</li>
+          <li><strong>AD0 Address Select:</strong> Tied to GND to select 7-bit slave address <code>0x68</code>.</li>
+          <li><strong>Pull-up Resistors:</strong> Onboard GY-521 $4.7\,\text{k}\Omega$ resistors pull SDA/SCL to 3.3V.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-title"><span>Status Indicator LED Resistor Sizing</span></div>
+        <p style="font-size: 7.5pt;">
+          Driven from GPIO 4 ($V_{\text{OH}} = 3.3\,\text{V}$). For a red LED ($V_F \approx 1.8\,\text{V}$, $I_F = 6.8\,\text{mA}$):
+        </p>
+        <div class="math-block" style="padding: 3px; margin: 2px 0;">
+          $$R_{\text{series}} = \frac{V_{\text{GPIO}} - V_F}{I_F} = \frac{3.3\,\text{V} - 1.8\,\text{V}}{0.0068\,\text{A}} \approx 220\,\Omega$$
+        </div>
+        <p style="font-size: 6.8pt; color: var(--text-muted);">
+          Power dissipation: $P_R = (6.8\,\text{mA})^2 \cdot 220\,\Omega = 10.2\,\text{mW}$ (rated for 1/4W).
+        </p>
+      </div>
+    </div>
+
+    <h2><span class="section-num">06</span> Pre-Power Commissioning & Safety Checklist</h2>
+    <p>
+      Before applying battery power or connecting the ESP32 microcontroller, technicians must execute the following hardware verification steps using a digital multimeter (DMM).
+    </p>
+
+    <div class="card" style="background: #ffffff; border: 1.2px solid var(--border); margin: 5px 0;">
+      <ul class="checklist">
+        <li><strong>Continuity Check (0.0Ω Star Ground):</strong> Verify continuity with zero resistance between ESP32 GND (Pins 14 & 29), L298N GND terminal, RLS-06 GND pin, MPU-6050 GND pin, and battery holder negative leads.</li>
+        <li><strong>Galvanic Isolation of Positive Rails:</strong> Measure resistance between the 9V battery positive lead, the 4x AAA positive lead, and the 5V logic supply. Ensure infinite ($\text{OL}$) resistance (zero cross-ties).</li>
+        <li><strong>L298N Jumper Configuration:</strong> Remove the black shorting jumpers on <code>ENA</code> and <code>ENB</code> headers. Verify that $10\,\text{k}\Omega$ pull-down resistors are installed between ENA/ENB and GND.</li>
+        <li><strong>RLS-06 Voltage Divider Verification:</strong> Apply $5.0\,\text{V}$ bench power to the sensor array input. Measure the voltage at divider output nodes with a DMM across white paper ($&lt; 0.5\,\text{V}$) and black tape ($2.4 - 2.5\,\text{V}$). Verify output never exceeds $2.6\,\text{V}$.</li>
+        <li><strong>ESP32 Bench Stand Test:</strong> Place the robot chassis on an elevated mechanical stand so both 67mm drive wheels rotate freely in the air before initiating PlatformIO bench firmware testing.</li>
+        <li><strong>Emergency Stop Verification:</strong> Ensure pressing the STOP button (GPIO 13) immediately disarms motor PWM gates and transitions firmware into the safe coasting state.</li>
+      </ul>
+    </div>
+
+    <h2><span class="section-num">07</span> Engineering Sign-off & Revision Record</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Revision</th>
+          <th>Date</th>
+          <th>Lead Engineer</th>
+          <th>Key Modifications / Verification Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>v1.0</strong></td>
+          <td>07 Oct 2026</td>
+          <td>Hardware Lead</td>
+          <td>Initial circuit schematic draft with L298N raw bridge study.</td>
+        </tr>
+        <tr>
+          <td><strong>v1.8</strong></td>
+          <td>09 Oct 2026</td>
+          <td>Firmware Team</td>
+          <td>Identified GPIO23/27 encoder vs motor conflict; created bench harness.</td>
+        </tr>
+        <tr>
+          <td><strong>v2.1</strong></td>
+          <td>10 Oct 2026</td>
+          <td>Systems Audit</td>
+          <td>Unified 4-page formal specification: star ground bonding, 78M05 headroom audit, and KaTeX electrical proofs. Verified ready for lab assembly.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="page-footer">
+      <div>Meshmerize Robot • Electrical Engineering Specification • Confidential</div>
+      <div>Page 4 of 4</div>
+    </div>
+  </div>
+
+</body>
+</html>

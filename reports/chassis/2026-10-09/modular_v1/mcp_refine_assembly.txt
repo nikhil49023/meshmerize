@@ -1,0 +1,2 @@
+Code executed successfully: Assembly revision 1.2: purchased hardware explicitly excluded from printable parts.
+

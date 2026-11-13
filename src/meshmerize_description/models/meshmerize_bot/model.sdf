@@ -2,10 +2,10 @@
 <sdf version="1.9">
   <model name="meshmerize_bot" canonical_link="base_link">
     <frame name="base_footprint" attached_to="base_link">
-      <pose>0 0 -0.024895020706725057 0 0 0</pose>
+      <pose>0 0 -0.0335 0 0 0</pose>
     </frame>
     <link name="base_link">
-      <pose>0 0 0.024895020706725057 0 0 0</pose>
+      <pose>0 0 0.0335 0 0 0</pose>
       <inertial>
         <pose>0.010 0 0.012 0 0 0</pose>
         <mass>0.38</mass>
@@ -160,7 +160,7 @@
         </material>
       </visual>
       <sensor name="downward_line_camera" type="camera">
-        <pose>0.11 0 -0.020395020706725057 0 1.5707963267948966 0</pose>
+        <pose>0.11 0 -0.029 0 1.5707963267948966 0</pose>
         <camera>
           <horizontal_fov>2.9</horizontal_fov>
           <image>
@@ -199,8 +199,8 @@
         <pose>0 0 0 -1.57079632679 0 0</pose>
         <geometry>
           <cylinder>
-            <radius>0.024895020706725057</radius>
-            <length>0.019</length>
+            <radius>0.0335</radius>
+            <length>0.02</length>
           </cylinder>
         </geometry>
         <surface>
@@ -286,8 +286,8 @@
         <pose>0 0 0 -1.57079632679 0 0</pose>
         <geometry>
           <cylinder>
-            <radius>0.024895020706725057</radius>
-            <length>0.019</length>
+            <radius>0.0335</radius>
+            <length>0.02</length>
           </cylinder>
         </geometry>
         <surface>
@@ -357,7 +357,7 @@
       </axis>
     </joint>
     <link name="front_caster">
-      <pose relative_to="base_link">0.020 0 -0.01889502070672506 0 0 0</pose>
+      <pose relative_to="base_link">0.020 0 -0.0275 0 0 0</pose>
       <inertial>
         <mass>0.01</mass>
         <inertia>
@@ -394,11 +394,11 @@
       <left_joint>left_wheel_joint</left_joint>
       <right_joint>right_wheel_joint</right_joint>
       <wheel_separation>0.15339999999999948</wheel_separation>
-      <wheel_radius>0.024895020706725057</wheel_radius>
-      <max_linear_velocity>0.15642002832642643</max_linear_velocity>
-      <min_linear_velocity>-0.15642002832642643</min_linear_velocity>
-      <max_angular_velocity>2.03937455445146</max_angular_velocity>
-      <min_angular_velocity>-2.03937455445146</min_angular_velocity>
+      <wheel_radius>0.0335</wheel_radius>
+      <max_linear_velocity>0.2104867077864344</max_linear_velocity>
+      <min_linear_velocity>-0.2104867077864344</min_linear_velocity>
+      <max_angular_velocity>2.74428562954934</max_angular_velocity>
+      <min_angular_velocity>-2.74428562954934</min_angular_velocity>
       <max_linear_acceleration>0.3</max_linear_acceleration>
       <min_linear_acceleration>-0.3</min_linear_acceleration>
       <max_angular_acceleration>5</max_angular_acceleration>

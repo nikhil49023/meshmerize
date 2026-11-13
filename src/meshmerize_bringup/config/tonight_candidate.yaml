@@ -6,9 +6,9 @@ meshmerize_mission_runner:
     pid_kp: 2.0
     pid_ki: 0.02
     pid_kd: 0.06
-    nominal_speed: 0.110
-    actual_run_nominal_speed: 0.125
-    wheel_maximum_speed: 0.15642
+    nominal_speed: 0.148
+    actual_run_nominal_speed: 0.168
+    wheel_maximum_speed: 0.21049
     wheel_separation: 0.1534
     sensor_offset: 0.110
     line_width: 0.030

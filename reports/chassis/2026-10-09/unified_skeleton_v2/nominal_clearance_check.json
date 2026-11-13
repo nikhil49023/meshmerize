@@ -1,0 +1,123 @@
+{
+  "checks": [
+    {
+      "nominal_component": "REFERENCE_Right_Motor",
+      "intersection_mm3": 0.0
+    },
+    {
+      "nominal_component": "REFERENCE_Right_Shaft",
+      "intersection_mm3": 0.0
+    },
+    {
+      "nominal_component": "REFERENCE_Right_Drive_Tyre",
+      "intersection_mm3": 0.0
+    },
+    {
+      "nominal_component": "REFERENCE_Right_Wheel_Hub",
+      "intersection_mm3": 0.0
+    },
+    {
+      "nominal_component": "REFERENCE_Left_Motor",
+      "intersection_mm3": 0.0
+    },
+    {
+      "nominal_component": "REFERENCE_Left_Shaft",
+      "intersection_mm3": 0.0
+    },
+    {
+      "nominal_component": "REFERENCE_Left_Drive_Tyre",
+      "intersection_mm3": 0.0
+    },
+    {
+      "nominal_component": "REFERENCE_Left_Wheel_Hub",
+      "intersection_mm3": 0.0
+    },
+    {
+      "nominal_component": "REFERENCE_AAA_Holder",
+      "intersection_mm3": 0.0
+    },
+    {
+      "nominal_component": "REFERENCE_Optional_Battery",
+      "intersection_mm3": 0.0
+    },
+    {
+      "nominal_component": "REFERENCE_Sensor_PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "nominal_component": "REFERENCE_Sensor_Optical_Head",
+      "intersection_mm3": 0.0
+    },
+    {
+      "nominal_component": "REFERENCE_Sensor_Optical_Head.001",
+      "intersection_mm3": 0.0
+    },
+    {
+      "nominal_component": "REFERENCE_Sensor_Optical_Head.002",
+      "intersection_mm3": 0.0
+    },
+    {
+      "nominal_component": "REFERENCE_Sensor_Optical_Head.003",
+      "intersection_mm3": 0.0
+    },
+    {
+      "nominal_component": "REFERENCE_Sensor_Optical_Head.004",
+      "intersection_mm3": 0.0
+    },
+    {
+      "nominal_component": "REFERENCE_Sensor_Optical_Head.005",
+      "intersection_mm3": 0.0
+    },
+    {
+      "nominal_component": "REFERENCE_Caster_Metal_Plate",
+      "intersection_mm3": 0.0
+    },
+    {
+      "nominal_component": "REFERENCE_Caster_Swivel",
+      "intersection_mm3": 0.0
+    },
+    {
+      "nominal_component": "REFERENCE_Caster_Fork_Bridge",
+      "intersection_mm3": 0.0
+    },
+    {
+      "nominal_component": "REFERENCE_Caster_Fork_Leg",
+      "intersection_mm3": 0.0
+    },
+    {
+      "nominal_component": "REFERENCE_Caster_Fork_Leg.001",
+      "intersection_mm3": 0.0
+    },
+    {
+      "nominal_component": "REFERENCE_Rear_Support_Wheel",
+      "intersection_mm3": 0.0
+    },
+    {
+      "nominal_component": "REFERENCE_Caster_Axle",
+      "intersection_mm3": 0.0
+    },
+    {
+      "nominal_component": "REFERENCE_L298N_PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "nominal_component": "REFERENCE_L298N_Heatsink",
+      "intersection_mm3": 0.0
+    },
+    {
+      "nominal_component": "REFERENCE_ESP32_PCB",
+      "intersection_mm3": 0.0
+    },
+    {
+      "nominal_component": "REFERENCE_ESP32_Headers",
+      "intersection_mm3": 0.0
+    },
+    {
+      "nominal_component": "CHECK_Full_Caster_Sweep",
+      "intersection_mm3": 0.0
+    }
+  ],
+  "tolerance_mm3": 0.05,
+  "all_nominal_parts_clear": true,
+  "scope": "Skeleton versus illustrative part solids and full 57 mm caster sweep. Physical fit, loads, wiring and fasteners remain untested."
+}

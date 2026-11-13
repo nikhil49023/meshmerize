@@ -32,8 +32,8 @@ enum class Fault : int { NONE, INPUT, STALE, TURN_TIMEOUT, LINE_LOST, MAP_CAPACI
 
 struct Config {
   double kp = 2.0, ki = 0.02, kd = 0.06;
-  double dry_speed = 0.110, actual_speed = 0.125;
-  double wheel_max = 0.15642, wheel_separation = 0.1534;
+  double dry_speed = 0.148, actual_speed = 0.168;
+  double wheel_max = 0.21049, wheel_separation = 0.1534;
   double sensor_offset = 0.110, line_width = 0.030;
   double node_tolerance = 0.035, heading_tolerance = 0.055;
   double finish_distance = 0.075, clear_distance = 0.035;

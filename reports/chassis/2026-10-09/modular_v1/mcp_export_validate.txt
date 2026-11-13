@@ -1,0 +1,3 @@
+Code executed successfully: Info: Saved as "modular_chassis_v1.blend"
+{"parts": 18, "printed_solid_mass_g": 170.00967600277153, "all_up_model_g": 507.80967600277154, "CoM_mm": [-10.380006220843812, -0.2960576344201838, 41.00263813852588], "checks": {"all_print_meshes_manifold": true, "each_part_fits_200mm_bed": true, "catalog_payload_box_clashes": [], "guarded_envelope_nominal_mm": [205, 162, 100], "guarded_envelope_max_sensor_mm": [205, 162, 100], "rulebook_limit_mm": [220, 220, 220], "fit_release": false, "excluded_from_clearance_certification": ["physical confirmation of supplied patterns", "connected leads/USB/PP3 clips", "regulator and encoders", "START and LED hardware", "motor length ambiguity and sensor optical vertical offset"]}}
+

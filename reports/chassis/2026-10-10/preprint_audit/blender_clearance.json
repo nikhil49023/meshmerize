@@ -1,0 +1,1036 @@
+{
+  "blender_version": "5.2.0 LTS",
+  "assembly_volume_mm3": 95152.4989509034,
+  "nominal_skeleton_checks": [
+    {
+      "name": "HW_REF_L298N",
+      "kind": "component",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          -102.0,
+          -55.5,
+          51.0
+        ],
+        [
+          -59.0,
+          -12.5,
+          78.0
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_ESP32",
+      "kind": "component",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          -96.25,
+          5.75,
+          51.0
+        ],
+        [
+          -67.75,
+          57.25,
+          64.5
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_AAA",
+      "kind": "component",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          -54.5,
+          -25.0,
+          34.0
+        ],
+        [
+          -1.5,
+          25.0,
+          46.0
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_PP3",
+      "kind": "component",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          13.75,
+          -13.25,
+          31.0
+        ],
+        [
+          62.25,
+          13.25,
+          48.5
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_Wiring_board",
+      "kind": "component",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          7.5,
+          22.5,
+          52.0
+        ],
+        [
+          52.5,
+          57.5,
+          62.0
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_Regulator",
+      "kind": "component",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          20.0,
+          -47.0,
+          52.0
+        ],
+        [
+          60.0,
+          -23.0,
+          64.0
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_IMU",
+      "kind": "component",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          -20.25,
+          34.2,
+          52.0
+        ],
+        [
+          0.25,
+          49.8,
+          55.2
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_Aux_sensor",
+      "kind": "component",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          -22.5,
+          -53.0,
+          52.0
+        ],
+        [
+          2.5,
+          -33.0,
+          62.0
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_ESP32_downward_header",
+      "kind": "pins",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          -95.95,
+          10.0,
+          43.0
+        ],
+        [
+          -93.45,
+          53.0,
+          51.0
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_ESP32_downward_header.001",
+      "kind": "pins",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          -70.55,
+          10.0,
+          43.0
+        ],
+        [
+          -68.05,
+          53.0,
+          51.0
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_USB_plug",
+      "kind": "connector",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          -91.0,
+          57.25,
+          49.0
+        ],
+        [
+          -73.0,
+          77.25,
+          61.0
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_PP3_clip",
+      "kind": "connector",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          62.5,
+          -13.5,
+          31.25
+        ],
+        [
+          72.5,
+          13.5,
+          48.75
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_Motor_-1",
+      "kind": "component",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          -42.0,
+          -56.0,
+          24.1
+        ],
+        [
+          11.0,
+          -34.0,
+          42.9
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_Wheel_-1",
+      "kind": "component",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          -33.5,
+          -81.0,
+          -0.0
+        ],
+        [
+          33.5,
+          -61.0,
+          67.0
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_Encoder_disc_-1",
+      "kind": "component",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          -16.0,
+          -29.75,
+          17.5
+        ],
+        [
+          16.0,
+          -28.25,
+          49.5
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_Motor_1",
+      "kind": "component",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          -42.0,
+          34.0,
+          24.1
+        ],
+        [
+          11.0,
+          56.0,
+          42.9
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_Wheel_1",
+      "kind": "component",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          -33.5,
+          61.0,
+          -0.0
+        ],
+        [
+          33.5,
+          81.0,
+          67.0
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_Encoder_disc_1",
+      "kind": "component",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          -16.0,
+          28.25,
+          17.5
+        ],
+        [
+          16.0,
+          29.75,
+          49.5
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_Sensor_PCB",
+      "kind": "component",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          32.0,
+          -35.0,
+          13.4
+        ],
+        [
+          66.0,
+          35.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_Sensor_optics",
+      "kind": "component",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          57.5,
+          -27.5,
+          3.0
+        ],
+        [
+          62.5,
+          -22.5,
+          13.4
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_Sensor_optics.001",
+      "kind": "component",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          57.5,
+          -17.5,
+          3.0
+        ],
+        [
+          62.5,
+          -12.5,
+          13.4
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_Sensor_optics.002",
+      "kind": "component",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          57.5,
+          -7.5,
+          3.0
+        ],
+        [
+          62.5,
+          -2.5,
+          13.4
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_Sensor_optics.003",
+      "kind": "component",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          57.5,
+          2.5,
+          3.0
+        ],
+        [
+          62.5,
+          7.5,
+          13.4
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_Sensor_optics.004",
+      "kind": "component",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          57.5,
+          12.5,
+          3.0
+        ],
+        [
+          62.5,
+          17.5,
+          13.4
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_Sensor_optics.005",
+      "kind": "component",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          57.5,
+          22.5,
+          3.0
+        ],
+        [
+          62.5,
+          27.5,
+          13.4
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_Sensor_adjustment_pot",
+      "kind": "sensor_top",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          46.0,
+          -29.0,
+          15.0
+        ],
+        [
+          54.0,
+          -21.0,
+          21.0
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_Sensor_adjustment_pot.001",
+      "kind": "sensor_top",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          46.0,
+          -19.0,
+          15.0
+        ],
+        [
+          54.0,
+          -11.0,
+          21.0
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_Sensor_adjustment_pot.002",
+      "kind": "sensor_top",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          46.0,
+          -9.0,
+          15.0
+        ],
+        [
+          54.0,
+          -1.0,
+          21.0
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_Sensor_adjustment_pot.003",
+      "kind": "sensor_top",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          46.0,
+          1.0,
+          15.0
+        ],
+        [
+          54.0,
+          9.0,
+          21.0
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_Sensor_adjustment_pot.004",
+      "kind": "sensor_top",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          46.0,
+          11.0,
+          15.0
+        ],
+        [
+          54.0,
+          19.0,
+          21.0
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_Sensor_adjustment_pot.005",
+      "kind": "sensor_top",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          46.0,
+          21.0,
+          15.0
+        ],
+        [
+          54.0,
+          29.0,
+          21.0
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_Sensor_connector",
+      "kind": "sensor_top",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          31.0,
+          -24.0,
+          15.0
+        ],
+        [
+          43.0,
+          -2.0,
+          22.0
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_Sensor_plug_exit",
+      "kind": "connector",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          18.0,
+          -23.0,
+          15.0
+        ],
+        [
+          32.0,
+          -3.0,
+          24.0
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_Sensor_connector.001",
+      "kind": "sensor_top",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          31.0,
+          2.0,
+          15.0
+        ],
+        [
+          43.0,
+          24.0,
+          22.0
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_Sensor_plug_exit.001",
+      "kind": "connector",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          18.0,
+          3.0,
+          15.0
+        ],
+        [
+          32.0,
+          23.0,
+          24.0
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_Caster_plate",
+      "kind": "component",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          -109.0,
+          -16.0,
+          33.5
+        ],
+        [
+          -71.0,
+          16.0,
+          35.0
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_Caster_sweep",
+      "kind": "sweep",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          -118.5,
+          -28.5,
+          0.0
+        ],
+        [
+          -61.5,
+          28.5,
+          35.0
+        ]
+      ]
+    },
+    {
+      "name": "HW_REF_L298N_solder",
+      "kind": "pins",
+      "intersection_mm3": 0.0,
+      "bounds_mm": [
+        [
+          -96.5,
+          -50.0,
+          50.2
+        ],
+        [
+          -64.5,
+          -18.0,
+          51.0
+        ]
+      ]
+    }
+  ],
+  "connector_sensitivity_checks": [
+    {
+      "name": "header_3mm_wide_11mm_deep_x-94.7",
+      "size_mm": [
+        3,
+        43,
+        11
+      ],
+      "center_mm": [
+        -94.7,
+        31.5,
+        45.5
+      ],
+      "assumption": "Includes connector/wire reservation below PCB at Z=51; unmeasured",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "header_3mm_wide_11mm_deep_x-69.3",
+      "size_mm": [
+        3,
+        43,
+        11
+      ],
+      "center_mm": [
+        -69.3,
+        31.5,
+        45.5
+      ],
+      "assumption": "Includes connector/wire reservation below PCB at Z=51; unmeasured",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "header_4mm_wide_11mm_deep_x-94.7",
+      "size_mm": [
+        4,
+        43,
+        11
+      ],
+      "center_mm": [
+        -94.7,
+        31.5,
+        45.5
+      ],
+      "assumption": "Includes connector/wire reservation below PCB at Z=51; unmeasured",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "header_4mm_wide_11mm_deep_x-69.3",
+      "size_mm": [
+        4,
+        43,
+        11
+      ],
+      "center_mm": [
+        -69.3,
+        31.5,
+        45.5
+      ],
+      "assumption": "Includes connector/wire reservation below PCB at Z=51; unmeasured",
+      "intersection_mm3": 0.0
+    },
+    {
+      "name": "header_4mm_wide_14mm_deep_x-94.7",
+      "size_mm": [
+        4,
+        43,
+        14
+      ],
+      "center_mm": [
+        -94.7,
+        31.5,
+        44.0
+      ],
+      "assumption": "Includes connector/wire reservation below PCB at Z=51; unmeasured",
+      "intersection_mm3": 36.0
+    },
+    {
+      "name": "header_4mm_wide_14mm_deep_x-69.3",
+      "size_mm": [
+        4,
+        43,
+        14
+      ],
+      "center_mm": [
+        -69.3,
+        31.5,
+        44.0
+      ],
+      "assumption": "Includes connector/wire reservation below PCB at Z=51; unmeasured",
+      "intersection_mm3": 20.700027
+    },
+    {
+      "name": "motor_rear_solder_lead_side_-1",
+      "size_mm": [
+        4,
+        10,
+        5
+      ],
+      "center_mm": [
+        -44,
+        -45,
+        33.5
+      ],
+      "assumption": "4 mm rearward terminal/lead exit behind assumed motor rear face X=-42; unmeasured",
+      "intersection_mm3": 129.999924
+    },
+    {
+      "name": "motor_rear_solder_lead_side_1",
+      "size_mm": [
+        4,
+        10,
+        5
+      ],
+      "center_mm": [
+        -44,
+        45,
+        33.5
+      ],
+      "assumption": "4 mm rearward terminal/lead exit behind assumed motor rear face X=-42; unmeasured",
+      "intersection_mm3": 129.999924
+    }
+  ],
+  "wire_trunk_checks": [
+    {
+      "name": "signal_trunk",
+      "diameter_mm": 3,
+      "points_mm": [
+        [
+          4,
+          30,
+          54
+        ],
+        [
+          -61,
+          30,
+          54
+        ],
+        [
+          -61,
+          -5,
+          54
+        ],
+        [
+          -80.5,
+          -5,
+          54
+        ]
+      ],
+      "segments": [
+        {
+          "from_mm": [
+            4,
+            30,
+            54
+          ],
+          "to_mm": [
+            -61,
+            30,
+            54
+          ],
+          "intersection_mm3": 0.0
+        },
+        {
+          "from_mm": [
+            -61,
+            30,
+            54
+          ],
+          "to_mm": [
+            -61,
+            -5,
+            54
+          ],
+          "intersection_mm3": 0.0
+        },
+        {
+          "from_mm": [
+            -61,
+            -5,
+            54
+          ],
+          "to_mm": [
+            -80.5,
+            -5,
+            54
+          ],
+          "intersection_mm3": 0.0
+        }
+      ],
+      "straight_segments_clear_of_printed_chassis": true
+    },
+    {
+      "name": "power_trunk",
+      "diameter_mm": 3,
+      "points_mm": [
+        [
+          -80.5,
+          -58,
+          54
+        ],
+        [
+          40,
+          -58,
+          54
+        ],
+        [
+          40,
+          -50,
+          54
+        ]
+      ],
+      "segments": [
+        {
+          "from_mm": [
+            -80.5,
+            -58,
+            54
+          ],
+          "to_mm": [
+            40,
+            -58,
+            54
+          ],
+          "intersection_mm3": 0.0
+        },
+        {
+          "from_mm": [
+            40,
+            -58,
+            54
+          ],
+          "to_mm": [
+            40,
+            -50,
+            54
+          ],
+          "intersection_mm3": 0.0
+        }
+      ],
+      "straight_segments_clear_of_printed_chassis": true
+    },
+    {
+      "name": "sensor_individual_wire_existing_slot",
+      "diameter_mm": 2,
+      "points_mm": [
+        [
+          25,
+          24,
+          25
+        ],
+        [
+          55.2,
+          24,
+          25
+        ],
+        [
+          55.2,
+          38,
+          25
+        ],
+        [
+          55.2,
+          38,
+          54
+        ]
+      ],
+      "segments": [
+        {
+          "from_mm": [
+            25,
+            24,
+            25
+          ],
+          "to_mm": [
+            55.2,
+            24,
+            25
+          ],
+          "intersection_mm3": 0.0
+        },
+        {
+          "from_mm": [
+            55.2,
+            24,
+            25
+          ],
+          "to_mm": [
+            55.2,
+            38,
+            25
+          ],
+          "intersection_mm3": 0.0
+        },
+        {
+          "from_mm": [
+            55.2,
+            38,
+            25
+          ],
+          "to_mm": [
+            55.2,
+            38,
+            54
+          ],
+          "intersection_mm3": 0.0
+        }
+      ],
+      "straight_segments_clear_of_printed_chassis": true
+    },
+    {
+      "name": "sensor_bundle_existing_slot",
+      "diameter_mm": 4,
+      "points_mm": [
+        [
+          25,
+          24,
+          25
+        ],
+        [
+          55.2,
+          24,
+          25
+        ],
+        [
+          55.2,
+          38,
+          25
+        ],
+        [
+          55.2,
+          38,
+          54
+        ]
+      ],
+      "segments": [
+        {
+          "from_mm": [
+            25,
+            24,
+            25
+          ],
+          "to_mm": [
+            55.2,
+            24,
+            25
+          ],
+          "intersection_mm3": 0.0
+        },
+        {
+          "from_mm": [
+            55.2,
+            24,
+            25
+          ],
+          "to_mm": [
+            55.2,
+            38,
+            25
+          ],
+          "intersection_mm3": 0.0
+        },
+        {
+          "from_mm": [
+            55.2,
+            38,
+            25
+          ],
+          "to_mm": [
+            55.2,
+            38,
+            54
+          ],
+          "intersection_mm3": 6.888802
+        }
+      ],
+      "straight_segments_clear_of_printed_chassis": false
+    }
+  ],
+  "limits": [
+    "Box and wire sizes are sensitivity assumptions, not measured hardware.",
+    "Straight cylinders omit bends, service loops and attachment clips.",
+    "Tests check the skeleton; wire-to-component clearance is checked separately.",
+    "Final terminal connections and retention straps are not modelled."
+  ]
+}

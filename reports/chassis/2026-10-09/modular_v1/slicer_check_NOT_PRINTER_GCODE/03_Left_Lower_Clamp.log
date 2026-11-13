@@ -1,0 +1,12 @@
+10 => Processing triangulated mesh
+20 => Generating perimeters
+30 => Preparing infill
+45 => Making infill
+65 => Searching support spots
+69 => Alert if supports needed
+70 => Generating support material
+89 => Calculating overhanging perimeters
+88 => Generating skirt and brim
+90 => Exporting G-code to /mnt/faststorage/MAZE/reports/chassis/2026-10-09/modular_v1/slicer_check_NOT_PRINTER_GCODE/03_Left_Lower_Clamp.gcode
+Slicing result exported to /mnt/faststorage/MAZE/reports/chassis/2026-10-09/modular_v1/slicer_check_NOT_PRINTER_GCODE/03_Left_Lower_Clamp.gcode
+

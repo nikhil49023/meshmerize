@@ -22,6 +22,8 @@ remaining work; it does not certify competition readiness.
 | [Architecture and algorithm](ARCHITECTURE_AND_ALGORITHM.md) | Shared C++ controller, adapters, reflectance, line PID, junctions, graph exploration, Dijkstra, replay validation, finish, clocks and storage |
 | [Hardware and firmware](HARDWARE_AND_FIRMWARE.md) | Component inventory, mission/bench pin maps, power, encoder calibration, firmware commands and missing physical integration |
 | [Bench test and prototype](BENCH_TEST_AND_PROTOTYPE.md) | Lab measurement sequence, circuit drawing, bounded L298 diagnostic tests, measurement sheets and printed fit trials |
+| [Current hardware-aware chassis](HARDWARE_AWARE_CHASSIS.md) | One-piece skeleton with dedicated L298N, ESP32, battery and optional-board seats; labelled front/back, motor cradles, rear caster and front IR supports |
+| [Printed chassis design](CHASSIS_DESIGN.md) | Photo-based component layout, adjustable sensor concept and measurements for fitted printable mounts |
 | [Validation and limitations](VALIDATION_AND_LIMITATIONS.md) | Recorded checks, successful and failed matches, 60 RPM timing math, scoring assumptions and release gates |
 | [Performance improvement plan](PERFORMANCE_IMPROVEMENT_PLAN.md) | Prioritized work for Hyderabad with available motors, measurement-driven tuning and conditional time targets |
 | [Development and maintenance](DEVELOPMENT_AND_MAINTENANCE.md) | Source ownership, configuration changes, targeted tests, experiments, evidence handling and Git publishing |

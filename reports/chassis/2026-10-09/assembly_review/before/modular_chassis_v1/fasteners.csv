@@ -1,0 +1,10 @@
+fastener,model_count,notes
+M3x10,8,prototype stack; verify board thickness; insulating hardware at PCB where appropriate
+M3x12,12,prototype stack; verify board thickness; insulating hardware at PCB where appropriate
+M3x16,8,prototype stack; verify board thickness; insulating hardware at PCB where appropriate
+M3x25,8,prototype stack; verify board thickness; insulating hardware at PCB where appropriate
+M3x6,6,prototype stack; verify board thickness; insulating hardware at PCB where appropriate
+M3x8,10,prototype stack; verify board thickness; insulating hardware at PCB where appropriate
+M3 hex nut,52,5.8 mm AF pockets; sensor flange uses loose nuts
+M3 washer,4,sensor fore/aft flange slots
+nylon retaining ties,6,"ESP32, passive board and PP3; route clear of pins"

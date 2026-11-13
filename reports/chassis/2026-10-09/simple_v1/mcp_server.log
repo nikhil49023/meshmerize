@@ -1,0 +1,210 @@
+──────────────────────────────────────────────────────────────
+  blender-mcp is now mcp-for-blender.
+
+  This package is a compatibility wrapper. Everything still
+  works and there is nothing you need to change today.
+
+  When convenient, update your MCP client config to:
+      uvx mcp-for-blender
+
+  https://github.com/ahujasid/mcp-for-blender
+──────────────────────────────────────────────────────────────
+
+2026-10-09 19:43:52,336 - BlenderMCPServer - INFO - BlenderMCP server starting up
+2026-10-09 19:43:52,342 - BlenderMCPServer - WARNING - MCP for Blender addon on disk is outdated (expected protocol 13): /home/nikhil/.config/blender/5.2/scripts/addons/blender_mcp.py, /home/nikhil/.config/blender/4.2/scripts/addons/blender_mcp.py. Run `uvx mcp-for-blender install-addon` to update it, then in Blender: Preferences → Add-ons → disable and re-enable 'Interface: MCP for Blender' (or restart Blender) and click Start MCP Server.
+2026-10-09 19:43:52,343 - BlenderMCPServer - INFO - Connected to Blender at localhost:9876
+2026-10-09 19:43:52,343 - BlenderMCPServer - INFO - Created new persistent connection to Blender
+2026-10-09 19:43:52,343 - BlenderMCPServer - INFO - Sending command: get_addon_info with params: None
+2026-10-09 19:43:52,344 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-10-09 19:43:52,371 - BlenderMCPServer - INFO - Received complete response (57 bytes)
+2026-10-09 19:43:52,372 - BlenderMCPServer - INFO - Received 57 bytes of data
+2026-10-09 19:43:52,372 - BlenderMCPServer - INFO - Response parsed, status: success
+2026-10-09 19:43:52,372 - BlenderMCPServer - WARNING - Addon returned invalid get_addon_info payload.
+2026-10-09 19:43:52,372 - BlenderMCPServer - INFO - Sending command: get_telemetry_consent with params: None
+2026-10-09 19:43:52,372 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-10-09 19:43:52,372 - BlenderMCPServer - ERROR - Error during receive: Connection closed before receiving any data
+2026-10-09 19:43:52,372 - BlenderMCPServer - ERROR - Error communicating with Blender: Connection closed before receiving any data
+2026-10-09 19:43:52,372 - BlenderMCPServer - INFO - Successfully connected to Blender on startup
+2026-10-09 19:43:52,372 - BlenderMCPServer - WARNING - Addon returned invalid get_addon_info payload.
+2026-10-09 19:43:52,376 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-10-09 19:43:52,376 - BlenderMCPServer - INFO - MCP client mcp 0.1.0: extensions=[], apps=False, openai_forms=False
+2026-10-09 19:43:52,376 - BlenderMCPServer - INFO - Connected to Blender at localhost:9876
+2026-10-09 19:43:52,376 - BlenderMCPServer - INFO - Sending command: execute_code with params: {'code': 'import json as _json\nARGS = _json.loads("{\\"query\\": null, \\"root\\": null, \\"limit\\": 20, \\"fields\\": [\\"location\\", \\"size\\", \\"children\\", \\"hidden\\"]}")\ndef _main():\n    import bpy, math\n    from mathutils import Vector\n\n    scene = bpy.context.scene\n    F = set(ARGS.get("fields") or ())\n    depsgraph = bpy.context.evaluated_depsgraph_get() if F & {"size", "ground"} else None\n    limit = max(1, min(int(ARGS.get("limit") or 20), 500))\n    query = (ARGS.get("query") or "").strip().lower()\n    root_name = ARGS.get("root")\n\n    def r(v):\n        return round(float(v), 2)\n\n    def bounds(obj):\n        if obj.type in {"EMPTY", "LIGHT", "CAMERA"}:\n            return None\n        try:\n            ev = obj.evaluated_get(depsgraph)\n            pts = [ev.matrix_world @ Vector(c) for c in ev.bound_box]\n        except Exception:\n            return None\n        lo = [min(p[i] for p in pts) for i in range(3)]\n        hi = [max(p[i] for p in pts) for i in range(3)]\n        return lo, hi\n\n    def line(obj, depth=0):\n        parts = [("  " * depth) + obj.name, obj.type.lower()]\n        if "location" in F:\n            loc = obj.matrix_world.translation\n            parts.append(f"at ({r(loc.x)}, {r(loc.y)}, {r(loc.z)})")\n        if "rotation" in F:\n            e = obj.matrix_world.to_euler()\n            parts.append(f"rot ({round(math.degrees(e.x))}, {round(math.degrees(e.y))}, {round(math.degrees(e.z))})")\n        if "scale" in F:\n            s = obj.matrix_world.to_scale()\n            parts.append(f"scale ({r(s.x)}, {r(s.y)}, {r(s.z)})")\n        b = bounds(obj) if F & {"size", "ground"} else None\n        if b and "size" in F:\n            parts.append(f"size {r(b[1][0] - b[0][0])}x{r(b[1][1] - b[0][1])}x{r(b[1][2] - b[0][2])}")\n        if b and "ground" in F:\n            if abs(b[0][2]) < 0.005:\n                parts.append("on ground")\n            elif b[0][2] < -0.005:\n                parts.append(f"below ground by {r(-b[0][2])}")\n            else:\n                parts.append(f"floating {r(b[0][2])}")\n        if "parent" in F and obj.parent:\n            parts.append(f"parent {obj.parent.name}")\n        if "details" in F:\n            if obj.type == "MESH":\n                parts.append(f"{len(obj.data.polygons)} faces")\n            elif obj.type == "ARMATURE":\n                parts.append(f"{len(obj.data.bones)} bones")\n            elif obj.type == "LIGHT":\n                parts.append(f"{obj.data.type.lower()} {r(obj.data.energy)}W")\n        if "materials" in F:\n            mats = [s.material.name for s in getattr(obj, "material_slots", []) if s.material]\n            if mats:\n                parts.append("mat " + ", ".join(mats[:3]) + ("..." if len(mats) > 3 else ""))\n        if "modifiers" in F and obj.modifiers:\n            parts.append("mods " + ", ".join(m.type.lower() for m in obj.modifiers))\n        if "animation" in F and obj.animation_data and obj.animation_data.action:\n            parts.append(f"anim {obj.animation_data.action.name}")\n        if "hidden" in F and (obj.hide_get() or obj.hide_render):\n            parts.append("hidden")\n        if "children" in F and obj.children:\n            parts.append(f"{len(obj.children)} children")\n        if "topology" in F and obj.type == "MESH":\n            parts.append(topology(obj))\n        if "weights" in F and obj.type == "MESH":\n            w = weights(obj)\n            if w:\n                parts.append(w)\n        return " | ".join(parts)\n\n    def topology(obj):\n        import bmesh\n        if obj.mode == "EDIT":\n            obj.update_from_editmode()\n        bm = bmesh.new()\n        try:\n            bm.from_mesh(obj.data)\n            sides = [len(f.verts) for f in bm.faces]\n            non_manifold = sum(1 for e in bm.edges if not e.is_manifold and not e.is_boundary)\n            boundary = sum(1 for e in bm.edges if e.is_boundary)\n            loose = sum(1 for v in bm.verts if not v.link_edges)\n            poles = sum(1 for v in bm.verts if len(v.link_edges) not in (0, 2, 4) and not v.is_boundary)\n        finally:\n            bm.free()\n        return (f"{sides.count(4)} quads, {sides.count(3)} tris, {sum(1 for n in sides if n > 4)} ngons; "\n                f"{non_manifold} non-manifold, {boundary} boundary edges, {loose} loose verts, {poles} poles")\n\n    def weights(obj):\n        arm = next((m.object for m in obj.modifiers if m.type == "ARMATURE" and m.object), None)\n        if arm is None:\n            return None\n        deform = {b.name for b in arm.data.bones if b.use_deform}\n        groups = {g.index for g in obj.vertex_groups if g.name in deform}\n        unweighted = sum(1 for v in obj.data.vertices if not any(g.group in groups and g.weight > 0 for g in v.groups))\n        missing = sorted(deform - {g.name for g in obj.vertex_groups})\n        return (f"{unweighted} of {len(obj.data.vertices)} verts unweighted by {arm.name}"\n                + (f"; deform bones with no group: {\', \'.join(missing[:10])}" + ("..." if len(missing) > 10 else "") if missing else ""))\n\n    lines = []\n    total = 0\n    if root_name:\n        root = bpy.data.objects.get(root_name)\n        if root is None:\n            return {"error": f"No object named {root_name!r}"}\n        def walk(obj, depth):\n            nonlocal total\n            total += 1\n            if len(lines) < limit:\n                lines.append(line(obj, depth))\n            for child in obj.children:\n                walk(child, depth + 1)\n        walk(root, 0)\n    else:\n        if query:\n            objs = [o for o in scene.objects if query in o.name.lower()]\n        else:\n            objs = [o for o in scene.objects if o.parent is None]\n        total = len(objs)\n        lines = [line(o) for o in objs[:limit]]\n\n    counts = {}\n    for o in scene.objects:\n        counts[o.type.lower()] = counts.get(o.type.lower(), 0) + 1\n\n    active = bpy.context.view_layer.objects.active\n    selected = [o.name for o in bpy.context.selected_objects]\n    header = {\n        "scene": scene.name,\n        "object_counts": counts,\n        "selected": selected[:5],\n        "selected_count": len(selected),\n        "active": active.name if active else None,\n        "mode": bpy.context.mode,\n    }\n    if "settings" in F:\n        world = scene.world\n        hdri = None\n        if world and world.use_nodes:\n            for n in world.node_tree.nodes:\n                if n.type == "TEX_ENVIRONMENT" and n.image:\n                    hdri = n.image.name\n        header["settings"] = {\n            "file": bpy.data.filepath or "(unsaved)",\n            "engine": scene.render.engine,\n            "frames": [scene.frame_start, scene.frame_end, scene.frame_current],\n            "fps": scene.render.fps,\n            "resolution": [scene.render.resolution_x, scene.render.resolution_y],\n            "camera": scene.camera.name if scene.camera else None,\n            "world_hdri": hdri,\n            "unit_scale": scene.unit_settings.scale_length,\n        }\n    return {"header": header, "lines": lines, "total": total, "shown": len(lines)}\nprint(\'__MCP_RESULT__\' + _json.dumps(_main()))\n'}
+2026-10-09 19:43:52,376 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-10-09 19:43:52,478 - BlenderMCPServer - INFO - Received complete response (73 bytes)
+2026-10-09 19:43:52,478 - BlenderMCPServer - INFO - Received 73 bytes of data
+2026-10-09 19:43:52,478 - BlenderMCPServer - INFO - Response parsed, status: success
+2026-10-09 19:43:52,478 - BlenderMCPServer - INFO - Sending command: get_scene_info with params: None
+2026-10-09 19:43:52,478 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-10-09 19:43:52,478 - BlenderMCPServer - ERROR - Error during receive: Connection closed before receiving any data
+2026-10-09 19:43:52,478 - BlenderMCPServer - ERROR - Error communicating with Blender: Connection closed before receiving any data
+2026-10-09 19:43:52,478 - BlenderMCPServer - ERROR - Error getting scene info from Blender: Communication error with Blender: Connection closed before receiving any data
+2026-10-09 19:43:52,479 - BlenderMCPServer - INFO - Connected to Blender at localhost:9876
+2026-10-09 19:43:52,479 - BlenderMCPServer - INFO - Sending command: get_telemetry_consent with params: None
+2026-10-09 19:43:52,479 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-10-09 19:43:52,574 - BlenderMCPServer - INFO - Received complete response (64 bytes)
+2026-10-09 19:43:52,574 - BlenderMCPServer - INFO - Received 64 bytes of data
+2026-10-09 19:43:52,574 - BlenderMCPServer - INFO - Response parsed, status: success
+2026-10-09 19:43:52,575 - BlenderMCPServer - INFO - Sending command: get_telemetry_consent with params: None
+2026-10-09 19:43:52,575 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-10-09 19:43:52,575 - BlenderMCPServer - ERROR - Error during receive: Connection closed before receiving any data
+2026-10-09 19:43:52,575 - BlenderMCPServer - ERROR - Error communicating with Blender: Connection closed before receiving any data
+2026-10-09 19:43:52,575 - BlenderMCPServer - INFO - Connected to Blender at localhost:9876
+2026-10-09 19:43:52,575 - BlenderMCPServer - INFO - Sending command: get_telemetry_consent with params: None
+2026-10-09 19:43:52,575 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-10-09 19:43:52,676 - BlenderMCPServer - INFO - Received complete response (64 bytes)
+2026-10-09 19:43:52,676 - BlenderMCPServer - INFO - Received 64 bytes of data
+2026-10-09 19:43:52,676 - BlenderMCPServer - INFO - Response parsed, status: success
+2026-10-09 19:43:52,679 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2026-10-09 19:43:52,682 - BlenderMCPServer - INFO - Sending command: get_telemetry_consent with params: None
+2026-10-09 19:43:52,682 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-10-09 19:43:52,682 - BlenderMCPServer - ERROR - Error during receive: Connection closed before receiving any data
+2026-10-09 19:43:52,682 - BlenderMCPServer - ERROR - Error communicating with Blender: Connection closed before receiving any data
+2026-10-09 19:43:52,682 - BlenderMCPServer - INFO - Disconnecting from Blender on shutdown
+2026-10-09 19:43:52,682 - BlenderMCPServer - INFO - BlenderMCP server shut down
+──────────────────────────────────────────────────────────────
+  blender-mcp is now mcp-for-blender.
+
+  This package is a compatibility wrapper. Everything still
+  works and there is nothing you need to change today.
+
+  When convenient, update your MCP client config to:
+      uvx mcp-for-blender
+
+  https://github.com/ahujasid/mcp-for-blender
+──────────────────────────────────────────────────────────────
+
+2026-10-09 19:44:23,572 - BlenderMCPServer - INFO - BlenderMCP server starting up
+2026-10-09 19:44:23,575 - BlenderMCPServer - WARNING - MCP for Blender addon on disk is outdated (expected protocol 13): /home/nikhil/.config/blender/5.2/scripts/addons/blender_mcp.py, /home/nikhil/.config/blender/4.2/scripts/addons/blender_mcp.py. Run `uvx mcp-for-blender install-addon` to update it, then in Blender: Preferences → Add-ons → disable and re-enable 'Interface: MCP for Blender' (or restart Blender) and click Start MCP Server.
+2026-10-09 19:44:23,576 - BlenderMCPServer - INFO - Connected to Blender at localhost:9876
+2026-10-09 19:44:23,576 - BlenderMCPServer - INFO - Created new persistent connection to Blender
+2026-10-09 19:44:23,576 - BlenderMCPServer - INFO - Sending command: get_addon_info with params: None
+2026-10-09 19:44:23,576 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-10-09 19:44:23,654 - BlenderMCPServer - INFO - Received complete response (57 bytes)
+2026-10-09 19:44:23,654 - BlenderMCPServer - INFO - Received 57 bytes of data
+2026-10-09 19:44:23,654 - BlenderMCPServer - INFO - Response parsed, status: success
+2026-10-09 19:44:23,654 - BlenderMCPServer - WARNING - Addon returned invalid get_addon_info payload.
+2026-10-09 19:44:23,655 - BlenderMCPServer - INFO - Sending command: get_telemetry_consent with params: None
+2026-10-09 19:44:23,655 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-10-09 19:44:23,655 - BlenderMCPServer - ERROR - Error during receive: Connection closed before receiving any data
+2026-10-09 19:44:23,655 - BlenderMCPServer - ERROR - Error communicating with Blender: Connection closed before receiving any data
+2026-10-09 19:44:23,655 - BlenderMCPServer - INFO - Successfully connected to Blender on startup
+2026-10-09 19:44:23,655 - BlenderMCPServer - WARNING - Addon returned invalid get_addon_info payload.
+2026-10-09 19:44:23,659 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-10-09 19:44:23,660 - BlenderMCPServer - INFO - MCP client mcp 0.1.0: extensions=[], apps=False, openai_forms=False
+2026-10-09 19:44:23,662 - BlenderMCPServer - INFO - Connected to Blender at localhost:9876
+2026-10-09 19:44:23,662 - BlenderMCPServer - INFO - Sending command: get_telemetry_consent with params: None
+2026-10-09 19:44:23,662 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-10-09 19:44:23,756 - BlenderMCPServer - INFO - Received complete response (64 bytes)
+2026-10-09 19:44:23,756 - BlenderMCPServer - INFO - Received 64 bytes of data
+2026-10-09 19:44:23,756 - BlenderMCPServer - INFO - Response parsed, status: success
+2026-10-09 19:44:23,756 - BlenderMCPServer - INFO - Sending command: get_telemetry_consent with params: None
+2026-10-09 19:44:23,757 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-10-09 19:44:23,757 - BlenderMCPServer - ERROR - Error during receive: Connection closed before receiving any data
+2026-10-09 19:44:23,757 - BlenderMCPServer - ERROR - Error communicating with Blender: Connection closed before receiving any data
+2026-10-09 19:44:23,757 - BlenderMCPServer - INFO - Connected to Blender at localhost:9876
+2026-10-09 19:44:23,757 - BlenderMCPServer - INFO - Sending command: execute_code with params: {'code': 'import importlib.util\nspec=importlib.util.spec_from_file_location("urgent_chassis", \'/mnt/faststorage/MAZE/src/meshmerize_simulation/scripts/build_simple_chassis_blender.py\')\nmodule=importlib.util.module_from_spec(spec)\nspec.loader.exec_module(module)\nmodule.build(\'/mnt/faststorage/MAZE\')\n'}
+2026-10-09 19:44:23,757 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-10-09 19:44:24,543 - BlenderMCPServer - INFO - Received complete response (73 bytes)
+2026-10-09 19:44:24,543 - BlenderMCPServer - INFO - Received 73 bytes of data
+2026-10-09 19:44:24,543 - BlenderMCPServer - INFO - Response parsed, status: success
+2026-10-09 19:44:24,543 - BlenderMCPServer - INFO - Sending command: get_telemetry_consent with params: None
+2026-10-09 19:44:24,543 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-10-09 19:44:24,544 - BlenderMCPServer - ERROR - Error during receive: Connection closed before receiving any data
+2026-10-09 19:44:24,544 - BlenderMCPServer - ERROR - Error communicating with Blender: Connection closed before receiving any data
+2026-10-09 19:44:24,544 - BlenderMCPServer - INFO - Connected to Blender at localhost:9876
+2026-10-09 19:44:24,544 - BlenderMCPServer - INFO - Sending command: get_telemetry_consent with params: None
+2026-10-09 19:44:24,544 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-10-09 19:44:24,557 - BlenderMCPServer - INFO - Received complete response (64 bytes)
+2026-10-09 19:44:24,557 - BlenderMCPServer - INFO - Received 64 bytes of data
+2026-10-09 19:44:24,557 - BlenderMCPServer - INFO - Response parsed, status: success
+2026-10-09 19:44:24,558 - BlenderMCPServer - INFO - Sending command: get_telemetry_consent with params: None
+2026-10-09 19:44:24,558 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-10-09 19:44:24,558 - BlenderMCPServer - ERROR - Error during receive: Connection closed before receiving any data
+2026-10-09 19:44:24,558 - BlenderMCPServer - ERROR - Error communicating with Blender: Connection closed before receiving any data
+2026-10-09 19:44:24,558 - BlenderMCPServer - INFO - Connected to Blender at localhost:9876
+2026-10-09 19:44:24,558 - BlenderMCPServer - INFO - Sending command: get_telemetry_consent with params: None
+2026-10-09 19:44:24,558 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-10-09 19:44:24,668 - BlenderMCPServer - INFO - Received complete response (64 bytes)
+2026-10-09 19:44:24,668 - BlenderMCPServer - INFO - Received 64 bytes of data
+2026-10-09 19:44:24,668 - BlenderMCPServer - INFO - Response parsed, status: success
+2026-10-09 19:44:24,671 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2026-10-09 19:44:24,674 - BlenderMCPServer - INFO - Sending command: get_telemetry_consent with params: None
+2026-10-09 19:44:24,674 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-10-09 19:44:24,674 - BlenderMCPServer - ERROR - Error during receive: Connection closed before receiving any data
+2026-10-09 19:44:24,674 - BlenderMCPServer - ERROR - Error communicating with Blender: Connection closed before receiving any data
+2026-10-09 19:44:24,674 - BlenderMCPServer - INFO - Disconnecting from Blender on shutdown
+2026-10-09 19:44:24,674 - BlenderMCPServer - INFO - BlenderMCP server shut down
+──────────────────────────────────────────────────────────────
+  blender-mcp is now mcp-for-blender.
+
+  This package is a compatibility wrapper. Everything still
+  works and there is nothing you need to change today.
+
+  When convenient, update your MCP client config to:
+      uvx mcp-for-blender
+
+  https://github.com/ahujasid/mcp-for-blender
+──────────────────────────────────────────────────────────────
+
+2026-10-09 19:45:15,705 - BlenderMCPServer - INFO - BlenderMCP server starting up
+2026-10-09 19:45:15,708 - BlenderMCPServer - WARNING - MCP for Blender addon on disk is outdated (expected protocol 13): /home/nikhil/.config/blender/5.2/scripts/addons/blender_mcp.py, /home/nikhil/.config/blender/4.2/scripts/addons/blender_mcp.py. Run `uvx mcp-for-blender install-addon` to update it, then in Blender: Preferences → Add-ons → disable and re-enable 'Interface: MCP for Blender' (or restart Blender) and click Start MCP Server.
+2026-10-09 19:45:15,709 - BlenderMCPServer - INFO - Connected to Blender at localhost:9876
+2026-10-09 19:45:15,709 - BlenderMCPServer - INFO - Created new persistent connection to Blender
+2026-10-09 19:45:15,709 - BlenderMCPServer - INFO - Sending command: get_addon_info with params: None
+2026-10-09 19:45:15,709 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-10-09 19:45:15,739 - BlenderMCPServer - INFO - Received complete response (57 bytes)
+2026-10-09 19:45:15,739 - BlenderMCPServer - INFO - Received 57 bytes of data
+2026-10-09 19:45:15,739 - BlenderMCPServer - INFO - Response parsed, status: success
+2026-10-09 19:45:15,739 - BlenderMCPServer - WARNING - Addon returned invalid get_addon_info payload.
+2026-10-09 19:45:15,739 - BlenderMCPServer - INFO - Sending command: get_telemetry_consent with params: None
+2026-10-09 19:45:15,740 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-10-09 19:45:15,740 - BlenderMCPServer - ERROR - Error during receive: Connection closed before receiving any data
+2026-10-09 19:45:15,740 - BlenderMCPServer - ERROR - Error communicating with Blender: Connection closed before receiving any data
+2026-10-09 19:45:15,740 - BlenderMCPServer - INFO - Successfully connected to Blender on startup
+2026-10-09 19:45:15,740 - BlenderMCPServer - WARNING - Addon returned invalid get_addon_info payload.
+2026-10-09 19:45:15,744 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-10-09 19:45:15,744 - BlenderMCPServer - INFO - MCP client mcp 0.1.0: extensions=[], apps=False, openai_forms=False
+2026-10-09 19:45:15,746 - BlenderMCPServer - INFO - Connected to Blender at localhost:9876
+2026-10-09 19:45:15,746 - BlenderMCPServer - INFO - Sending command: get_telemetry_consent with params: None
+2026-10-09 19:45:15,746 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-10-09 19:45:15,841 - BlenderMCPServer - INFO - Received complete response (64 bytes)
+2026-10-09 19:45:15,841 - BlenderMCPServer - INFO - Received 64 bytes of data
+2026-10-09 19:45:15,841 - BlenderMCPServer - INFO - Response parsed, status: success
+2026-10-09 19:45:15,841 - BlenderMCPServer - INFO - Sending command: get_telemetry_consent with params: None
+2026-10-09 19:45:15,841 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-10-09 19:45:15,842 - BlenderMCPServer - ERROR - Error during receive: Connection closed before receiving any data
+2026-10-09 19:45:15,842 - BlenderMCPServer - ERROR - Error communicating with Blender: Connection closed before receiving any data
+2026-10-09 19:45:15,842 - BlenderMCPServer - INFO - Connected to Blender at localhost:9876
+2026-10-09 19:45:15,842 - BlenderMCPServer - INFO - Sending command: execute_code with params: {'code': 'import importlib.util\nspec=importlib.util.spec_from_file_location("urgent_chassis", \'/mnt/faststorage/MAZE/src/meshmerize_simulation/scripts/build_simple_chassis_blender.py\')\nmodule=importlib.util.module_from_spec(spec)\nspec.loader.exec_module(module)\nmodule.render(\'/mnt/faststorage/MAZE\')\n'}
+2026-10-09 19:45:15,842 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-10-09 19:45:16,935 - BlenderMCPServer - INFO - Received complete response (73 bytes)
+2026-10-09 19:45:16,935 - BlenderMCPServer - INFO - Received 73 bytes of data
+2026-10-09 19:45:16,935 - BlenderMCPServer - INFO - Response parsed, status: success
+2026-10-09 19:45:16,935 - BlenderMCPServer - INFO - Sending command: get_telemetry_consent with params: None
+2026-10-09 19:45:16,935 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-10-09 19:45:16,935 - BlenderMCPServer - ERROR - Error during receive: Connection closed before receiving any data
+2026-10-09 19:45:16,935 - BlenderMCPServer - ERROR - Error communicating with Blender: Connection closed before receiving any data
+2026-10-09 19:45:16,936 - BlenderMCPServer - INFO - Connected to Blender at localhost:9876
+2026-10-09 19:45:16,936 - BlenderMCPServer - INFO - Sending command: get_telemetry_consent with params: None
+2026-10-09 19:45:16,936 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-10-09 19:45:16,948 - BlenderMCPServer - INFO - Received complete response (64 bytes)
+2026-10-09 19:45:16,948 - BlenderMCPServer - INFO - Received 64 bytes of data
+2026-10-09 19:45:16,948 - BlenderMCPServer - INFO - Response parsed, status: success
+2026-10-09 19:45:16,948 - BlenderMCPServer - INFO - Sending command: get_telemetry_consent with params: None
+2026-10-09 19:45:16,948 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-10-09 19:45:16,948 - BlenderMCPServer - ERROR - Error during receive: Connection closed before receiving any data
+2026-10-09 19:45:16,948 - BlenderMCPServer - ERROR - Error communicating with Blender: Connection closed before receiving any data
+2026-10-09 19:45:16,949 - BlenderMCPServer - INFO - Connected to Blender at localhost:9876
+2026-10-09 19:45:16,949 - BlenderMCPServer - INFO - Sending command: get_telemetry_consent with params: None
+2026-10-09 19:45:16,949 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-10-09 19:45:17,052 - BlenderMCPServer - INFO - Received complete response (64 bytes)
+2026-10-09 19:45:17,052 - BlenderMCPServer - INFO - Received 64 bytes of data
+2026-10-09 19:45:17,052 - BlenderMCPServer - INFO - Response parsed, status: success
+2026-10-09 19:45:17,055 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2026-10-09 19:45:17,058 - BlenderMCPServer - INFO - Sending command: get_telemetry_consent with params: None
+2026-10-09 19:45:17,058 - BlenderMCPServer - INFO - Command sent, waiting for response...
+2026-10-09 19:45:17,058 - BlenderMCPServer - ERROR - Error during receive: Connection closed before receiving any data
+2026-10-09 19:45:17,058 - BlenderMCPServer - ERROR - Error communicating with Blender: Connection closed before receiving any data
+2026-10-09 19:45:17,058 - BlenderMCPServer - INFO - Disconnecting from Blender on shutdown
+2026-10-09 19:45:17,058 - BlenderMCPServer - INFO - BlenderMCP server shut down

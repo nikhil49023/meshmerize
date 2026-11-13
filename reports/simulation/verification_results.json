@@ -21,5 +21,36 @@
     "tape_patches": 34,
     "floor_patches": 38,
     "white_components": 1
+  },
+  "gazebo": {
+    "status": "pass",
+    "iterations": 5001,
+    "overview": {
+      "width": 1920,
+      "height": 1080,
+      "contrast_std": 35.83577565474631
+    },
+    "downward_camera": {
+      "width": 160,
+      "height": 120,
+      "contrast_std": 113.75847256263576
+    },
+    "odom_samples": 401,
+    "displacement_m": {
+      "x": -0.22588489092350783,
+      "y": 4.383160501220118e-13,
+      "z": -0.00013834272153305516
+    },
+    "height_range_m": [
+      -5.7724595460620365e-06,
+      0.0001399901845371282
+    ],
+    "render_warning_lines": [
+      "libEGL warning: pci id for fd 64: 10de:25a2, driver (null)",
+      "libEGL warning: egl: failed to create dri2 screen",
+      "libEGL warning: pci id for fd 64: 10de:25a2, driver (null)",
+      "libEGL warning: egl: failed to create dri2 screen",
+      "libEGL warning: pci id for fd 64: 10de:25a2, driver (null)"
+    ]
   }
 }

@@ -1,0 +1,164 @@
+[
+  {
+    "part": "01_Ribbed_Base",
+    "export_orientation": "flat bottom down",
+    "supports": "small nut/slot bridges; inspect slicer preview",
+    "bed_mm": [
+      200,
+      200
+    ]
+  },
+  {
+    "part": "02_Left_Motor_Pod",
+    "export_orientation": "flat motor roof/flange down",
+    "supports": "small nut/slot bridges; inspect slicer preview",
+    "bed_mm": [
+      200,
+      200
+    ]
+  },
+  {
+    "part": "03_Left_Lower_Clamp",
+    "export_orientation": "flat bottom down",
+    "supports": "small nut/slot bridges; inspect slicer preview",
+    "bed_mm": [
+      200,
+      200
+    ]
+  },
+  {
+    "part": "02_Right_Motor_Pod",
+    "export_orientation": "flat motor roof/flange down",
+    "supports": "small nut/slot bridges; inspect slicer preview",
+    "bed_mm": [
+      200,
+      200
+    ]
+  },
+  {
+    "part": "03_Right_Lower_Clamp",
+    "export_orientation": "flat bottom down",
+    "supports": "small nut/slot bridges; inspect slicer preview",
+    "bed_mm": [
+      200,
+      200
+    ]
+  },
+  {
+    "part": "04_AAA_Drop_Tray",
+    "export_orientation": "flat bottom down",
+    "supports": "tray mounting ears require removable supports",
+    "bed_mm": [
+      200,
+      200
+    ]
+  },
+  {
+    "part": "05_PP3_Drop_Tray",
+    "export_orientation": "flat bottom down",
+    "supports": "tray mounting ears require removable supports",
+    "bed_mm": [
+      200,
+      200
+    ]
+  },
+  {
+    "part": "06_Driver_Carrier",
+    "export_orientation": "flat bottom down",
+    "supports": "small nut/slot bridges; inspect slicer preview",
+    "bed_mm": [
+      200,
+      200
+    ]
+  },
+  {
+    "part": "07_ESP32_Carrier",
+    "export_orientation": "flat bottom down",
+    "supports": "small nut/slot bridges; inspect slicer preview",
+    "bed_mm": [
+      200,
+      200
+    ]
+  },
+  {
+    "part": "08_Passive_Carrier",
+    "export_orientation": "flat bottom down",
+    "supports": "small nut/slot bridges; inspect slicer preview",
+    "bed_mm": [
+      200,
+      200
+    ]
+  },
+  {
+    "part": "09_IMU_Carrier",
+    "export_orientation": "flat bottom down",
+    "supports": "small nut/slot bridges; inspect slicer preview",
+    "bed_mm": [
+      200,
+      200
+    ]
+  },
+  {
+    "part": "10_Regulator_Carrier",
+    "export_orientation": "flat bottom down",
+    "supports": "small nut/slot bridges; inspect slicer preview",
+    "bed_mm": [
+      200,
+      200
+    ]
+  },
+  {
+    "part": "11_Left_Sensor_Boom",
+    "export_orientation": "flat motor roof/flange down",
+    "supports": "small nut/slot bridges; inspect slicer preview",
+    "bed_mm": [
+      200,
+      200
+    ]
+  },
+  {
+    "part": "11_Right_Sensor_Boom",
+    "export_orientation": "flat motor roof/flange down",
+    "supports": "small nut/slot bridges; inspect slicer preview",
+    "bed_mm": [
+      200,
+      200
+    ]
+  },
+  {
+    "part": "12_Sensor_Frame",
+    "export_orientation": "flat bottom down",
+    "supports": "small nut/slot bridges; inspect slicer preview",
+    "bed_mm": [
+      200,
+      200
+    ]
+  },
+  {
+    "part": "13_Left_Sensor_Hole_Slider",
+    "export_orientation": "flat bottom down",
+    "supports": "small nut/slot bridges; inspect slicer preview",
+    "bed_mm": [
+      200,
+      200
+    ]
+  },
+  {
+    "part": "13_Right_Sensor_Hole_Slider",
+    "export_orientation": "flat bottom down",
+    "supports": "small nut/slot bridges; inspect slicer preview",
+    "bed_mm": [
+      200,
+      200
+    ]
+  },
+  {
+    "part": "14_Rear_Caster_Bracket",
+    "export_orientation": "flat bottom down",
+    "supports": "small nut/slot bridges; inspect slicer preview",
+    "bed_mm": [
+      200,
+      200
+    ]
+  }
+]

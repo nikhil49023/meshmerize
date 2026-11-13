@@ -1,0 +1,295 @@
+{
+  "geometry_checks": [
+    {
+      "part": "01_Ribbed_Base",
+      "watertight": true,
+      "winding_consistent": true,
+      "connected_bodies": 1,
+      "positive_volume": true,
+      "stl_bounds_mm": [
+        140.0,
+        120.0,
+        8.0
+      ],
+      "sha256": "8064b96ed1e16d737c9876d07a9ef309c44359a83b8bb4d264b13ed7459b59f0"
+    },
+    {
+      "part": "02_Left_Motor_Pod",
+      "watertight": true,
+      "winding_consistent": true,
+      "connected_bodies": 1,
+      "positive_volume": true,
+      "stl_bounds_mm": [
+        95.0,
+        34.500003814697266,
+        22.900001525878906
+      ],
+      "sha256": "784bcd6818c1c6e857543a69be8913b141bb639af019ac796bddf7aed92b7adc"
+    },
+    {
+      "part": "03_Left_Lower_Clamp",
+      "watertight": true,
+      "winding_consistent": true,
+      "connected_bodies": 1,
+      "positive_volume": true,
+      "stl_bounds_mm": [
+        53.0,
+        34.0,
+        3.0
+      ],
+      "sha256": "69a983d64c1036badbffb3a1003dd132ce262f0992ce3d8c6ee5e3f0ebd94d0e"
+    },
+    {
+      "part": "02_Right_Motor_Pod",
+      "watertight": true,
+      "winding_consistent": true,
+      "connected_bodies": 1,
+      "positive_volume": true,
+      "stl_bounds_mm": [
+        95.0,
+        34.500003814697266,
+        22.90000343322754
+      ],
+      "sha256": "ae53666e4da93f23c8ff9b5aaa076488c99dc0ba45db4ca55453302bce5f1c1d"
+    },
+    {
+      "part": "03_Right_Lower_Clamp",
+      "watertight": true,
+      "winding_consistent": true,
+      "connected_bodies": 1,
+      "positive_volume": true,
+      "stl_bounds_mm": [
+        53.0,
+        34.0,
+        3.0
+      ],
+      "sha256": "b4f3c2c3f300019374fa5dd678d17ec68648adfe2c08883c4e96a0565539b96e"
+    },
+    {
+      "part": "04_AAA_Drop_Tray",
+      "watertight": true,
+      "winding_consistent": true,
+      "connected_bodies": 1,
+      "positive_volume": true,
+      "stl_bounds_mm": [
+        79.5,
+        54.79999923706055,
+        23.0
+      ],
+      "sha256": "21abde6f1e01c79ba05c59621a8d5ea530a59727306d8bf5fb69bda3ff89c4a9"
+    },
+    {
+      "part": "05_PP3_Drop_Tray",
+      "watertight": true,
+      "winding_consistent": true,
+      "connected_bodies": 1,
+      "positive_volume": true,
+      "stl_bounds_mm": [
+        52.30000114440918,
+        62.0,
+        24.5
+      ],
+      "sha256": "e7f7e862c6a7cac886e76271c4fbd9b84f95a23bd299c45e7246800b03fd8f3b"
+    },
+    {
+      "part": "06_Driver_Carrier",
+      "watertight": true,
+      "winding_consistent": true,
+      "connected_bodies": 1,
+      "positive_volume": true,
+      "stl_bounds_mm": [
+        47.0,
+        58.79999923706055,
+        18.0
+      ],
+      "sha256": "caf718a517f76971484b9cedf9586a87ca3607838f2e94a22da4642170063b1e"
+    },
+    {
+      "part": "07_ESP32_Carrier",
+      "watertight": true,
+      "winding_consistent": true,
+      "connected_bodies": 1,
+      "positive_volume": true,
+      "stl_bounds_mm": [
+        56.0,
+        45.5,
+        11.0
+      ],
+      "sha256": "abaa8533fe1178a2c10e839a1159abb67d0521112ea9530e97e60fbb8d040518"
+    },
+    {
+      "part": "08_Passive_Carrier",
+      "watertight": true,
+      "winding_consistent": true,
+      "connected_bodies": 1,
+      "positive_volume": true,
+      "stl_bounds_mm": [
+        39.0,
+        57.0,
+        11.0
+      ],
+      "sha256": "c1d1d39caa30049d52fcd7c6f542797dc39ea43d24fbd502bd22e67a65a3f5c7"
+    },
+    {
+      "part": "09_IMU_Carrier",
+      "watertight": true,
+      "winding_consistent": true,
+      "connected_bodies": 1,
+      "positive_volume": true,
+      "stl_bounds_mm": [
+        26.0,
+        35.0,
+        11.0
+      ],
+      "sha256": "107a16d4db3ba62b1762972763ad34da576580c480920200a146e779e955a56d"
+    },
+    {
+      "part": "10_Regulator_Carrier",
+      "watertight": true,
+      "winding_consistent": true,
+      "connected_bodies": 1,
+      "positive_volume": true,
+      "stl_bounds_mm": [
+        44.0,
+        47.5,
+        11.0
+      ],
+      "sha256": "b6894606cdbff1529434b0523af61166d6a4e89b457125e2d496beb08eb2a7d8"
+    },
+    {
+      "part": "11_Left_Sensor_Boom",
+      "watertight": true,
+      "winding_consistent": true,
+      "connected_bodies": 1,
+      "positive_volume": true,
+      "stl_bounds_mm": [
+        48.0,
+        35.200002670288086,
+        27.000003814697266
+      ],
+      "sha256": "f0d8e761112d18d095d3971ab8727bb9cc0f3eac220f8efde0c6650cdb037057"
+    },
+    {
+      "part": "11_Right_Sensor_Boom",
+      "watertight": true,
+      "winding_consistent": true,
+      "connected_bodies": 1,
+      "positive_volume": true,
+      "stl_bounds_mm": [
+        48.0,
+        35.20000457763672,
+        26.999996185302734
+      ],
+      "sha256": "0237fb636f581971f931185bdfe9f206aec22a026f708666db4db4e4613b0185"
+    },
+    {
+      "part": "12_Sensor_Frame",
+      "watertight": true,
+      "winding_consistent": true,
+      "connected_bodies": 1,
+      "positive_volume": true,
+      "stl_bounds_mm": [
+        45.0,
+        122.0,
+        16.200000762939453
+      ],
+      "sha256": "1d147157b24ea3b58795938268fb7f705dbdbc8a1c5c68a1250d9517ca6941d9"
+    },
+    {
+      "part": "13_Left_Sensor_Hole_Slider",
+      "watertight": true,
+      "winding_consistent": true,
+      "connected_bodies": 1,
+      "positive_volume": true,
+      "stl_bounds_mm": [
+        12.0,
+        18.0,
+        3.0
+      ],
+      "sha256": "7557d36e6d4713aeb098ef22c6a1cf4c640fcb93b9f50533b51661bb0b3b7ad2"
+    },
+    {
+      "part": "13_Right_Sensor_Hole_Slider",
+      "watertight": true,
+      "winding_consistent": true,
+      "connected_bodies": 1,
+      "positive_volume": true,
+      "stl_bounds_mm": [
+        12.0,
+        18.0,
+        3.0
+      ],
+      "sha256": "818cb3263063c28afca20b5410b22109cae3adf644e5e67df528630c3b4fbb35"
+    },
+    {
+      "part": "14_Rear_Caster_Bracket",
+      "watertight": true,
+      "winding_consistent": true,
+      "connected_bodies": 1,
+      "positive_volume": true,
+      "stl_bounds_mm": [
+        60.5,
+        60.0,
+        12.0
+      ],
+      "sha256": "248aab6b4c97b374dc7ab363a96a15b4c22162484f726540e7497136c5398130"
+    }
+  ],
+  "all_STLs_watertight_and_single_body": true,
+  "no_positive_assembly_intersections": true,
+  "nominal_model_mass_kg": 0.4936714535285782,
+  "nominal_CoM_m": [
+    -0.009573324531120128,
+    -0.0003046664747126253,
+    0.040960665836604064
+  ],
+  "nominal_inertia_at_CoM_kg_m2": [
+    [
+      0.0010151775636992747,
+      -3.231167563907314e-05,
+      3.3920983562678005e-06
+    ],
+    [
+      -3.231167563907314e-05,
+      0.0009901385279273308,
+      1.678763700610861e-05
+    ],
+    [
+      3.3920983562678005e-06,
+      1.678763700610861e-05,
+      0.0017065008902132583
+    ]
+  ],
+  "nominal_inertia_at_drive_pivot_height_kg_m2": [
+    [
+      0.0010152233871034875,
+      -3.3751552868966966e-05,
+      3.392098356267735e-06
+    ],
+    [
+      -3.3751552868966966e-05,
+      0.0010353827971556597,
+      1.67876370061086e-05
+    ],
+    [
+      3.392098356267735e-06,
+      1.67876370061086e-05,
+      0.0017517909828458004
+    ]
+  ],
+  "rear_static_load_fraction_over_caster_orientation": [
+    0.09431846828689783,
+    0.12195317874038379
+  ],
+  "geometric_forward_tip_braking_acceleration_m_s2": 2.292009690165054,
+  "assumptions": [
+    "solid PLA density 1.24 g/cm3; actual infill mass and CoM must be measured",
+    "purchased component centres at catalog-envelope centres",
+    "purchased components modelled as uniform boxes; wheel pair as uniform cylinders",
+    "15 g hardware mass approximated at (0,0,47) mm with zero self-inertia; reconcile actual screw BOM mass",
+    "caster geometry follows updated catalog; physical fit not yet tested",
+    "regulator, encoder parts and unresolved wiring masses excluded",
+    "level rigid floor, fixed nominal wheel contacts, no compliance or friction model"
+  ],
+  "fit_release": false
+}

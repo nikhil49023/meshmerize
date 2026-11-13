@@ -1,0 +1,299 @@
+{
+  "status": "conditional calculation; physical balance and clearance are NOT verified",
+  "coordinate_system": "X forward from axle, Y left, Z above nominal level floor",
+  "skeleton_volume_centroid_mm": [
+    -13.352834449364147,
+    -7.962514417065729e-16,
+    42.37738446488337
+  ],
+  "solid_PLA_skeleton_mass_g": 120.86215610151909,
+  "component_assumptions": [
+    {
+      "name": "left_motor",
+      "mass_g": 28.5,
+      "center_mm": [
+        -15.5,
+        45,
+        33.5
+      ]
+    },
+    {
+      "name": "right_motor",
+      "mass_g": 28.5,
+      "center_mm": [
+        -15.5,
+        -45,
+        33.5
+      ]
+    },
+    {
+      "name": "left_drive_wheel_including_hub",
+      "mass_g": 36,
+      "center_mm": [
+        0,
+        71,
+        33.5
+      ]
+    },
+    {
+      "name": "right_drive_wheel_including_hub",
+      "mass_g": 36,
+      "center_mm": [
+        0,
+        -71,
+        33.5
+      ]
+    },
+    {
+      "name": "AAA_pack_including_holder",
+      "mass_g": 58,
+      "center_mm": [
+        -28,
+        0,
+        40
+      ]
+    },
+    {
+      "name": "PP3_pack",
+      "mass_g": 36.5,
+      "center_mm": [
+        38,
+        0,
+        39.75
+      ]
+    },
+    {
+      "name": "L298N",
+      "mass_g": 28,
+      "center_mm": [
+        -30,
+        -37,
+        60
+      ]
+    },
+    {
+      "name": "ESP32",
+      "mass_g": 10.2,
+      "center_mm": [
+        38,
+        42,
+        55
+      ]
+    },
+    {
+      "name": "RLS06",
+      "mass_g": 14,
+      "center_mm": [
+        49,
+        0,
+        9
+      ]
+    },
+    {
+      "name": "caster",
+      "mass_g": 30,
+      "center_mm": [
+        -96,
+        0,
+        20
+      ]
+    },
+    {
+      "name": "tape_wires_fasteners_allowance",
+      "mass_g": 15,
+      "center_mm": [
+        0,
+        0,
+        50
+      ]
+    }
+  ],
+  "static_cases": [
+    {
+      "case": "70g_print_illustrative",
+      "estimated_mass_g": 390.7,
+      "estimated_com_mm": [
+        -12.034,
+        -1.555,
+        37.819
+      ],
+      "static_all_360_caster_orientations_inside_support_triangle": true,
+      "caster_static_load_fraction_range": [
+        0.1186,
+        0.1533
+      ],
+      "minimum_any_wheel_load_fraction": 0.1186,
+      "ideal_forward_deceleration_caster_unloading_m_s2": 3.12,
+      "basis": "uniform effective skeleton density; catalog masses and estimated centres; level point contacts"
+    },
+    {
+      "case": "90g_print_illustrative",
+      "estimated_mass_g": 410.7,
+      "estimated_com_mm": [
+        -12.098,
+        -1.479,
+        38.041
+      ],
+      "static_all_360_caster_orientations_inside_support_triangle": true,
+      "caster_static_load_fraction_range": [
+        0.1192,
+        0.1541
+      ],
+      "minimum_any_wheel_load_fraction": 0.1192,
+      "ideal_forward_deceleration_caster_unloading_m_s2": 3.119,
+      "basis": "uniform effective skeleton density; catalog masses and estimated centres; level point contacts"
+    },
+    {
+      "case": "110g_print_illustrative",
+      "estimated_mass_g": 430.7,
+      "estimated_com_mm": [
+        -12.156,
+        -1.411,
+        38.242
+      ],
+      "static_all_360_caster_orientations_inside_support_triangle": true,
+      "caster_static_load_fraction_range": [
+        0.1198,
+        0.1549
+      ],
+      "minimum_any_wheel_load_fraction": 0.1198,
+      "ideal_forward_deceleration_caster_unloading_m_s2": 3.117,
+      "basis": "uniform effective skeleton density; catalog masses and estimated centres; level point contacts"
+    },
+    {
+      "case": "solid_PLA_upper_density",
+      "estimated_mass_g": 441.562,
+      "estimated_com_mm": [
+        -12.186,
+        -1.376,
+        38.344
+      ],
+      "static_all_360_caster_orientations_inside_support_triangle": true,
+      "caster_static_load_fraction_range": [
+        0.1201,
+        0.1552
+      ],
+      "minimum_any_wheel_load_fraction": 0.1201,
+      "ideal_forward_deceleration_caster_unloading_m_s2": 3.117,
+      "basis": "uniform effective skeleton density; catalog masses and estimated centres; level point contacts"
+    },
+    {
+      "case": "90g_print_plus_two_extra_PP3_at_front",
+      "estimated_mass_g": 483.7,
+      "estimated_com_mm": [
+        -4.537,
+        -1.256,
+        39.846
+      ],
+      "static_all_360_caster_orientations_inside_support_triangle": true,
+      "caster_static_load_fraction_range": [
+        0.0447,
+        0.0578
+      ],
+      "minimum_any_wheel_load_fraction": 0.0447,
+      "ideal_forward_deceleration_caster_unloading_m_s2": 1.117,
+      "basis": "uniform effective skeleton density; catalog masses and estimated centres; level point contacts"
+    },
+    {
+      "case": "90g_print_plus_100g_unknown_front_payload",
+      "estimated_mass_g": 510.7,
+      "estimated_com_mm": [
+        -0.134,
+        -1.19,
+        41.362
+      ],
+      "static_all_360_caster_orientations_inside_support_triangle": true,
+      "caster_static_load_fraction_range": [
+        0.0013,
+        0.0017
+      ],
+      "minimum_any_wheel_load_fraction": 0.0013,
+      "ideal_forward_deceleration_caster_unloading_m_s2": 0.032,
+      "basis": "uniform effective skeleton density; catalog masses and estimated centres; level point contacts"
+    }
+  ],
+  "sensor_level_gap_mm": 3,
+  "sensor_pitch_contact": {
+    "optical_line": {
+      "x_mm": 60,
+      "nose_down_contact_angle_deg": 2.903
+    },
+    "illustrated_optical_front_edge": {
+      "x_mm": 62.5,
+      "nose_down_contact_angle_deg": 2.784
+    },
+    "conservative_full_sensor_envelope_front": {
+      "x_mm": 66,
+      "nose_down_contact_angle_deg": 2.633
+    }
+  },
+  "caster_height_sensitivity": [
+    {
+      "actual_caster_mounting_height_mm": 30,
+      "nose_down_pitch_deg_range": [
+        -3.676,
+        -2.835
+      ],
+      "lowest_optical_front_edge_gap_mm_range": [
+        6.128,
+        7.07
+      ]
+    },
+    {
+      "actual_caster_mounting_height_mm": 32,
+      "nose_down_pitch_deg_range": [
+        -2.2,
+        -1.698
+      ],
+      "lowest_optical_front_edge_gap_mm_range": [
+        4.865,
+        5.421
+      ]
+    },
+    {
+      "actual_caster_mounting_height_mm": 35,
+      "nose_down_pitch_deg_range": [
+        -0.0,
+        -0.0
+      ],
+      "lowest_optical_front_edge_gap_mm_range": [
+        3.0,
+        3.0
+      ]
+    },
+    {
+      "actual_caster_mounting_height_mm": 38,
+      "nose_down_pitch_deg_range": [
+        1.688,
+        2.178
+      ],
+      "lowest_optical_front_edge_gap_mm_range": [
+        0.647,
+        1.172
+      ]
+    },
+    {
+      "actual_caster_mounting_height_mm": 40,
+      "nose_down_pitch_deg_range": [
+        2.806,
+        3.614
+      ],
+      "lowest_optical_front_edge_gap_mm_range": [
+        -0.879,
+        -0.023
+      ]
+    }
+  ],
+  "assumptions": [
+    "Uniform effective printed density is a sensitivity model, not the actual wall/infill distribution.",
+    "Catalog masses, battery choice, leads and internal mass distributions are not measured.",
+    "Equal 67 mm drive wheels, no chassis flex, no tyre compression and a flat floor.",
+    "Caster contact geometry follows 11.5 mm trail and a 25.4 mm wheel; actual caster dimensions remain unknown.",
+    "Negative calculated sensor gap means a collision, not a realizable resting pose.",
+    "Dynamic threshold ignores changing pitch angular momentum, drive-wheel spin, friction, impacts and compliance."
+  ],
+  "sources": {
+    "mechanics": "https://underactuated.mit.edu/humanoids.html",
+    "sensor": "https://robu.in/wp-content/uploads/2018/03/USER-MANUAL.pdf"
+  }
+}

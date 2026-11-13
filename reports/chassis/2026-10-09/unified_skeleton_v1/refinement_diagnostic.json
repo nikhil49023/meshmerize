@@ -1,0 +1,24 @@
+{
+  "bounds_min_mm": [
+    -112.0,
+    -59.999996185302734,
+    -5.245366537565133e-06
+  ],
+  "bounds_max_mm": [
+    70.0,
+    60.000003814697266,
+    35.000003814697266
+  ],
+  "size_mm": [
+    182.0,
+    120.0,
+    35.0
+  ],
+  "volume_mm3": 94510.36,
+  "solid_PLA_mass_g": 117.19,
+  "non_manifold_edges": 0,
+  "connected_bodies": 1,
+  "flat_bottom": true,
+  "supports_required_by_geometry": false,
+  "physical_fit_or_load_test": false
+}

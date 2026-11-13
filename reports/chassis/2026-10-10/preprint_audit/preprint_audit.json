@@ -1,0 +1,439 @@
+{
+  "created_utc": "2026-10-10T04:56:10.093294+00:00",
+  "verdict": "Printable nominal geometry; assembly, wiring and mission compatibility require corrections/measurements",
+  "selected_wiring": "Soldered wires / compact connectors (user confirmed 2026-10-10)",
+  "source_hashes": {
+    "hardware_chassis_v1.stl": "0f5ff2264e728daac07c361f0ce2c0d84c66fe9523ba6fe35578bb568c9016b3",
+    "hardware_chassis_v1.3mf": "a1faf0e35a1193ec5790add6cea97b665de5dfb92fd168cc9d52e33cbee328d3",
+    "hardware_chassis_v1.blend": "025fc6e577db07f9a5ca34d71b0fb700b1abaa1b6c9f2fcc6e1c252abca407b4"
+  },
+  "stl": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected_bodies": 1,
+    "volume_mm3": 95152.49829098671,
+    "dimensions_mm": [
+      182.0,
+      120.0,
+      35.0000090600638
+    ],
+    "bounds_mm": [
+      [
+        -112.0,
+        -59.999996185302734,
+        -5.245366537565133e-06
+      ],
+      [
+        70.0,
+        60.000003814697266,
+        35.000003814697266
+      ]
+    ],
+    "faces": 2522,
+    "matches_previous_sliced_sha256": true
+  },
+  "p1s_geometric_fit": {
+    "build_volume_mm": [
+      256,
+      256,
+      256
+    ],
+    "assumed_brim_mm": 2,
+    "xy_size_with_brim_mm": [
+      186.0,
+      124.0
+    ],
+    "fits_by_dimensions": true,
+    "source": "https://bambulab.com/en-us/p1p",
+    "printer_specific_slice_verified": false
+  },
+  "project_3mf": {
+    "unit": "millimeter",
+    "mesh_objects": 1,
+    "same_recentered_vertices_as_stl": true,
+    "project_size_mm": [
+      182.0,
+      120.0,
+      35.00001023738076
+    ],
+    "project_volume_mm3": 95152.49792905246,
+    "project_faces": 2522,
+    "stl_faces": 2522,
+    "generic_profile": {
+      "bed_shape": "0x0,200x0,200x200,0x200",
+      "printer_model": "",
+      "gcode_flavor": "marlin",
+      "start_gcode": "",
+      "end_gcode": "",
+      "layer_height": "0.28",
+      "perimeters": "4",
+      "support_material_buildplate_only": "0"
+    },
+    "p1s_print_job_prepared": false
+  },
+  "nominal_component_aabb_clashes": [],
+  "nominal_assembled_size_mm": [
+    191.0,
+    162.0,
+    78.0
+  ],
+  "nominal_gaps_mm": {
+    "AAA_clearance_each_side": [
+      0.5,
+      0.5
+    ],
+    "PP3_clearance_each_side": [
+      0.75,
+      0.75
+    ],
+    "motor_to_roof": 0.1,
+    "motor_to_rear_stop": 0.8,
+    "wheel_inner_face_to_chassis": 1,
+    "encoder_disc_to_AAA_wall": 0.75,
+    "header_3mm_wide_to_window_side": 0.55,
+    "header_4mm_wide_to_window_side": 0.05,
+    "11mm_deep_header_to_caster_pad": 2,
+    "14mm_deep_header_overlap_with_caster_pad": 1
+  },
+  "mission_geometry": {
+    "cad_track_mm": 142,
+    "firmware_track_mm": 153.4,
+    "difference_mm": 11.400000000000006,
+    "cad_optical_line_offset_mm": 60,
+    "default_mission_sensor_offset_mm": 110.0,
+    "offset_difference_mm": 50.0
+  },
+  "wire_to_nominal_component_checks": [
+    {
+      "route": "signal_trunk",
+      "component": "L298N",
+      "sampled_surface_clearance_mm": 6.0
+    },
+    {
+      "route": "signal_trunk",
+      "component": "ESP32",
+      "sampled_surface_clearance_mm": 5.25
+    },
+    {
+      "route": "signal_trunk",
+      "component": "AAA",
+      "sampled_surface_clearance_mm": 7.934
+    },
+    {
+      "route": "signal_trunk",
+      "component": "PP3",
+      "sampled_surface_clearance_mm": 18.646
+    },
+    {
+      "route": "signal_trunk",
+      "component": "Wiring_board",
+      "sampled_surface_clearance_mm": 2.0
+    },
+    {
+      "route": "signal_trunk",
+      "component": "Regulator",
+      "sampled_surface_clearance_mm": 53.862
+    },
+    {
+      "route": "signal_trunk",
+      "component": "IMU",
+      "sampled_surface_clearance_mm": 2.7
+    },
+    {
+      "route": "signal_trunk",
+      "component": "Aux_sensor",
+      "sampled_surface_clearance_mm": 46.105
+    },
+    {
+      "route": "power_trunk",
+      "component": "L298N",
+      "sampled_surface_clearance_mm": 1.0
+    },
+    {
+      "route": "power_trunk",
+      "component": "ESP32",
+      "sampled_surface_clearance_mm": 62.25
+    },
+    {
+      "route": "power_trunk",
+      "component": "AAA",
+      "sampled_surface_clearance_mm": 32.456
+    },
+    {
+      "route": "power_trunk",
+      "component": "PP3",
+      "sampled_surface_clearance_mm": 35.659
+    },
+    {
+      "route": "power_trunk",
+      "component": "Wiring_board",
+      "sampled_surface_clearance_mm": 71.0
+    },
+    {
+      "route": "power_trunk",
+      "component": "Regulator",
+      "sampled_surface_clearance_mm": 1.5
+    },
+    {
+      "route": "power_trunk",
+      "component": "IMU",
+      "sampled_surface_clearance_mm": 90.7
+    },
+    {
+      "route": "power_trunk",
+      "component": "Aux_sensor",
+      "sampled_surface_clearance_mm": 3.5
+    },
+    {
+      "route": "sensor_individual_wire_existing_slot",
+      "component": "L298N",
+      "sampled_surface_clearance_mm": 94.206
+    },
+    {
+      "route": "sensor_individual_wire_existing_slot",
+      "component": "ESP32",
+      "sampled_surface_clearance_mm": 95.325
+    },
+    {
+      "route": "sensor_individual_wire_existing_slot",
+      "component": "AAA",
+      "sampled_surface_clearance_mm": 26.987
+    },
+    {
+      "route": "sensor_individual_wire_existing_slot",
+      "component": "PP3",
+      "sampled_surface_clearance_mm": 11.311
+    },
+    {
+      "route": "sensor_individual_wire_existing_slot",
+      "component": "Wiring_board",
+      "sampled_surface_clearance_mm": 1.7
+    },
+    {
+      "route": "sensor_individual_wire_existing_slot",
+      "component": "Regulator",
+      "sampled_surface_clearance_mm": 53.203
+    },
+    {
+      "route": "sensor_individual_wire_existing_slot",
+      "component": "IMU",
+      "sampled_surface_clearance_mm": 37.021
+    },
+    {
+      "route": "sensor_individual_wire_existing_slot",
+      "component": "Aux_sensor",
+      "sampled_surface_clearance_mm": 65.965
+    },
+    {
+      "route": "sensor_bundle_existing_slot",
+      "component": "L298N",
+      "sampled_surface_clearance_mm": 93.206
+    },
+    {
+      "route": "sensor_bundle_existing_slot",
+      "component": "ESP32",
+      "sampled_surface_clearance_mm": 94.325
+    },
+    {
+      "route": "sensor_bundle_existing_slot",
+      "component": "AAA",
+      "sampled_surface_clearance_mm": 25.987
+    },
+    {
+      "route": "sensor_bundle_existing_slot",
+      "component": "PP3",
+      "sampled_surface_clearance_mm": 10.311
+    },
+    {
+      "route": "sensor_bundle_existing_slot",
+      "component": "Wiring_board",
+      "sampled_surface_clearance_mm": 0.7
+    },
+    {
+      "route": "sensor_bundle_existing_slot",
+      "component": "Regulator",
+      "sampled_surface_clearance_mm": 52.203
+    },
+    {
+      "route": "sensor_bundle_existing_slot",
+      "component": "IMU",
+      "sampled_surface_clearance_mm": 36.021
+    },
+    {
+      "route": "sensor_bundle_existing_slot",
+      "component": "Aux_sensor",
+      "sampled_surface_clearance_mm": 64.965
+    }
+  ],
+  "blender_summary": {
+    "reference_checks": 38,
+    "nominal_collisions": [],
+    "connector_scenario_collisions": [
+      {
+        "name": "header_4mm_wide_14mm_deep_x-94.7",
+        "size_mm": [
+          4,
+          43,
+          14
+        ],
+        "center_mm": [
+          -94.7,
+          31.5,
+          44.0
+        ],
+        "assumption": "Includes connector/wire reservation below PCB at Z=51; unmeasured",
+        "intersection_mm3": 36.0
+      },
+      {
+        "name": "header_4mm_wide_14mm_deep_x-69.3",
+        "size_mm": [
+          4,
+          43,
+          14
+        ],
+        "center_mm": [
+          -69.3,
+          31.5,
+          44.0
+        ],
+        "assumption": "Includes connector/wire reservation below PCB at Z=51; unmeasured",
+        "intersection_mm3": 20.700027
+      },
+      {
+        "name": "motor_rear_solder_lead_side_-1",
+        "size_mm": [
+          4,
+          10,
+          5
+        ],
+        "center_mm": [
+          -44,
+          -45,
+          33.5
+        ],
+        "assumption": "4 mm rearward terminal/lead exit behind assumed motor rear face X=-42; unmeasured",
+        "intersection_mm3": 129.999924
+      },
+      {
+        "name": "motor_rear_solder_lead_side_1",
+        "size_mm": [
+          4,
+          10,
+          5
+        ],
+        "center_mm": [
+          -44,
+          45,
+          33.5
+        ],
+        "assumption": "4 mm rearward terminal/lead exit behind assumed motor rear face X=-42; unmeasured",
+        "intersection_mm3": 129.999924
+      }
+    ],
+    "route_results": [
+      {
+        "name": "signal_trunk",
+        "clear": true
+      },
+      {
+        "name": "power_trunk",
+        "clear": true
+      },
+      {
+        "name": "sensor_individual_wire_existing_slot",
+        "clear": true
+      },
+      {
+        "name": "sensor_bundle_existing_slot",
+        "clear": false
+      }
+    ]
+  },
+  "fresh_conditional_balance": {
+    "cases": [
+      {
+        "case": "90g_core_hardware",
+        "estimated_mass_g": 410.7,
+        "estimated_com_mm": [
+          -19.146,
+          -1.608,
+          38.384
+        ],
+        "all_360_caster_orientations_statically_inside_support_triangle": true,
+        "minimum_any_wheel_load_fraction": 0.1886,
+        "caster_load_fraction_range": [
+          0.1886,
+          0.2439
+        ]
+      },
+      {
+        "case": "110g_core_hardware",
+        "estimated_mass_g": 430.7,
+        "estimated_com_mm": [
+          -19.009,
+          -1.549,
+          38.563
+        ],
+        "all_360_caster_orientations_statically_inside_support_triangle": true,
+        "minimum_any_wheel_load_fraction": 0.1873,
+        "caster_load_fraction_range": [
+          0.1873,
+          0.2422
+        ]
+      },
+      {
+        "case": "110g_with_optional_boards",
+        "estimated_mass_g": 460.8,
+        "estimated_com_mm": [
+          -16.25,
+          -1.028,
+          39.769
+        ],
+        "all_360_caster_orientations_statically_inside_support_triangle": true,
+        "minimum_any_wheel_load_fraction": 0.1601,
+        "caster_load_fraction_range": [
+          0.1601,
+          0.207
+        ]
+      },
+      {
+        "case": "solid_density_with_optional_boards",
+        "estimated_mass_g": 468.79,
+        "estimated_com_mm": [
+          -16.249,
+          -1.016,
+          39.811
+        ],
+        "all_360_caster_orientations_statically_inside_support_triangle": true,
+        "minimum_any_wheel_load_fraction": 0.1601,
+        "caster_load_fraction_range": [
+          0.1601,
+          0.207
+        ]
+      },
+      {
+        "case": "110g_with_optional_and_50g_front_payload",
+        "estimated_mass_g": 510.8,
+        "estimated_com_mm": [
+          -9.863,
+          -0.928,
+          41.26
+        ],
+        "all_360_caster_orientations_statically_inside_support_triangle": true,
+        "minimum_any_wheel_load_fraction": 0.0972,
+        "caster_load_fraction_range": [
+          0.0972,
+          0.1256
+        ]
+      }
+    ],
+    "sensor_front_edge_pitch_contact_deg": 2.784
+  },
+  "files_unchanged": true,
+  "scope_limits": [
+    "No measured board/connector/battery dimensions were supplied.",
+    "No physical fit, strength, vibration, heating or motor-current test was performed.",
+    "Static balance evidence is retained from the prior audit, not a dynamic acceptance test.",
+    "Cable bends, solder joints, heatshrink, service loops and retention need bench checking."
+  ]
+}

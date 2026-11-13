@@ -1,0 +1,17 @@
+{
+  "port": "/dev/ttyUSB0",
+  "seconds": 6.0,
+  "output_dir": "/mnt/faststorage/MAZE/reports/bench/20261010-172600-230487",
+  "motor": null,
+  "duty": 0.2,
+  "duration_ms": 1000,
+  "supply_voltage": null,
+  "utc_start": "2026-10-10T11:56:00.264676+00:00",
+  "measures_rpm_current_or_torque": false,
+  "adc_millivolts_are_estimates": true,
+  "motor_requested": false,
+  "motor_accepted": false,
+  "info_seen": true,
+  "sample_count": 55,
+  "failure": null
+}

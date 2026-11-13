@@ -1,0 +1,15 @@
+{
+  "stl_watertight": true,
+  "stl_winding_consistent": true,
+  "connected_bodies": 1,
+  "size_mm": [
+    180.0,
+    112.0,
+    3.200000047683716
+  ],
+  "triangle_count": 2176,
+  "volume_mm3": 54969.809679975,
+  "positive_volume": true,
+  "units": "millimetres",
+  "physical_fit_or_load_test": false
+}

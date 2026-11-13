@@ -1,18 +1,12 @@
-======================================================================
- Starting Meshmerize Gazebo Simulation Environment
- Resource Path: /mnt/faststorage/MAZE/simulation/models
- World File:    /mnt/faststorage/MAZE/simulation/worlds/meshmerize_world.sdf
- Display:       :1
-======================================================================
-libEGL warning: pci id for fd 42: 10de:25a2, driver (null)
+libEGL warning: pci id for fd 64: 10de:25a2, driver (null)
 
-pci id for fd 68: 10de:25a2, driver (null)
-pci id for fd 69: 10de:25a2, driver (null)
+pci id for fd 66: 10de:25a2, driver (null)
+pci id for fd 67: 10de:25a2, driver (null)
 libEGL warning: egl: failed to create dri2 screen
-libEGL warning: pci id for fd 42: 10de:25a2, driver (null)
+libEGL warning: pci id for fd 64: 10de:25a2, driver (null)
 
-pci id for fd 68: 10de:25a2, driver (null)
-pci id for fd 69: 10de:25a2, driver (null)
+pci id for fd 66: 10de:25a2, driver (null)
+pci id for fd 67: 10de:25a2, driver (null)
 libEGL warning: egl: failed to create dri2 screen
-libEGL warning: pci id for fd 42: 10de:25a2, driver (null)
+libEGL warning: pci id for fd 64: 10de:25a2, driver (null)
 

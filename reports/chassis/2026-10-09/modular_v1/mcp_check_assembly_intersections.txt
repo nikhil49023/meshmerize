@@ -1,0 +1,2 @@
+Code executed successfully: {"positive_volume_intersections": [], "broad_phase_pairs_checked": 49, "volume_tolerance_mm3": 0.01, "excluded": "fasteners, installed leads, real component profiles; caster generic box is not rotating geometry"}
+

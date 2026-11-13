@@ -1,0 +1,180 @@
+{
+  "slicer": "PrusaSlicer-2.7.2+UNKNOWN based on Slic3r (with GUI support)",
+  "profile": "generic 200 mm FFF bed; PLA, 0.4 mm nozzle, 0.2 mm layers, four walls, 25% infill, auto build-plate supports; bridges excluded from support",
+  "parts": [
+    {
+      "part": "01_Ribbed_Base",
+      "slice_success": true,
+      "layers": 45,
+      "support_filament_length_mm": 0.0,
+      "estimated_PLA_g_including_support": 42.33,
+      "warnings": [],
+      "project_3mf": "print_projects/01_Ribbed_Base.3mf"
+    },
+    {
+      "part": "02_Left_Motor_Pod",
+      "slice_success": true,
+      "layers": 121,
+      "support_filament_length_mm": 53.37,
+      "estimated_PLA_g_including_support": 19.06,
+      "warnings": [],
+      "project_3mf": "print_projects/02_Left_Motor_Pod.3mf"
+    },
+    {
+      "part": "02_Right_Motor_Pod",
+      "slice_success": true,
+      "layers": 121,
+      "support_filament_length_mm": 55.57,
+      "estimated_PLA_g_including_support": 19.1,
+      "warnings": [],
+      "project_3mf": "print_projects/02_Right_Motor_Pod.3mf"
+    },
+    {
+      "part": "03_Left_Lower_Clamp",
+      "slice_success": true,
+      "layers": 15,
+      "support_filament_length_mm": 0.0,
+      "estimated_PLA_g_including_support": 2.23,
+      "warnings": [],
+      "project_3mf": "print_projects/03_Left_Lower_Clamp.3mf"
+    },
+    {
+      "part": "03_Right_Lower_Clamp",
+      "slice_success": true,
+      "layers": 15,
+      "support_filament_length_mm": 0.0,
+      "estimated_PLA_g_including_support": 2.24,
+      "warnings": [],
+      "project_3mf": "print_projects/03_Right_Lower_Clamp.3mf"
+    },
+    {
+      "part": "04_AAA_Drop_Tray",
+      "slice_success": true,
+      "layers": 150,
+      "support_filament_length_mm": 507.43,
+      "estimated_PLA_g_including_support": 18.35,
+      "warnings": [],
+      "project_3mf": "print_projects/04_AAA_Drop_Tray.3mf"
+    },
+    {
+      "part": "05_PP3_Drop_Tray",
+      "slice_success": true,
+      "layers": 158,
+      "support_filament_length_mm": 839.17,
+      "estimated_PLA_g_including_support": 12.9,
+      "warnings": [],
+      "project_3mf": "print_projects/05_PP3_Drop_Tray.3mf"
+    },
+    {
+      "part": "06_Driver_Carrier",
+      "slice_success": true,
+      "layers": 64,
+      "support_filament_length_mm": 59.18,
+      "estimated_PLA_g_including_support": 6.43,
+      "warnings": [],
+      "project_3mf": "print_projects/06_Driver_Carrier.3mf"
+    },
+    {
+      "part": "07_ESP32_Carrier",
+      "slice_success": true,
+      "layers": 29,
+      "support_filament_length_mm": 48.4,
+      "estimated_PLA_g_including_support": 3.69,
+      "warnings": [],
+      "project_3mf": "print_projects/07_ESP32_Carrier.3mf"
+    },
+    {
+      "part": "08_Passive_Carrier",
+      "slice_success": true,
+      "layers": 25,
+      "support_filament_length_mm": 0.0,
+      "estimated_PLA_g_including_support": 3.77,
+      "warnings": [],
+      "project_3mf": "print_projects/08_Passive_Carrier.3mf"
+    },
+    {
+      "part": "09_IMU_Carrier",
+      "slice_success": true,
+      "layers": 31,
+      "support_filament_length_mm": 28.13,
+      "estimated_PLA_g_including_support": 2.41,
+      "warnings": [],
+      "project_3mf": "print_projects/09_IMU_Carrier.3mf"
+    },
+    {
+      "part": "10_Regulator_Carrier",
+      "slice_success": true,
+      "layers": 25,
+      "support_filament_length_mm": 0.0,
+      "estimated_PLA_g_including_support": 3.51,
+      "warnings": [],
+      "project_3mf": "print_projects/10_Regulator_Carrier.3mf"
+    },
+    {
+      "part": "11_Left_Sensor_Boom",
+      "slice_success": true,
+      "layers": 176,
+      "support_filament_length_mm": 0.0,
+      "estimated_PLA_g_including_support": 5.59,
+      "warnings": [],
+      "project_3mf": "print_projects/11_Left_Sensor_Boom.3mf"
+    },
+    {
+      "part": "11_Right_Sensor_Boom",
+      "slice_success": true,
+      "layers": 176,
+      "support_filament_length_mm": 0.0,
+      "estimated_PLA_g_including_support": 5.59,
+      "warnings": [],
+      "project_3mf": "print_projects/11_Right_Sensor_Boom.3mf"
+    },
+    {
+      "part": "12_Sensor_Frame",
+      "slice_success": true,
+      "layers": 87,
+      "support_filament_length_mm": 45.48,
+      "estimated_PLA_g_including_support": 8.52,
+      "warnings": [],
+      "project_3mf": "print_projects/12_Sensor_Frame.3mf"
+    },
+    {
+      "part": "13_Left_Sensor_Hole_Slider",
+      "slice_success": true,
+      "layers": 15,
+      "support_filament_length_mm": 0.0,
+      "estimated_PLA_g_including_support": 0.75,
+      "warnings": [],
+      "project_3mf": "print_projects/13_Left_Sensor_Hole_Slider.3mf"
+    },
+    {
+      "part": "13_Right_Sensor_Hole_Slider",
+      "slice_success": true,
+      "layers": 15,
+      "support_filament_length_mm": 0.0,
+      "estimated_PLA_g_including_support": 0.76,
+      "warnings": [],
+      "project_3mf": "print_projects/13_Right_Sensor_Hole_Slider.3mf"
+    },
+    {
+      "part": "14_Rear_Caster_Bracket",
+      "slice_success": true,
+      "layers": 64,
+      "support_filament_length_mm": 14.86,
+      "estimated_PLA_g_including_support": 12.09,
+      "warnings": [],
+      "project_3mf": "print_projects/14_Rear_Caster_Bracket.3mf"
+    },
+    {
+      "part": "M3_Fit_Coupon",
+      "slice_success": true,
+      "layers": 30,
+      "support_filament_length_mm": 0.0,
+      "estimated_PLA_g_including_support": 10.08,
+      "warnings": [],
+      "project_3mf": "print_projects/M3_Fit_Coupon.3mf"
+    }
+  ],
+  "all_sliced": true,
+  "not_a_physical_print_test": true,
+  "gcode_is_inspection_only": true
+}

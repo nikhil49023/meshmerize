@@ -1,0 +1,198 @@
+{
+  "checks": [
+    {
+      "component": "HW_REF_L298N",
+      "kind": "component",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_ESP32",
+      "kind": "component",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_AAA",
+      "kind": "component",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_PP3",
+      "kind": "component",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_Wiring_board",
+      "kind": "component",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_Regulator",
+      "kind": "component",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_IMU",
+      "kind": "component",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_Aux_sensor",
+      "kind": "component",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_ESP32_downward_header",
+      "kind": "pins",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_ESP32_downward_header.001",
+      "kind": "pins",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_USB_plug",
+      "kind": "connector",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_PP3_clip",
+      "kind": "connector",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_Motor_-1",
+      "kind": "component",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_Wheel_-1",
+      "kind": "component",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_Encoder_disc_-1",
+      "kind": "component",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_Motor_1",
+      "kind": "component",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_Wheel_1",
+      "kind": "component",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_Encoder_disc_1",
+      "kind": "component",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_Sensor_PCB",
+      "kind": "component",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_Sensor_optics",
+      "kind": "component",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_Sensor_optics.001",
+      "kind": "component",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_Sensor_optics.002",
+      "kind": "component",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_Sensor_optics.003",
+      "kind": "component",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_Sensor_optics.004",
+      "kind": "component",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_Sensor_optics.005",
+      "kind": "component",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_Sensor_adjustment_pot",
+      "kind": "sensor_top",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_Sensor_adjustment_pot.001",
+      "kind": "sensor_top",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_Sensor_adjustment_pot.002",
+      "kind": "sensor_top",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_Sensor_adjustment_pot.003",
+      "kind": "sensor_top",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_Sensor_adjustment_pot.004",
+      "kind": "sensor_top",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_Sensor_adjustment_pot.005",
+      "kind": "sensor_top",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_Sensor_connector",
+      "kind": "sensor_top",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_Sensor_plug_exit",
+      "kind": "connector",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_Sensor_connector.001",
+      "kind": "sensor_top",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_Sensor_plug_exit.001",
+      "kind": "connector",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_Caster_plate",
+      "kind": "component",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_Caster_sweep",
+      "kind": "sweep",
+      "intersection_mm3": 0.0
+    },
+    {
+      "component": "HW_REF_L298N_solder",
+      "kind": "pins",
+      "intersection_mm3": 0.0
+    }
+  ],
+  "tolerance_mm3": 0.05,
+  "all_nominal_parts_clear": true,
+  "physical_fit_test": false,
+  "scope": "Printed skeleton against nominal electronics, downward pins, USB, battery clip, motors, encoder discs, sensor and caster sweep"
+}

@@ -1,0 +1,369 @@
+{
+  "status": "fail",
+  "model": "Planar differential-drive kinematics; optional wheel response; no slip or rendering",
+  "oracle_shortest_distance": 6.755000000000001,
+  "events": [
+    {
+      "time": 0.0,
+      "pose": [
+        0.7350000000000001,
+        -0.9650000000000003,
+        3.141592653589793
+      ],
+      "linear": 0.12451243642288932,
+      "angular": 0.23579535759522846,
+      "phase": "DRY_RUN",
+      "motion": "TRACK",
+      "fault": "NONE",
+      "led": false,
+      "nodes": 1,
+      "current_node": 0,
+      "replay_index": 0,
+      "route_distance": 0.0,
+      "shortest_certified": false,
+      "dry_elapsed": 0.0,
+      "actual_elapsed": 0.0,
+      "restarts": 0,
+      "match_elapsed": 0.0
+    },
+    {
+      "time": 77.36,
+      "pose": [
+        0.9648728670719326,
+        0.5883327630492226,
+        1.5704318225825087
+      ],
+      "linear": 0.0,
+      "angular": 0.0,
+      "phase": "FAULT",
+      "motion": "PROBE",
+      "fault": "MAP_CONFLICT",
+      "led": false,
+      "nodes": 14,
+      "current_node": 13,
+      "replay_index": 0,
+      "route_distance": 0.0,
+      "shortest_certified": false,
+      "dry_elapsed": 77.36000000000175,
+      "actual_elapsed": 0.0,
+      "restarts": 0,
+      "match_elapsed": 77.36000000000175
+    }
+  ],
+  "final": {
+    "linear": 0.0,
+    "angular": 0.0,
+    "phase": "FAULT",
+    "motion": "PROBE",
+    "fault": "MAP_CONFLICT",
+    "led": false,
+    "nodes": 14,
+    "current_node": 13,
+    "replay_index": 0,
+    "route_distance": 0.0,
+    "shortest_certified": false,
+    "dry_elapsed": 77.36000000000175,
+    "actual_elapsed": 0.0,
+    "restarts": 0,
+    "match_elapsed": 77.36000000000175
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": 0,
+        "x": 0.0,
+        "y": 0.0,
+        "ports": 1,
+        "neighbors": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "lengths": [
+          0.2715400495729994,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": 1,
+        "x": 0.27153991481710554,
+        "y": -0.0002705239841709007,
+        "ports": 14,
+        "neighbors": [
+          -1,
+          2,
+          0,
+          3
+        ],
+        "lengths": [
+          0.0,
+          0.07849679434094084,
+          0.2715400495729994,
+          0.6014222639694069
+        ]
+      },
+      {
+        "id": 2,
+        "x": 0.2771717406952698,
+        "y": 0.07802397939302666,
+        "ports": 8,
+        "neighbors": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "lengths": [
+          0.0,
+          0.0,
+          0.0,
+          0.07849679434094084
+        ]
+      },
+      {
+        "id": 3,
+        "x": 0.2680732247567895,
+        "y": -0.6016827966043035,
+        "ports": 7,
+        "neighbors": [
+          4,
+          1,
+          6,
+          -1
+        ],
+        "lengths": [
+          0.30490037697419,
+          0.6014222639694069,
+          0.20155783900911725,
+          0.0
+        ]
+      },
+      {
+        "id": 4,
+        "x": 0.5729715978200269,
+        "y": -0.6005773634792123,
+        "ports": 6,
+        "neighbors": [
+          -1,
+          5,
+          3,
+          -1
+        ],
+        "lengths": [
+          0.0,
+          0.42313791365705467,
+          0.30490037697419,
+          0.0
+        ]
+      },
+      {
+        "id": 5,
+        "x": 0.5685554892737804,
+        "y": -0.17746249496316405,
+        "ports": 8,
+        "neighbors": [
+          -1,
+          -1,
+          -1,
+          4
+        ],
+        "lengths": [
+          0.0,
+          0.0,
+          0.0,
+          0.42313791365705467
+        ]
+      },
+      {
+        "id": 6,
+        "x": 0.06652538070826415,
+        "y": -0.5996755533662983,
+        "ports": 13,
+        "neighbors": [
+          3,
+          -1,
+          -1,
+          7
+        ],
+        "lengths": [
+          0.20155783900911725,
+          0.0,
+          0.0,
+          0.4039176355995839
+        ]
+      },
+      {
+        "id": 7,
+        "x": 0.07067713701457624,
+        "y": -1.0035718510318392,
+        "ports": 7,
+        "neighbors": [
+          8,
+          6,
+          9,
+          -1
+        ],
+        "lengths": [
+          0.22043089685737655,
+          0.4039176355995839,
+          0.3018040272612013,
+          0.0
+        ]
+      },
+      {
+        "id": 8,
+        "x": 0.2910921504623108,
+        "y": -1.0009256960510475,
+        "ports": 4,
+        "neighbors": [
+          -1,
+          -1,
+          7,
+          -1
+        ],
+        "lengths": [
+          0.0,
+          0.0,
+          0.22043089685737655,
+          0.0
+        ]
+      },
+      {
+        "id": 9,
+        "x": -0.2310805438384702,
+        "y": -0.9982829081061775,
+        "ports": 9,
+        "neighbors": [
+          7,
+          -1,
+          -1,
+          10
+        ],
+        "lengths": [
+          0.3018040272612013,
+          0.0,
+          0.0,
+          0.5525387333136698
+        ]
+      },
+      {
+        "id": 10,
+        "x": -0.23064330509710576,
+        "y": -1.5508214684204398,
+        "ports": 11,
+        "neighbors": [
+          11,
+          9,
+          -1,
+          -1
+        ],
+        "lengths": [
+          0.30529477584034376,
+          0.5525387333136698,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": 11,
+        "x": 0.07465099060172128,
+        "y": -1.5502800174412246,
+        "ports": 7,
+        "neighbors": [
+          -1,
+          12,
+          10,
+          -1
+        ],
+        "lengths": [
+          0.0,
+          0.3249721723623036,
+          0.30529477584034376,
+          0.0
+        ]
+      },
+      {
+        "id": 12,
+        "x": 0.07033626381149509,
+        "y": -1.225336490128246,
+        "ports": 12,
+        "neighbors": [
+          -1,
+          -1,
+          13,
+          11
+        ],
+        "lengths": [
+          0.0,
+          0.0,
+          0.3010111258146445,
+          0.3249721723623036
+        ]
+      },
+      {
+        "id": 13,
+        "x": -0.2306557803380019,
+        "y": -1.2287257707166588,
+        "ports": 11,
+        "neighbors": [
+          12,
+          -1,
+          -1,
+          -1
+        ],
+        "lengths": [
+          0.3010111258146445,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "route": []
+  },
+  "scenario": {
+    "seed": 1,
+    "name": "stress-1",
+    "sensor_noise_std": 0.015,
+    "left_gain": 0.995,
+    "right_gain": 0.99,
+    "motor_response_s": 0.05,
+    "wheel_acceleration_m_s2": 0.5
+  },
+  "parameters": {
+    "pid_kp": 2.0,
+    "pid_ki": 0.02,
+    "pid_kd": 0.06,
+    "nominal_speed": 0.148,
+    "actual_run_nominal_speed": 0.168,
+    "wheel_maximum_speed": 0.21049,
+    "wheel_separation": 0.1534,
+    "sensor_offset": 0.11,
+    "line_width": 0.03,
+    "node_tolerance": 0.035,
+    "finish_confirm_distance": 0.075,
+    "junction_clear_distance": 0.035,
+    "probe_speed_ratio": 0.82,
+    "turn_gain": 3.0,
+    "turn_maximum_rate": 1.5,
+    "turn_brake_seconds": 0.3
+  },
+  "motion_seconds": {
+    "DRY_RUN": {
+      "TRACK": 23.979999999999578,
+      "PROBE": 14.699999999999775,
+      "TURN": 27.879999999999495,
+      "REACQUIRE": 2.740000000000002,
+      "CLEAR": 8.059999999999917
+    }
+  },
+  "actual_distance_to_first_pad_entry_m": null,
+  "actual_on_track": true,
+  "independent_shortest_verified": false,
+  "peak_commanded_wheel_m_s": 0.18126092987940828,
+  "wheel_cap_obeyed": true,
+  "hardware_validation": false
+}

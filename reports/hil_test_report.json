@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-10-11T00:50:41",
+  "mode": "micro",
+  "wall_seconds": 11.19,
+  "left_ticks": 0,
+  "right_ticks": 0,
+  "balance_ratio": 0.0,
+  "phase_events": [
+    {
+      "time": 0.0,
+      "phase": "DRY_RUN",
+      "step": 0
+    },
+    {
+      "time": 8.9,
+      "phase": "FAULT",
+      "step": 356
+    }
+  ],
+  "left_motor_ok": false,
+  "right_motor_ok": false
+}

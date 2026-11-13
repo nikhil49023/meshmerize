@@ -1,0 +1,52 @@
+{
+  "assembly": {
+    "bounds_min_mm": [
+      -112.0,
+      -60.0,
+      15.0
+    ],
+    "bounds_max_mm": [
+      70.0,
+      60.0,
+      50.0
+    ],
+    "size_mm": [
+      182.0,
+      120.0,
+      35.0
+    ],
+    "volume_mm3": 97469.48,
+    "solid_PLA_mass_g": 120.86,
+    "non_manifold_edges": 0,
+    "connected_bodies": 1,
+    "flat_bottom": false,
+    "physical_fit_or_load_test": false
+  },
+  "print": {
+    "bounds_min_mm": [
+      -112.0,
+      -60.0,
+      0.0
+    ],
+    "bounds_max_mm": [
+      70.0,
+      60.0,
+      35.0
+    ],
+    "size_mm": [
+      182.0,
+      120.0,
+      35.0
+    ],
+    "volume_mm3": 97469.48,
+    "solid_PLA_mass_g": 120.86,
+    "non_manifold_edges": 0,
+    "connected_bodies": 1,
+    "flat_bottom": true,
+    "supports_required_by_geometry": true,
+    "physical_fit_or_load_test": false,
+    "no_screw_mounts_or_module_interfaces": true,
+    "print_orientation": "inverted: broad top deck against bed",
+    "right_triangle_gussets": 14
+  }
+}

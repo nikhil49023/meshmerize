@@ -1,0 +1,1107 @@
+{
+  "status": "assembly and slicing revision 1.3; physical fit check required",
+  "parts": [
+    {
+      "part": "01_Ribbed_Base",
+      "volume_mm3": 37251.58528615845,
+      "non_manifold_edges": 0,
+      "print_bounds_mm": [
+        140.0,
+        120.0,
+        9.0
+      ],
+      "print_rotation_euler_rad": [
+        0,
+        0,
+        0
+      ],
+      "assembly_bounds_mm": [
+        [
+          -70.0,
+          -60.0,
+          47.0
+        ],
+        [
+          70.0,
+          60.0,
+          56.0
+        ]
+      ],
+      "solid_PLA_mass_g": 46.19196575483648,
+      "volume_centroid_mm": [
+        1.168268084526062,
+        -0.024033745750784874,
+        49.47652816772461
+      ]
+    },
+    {
+      "part": "02_Left_Motor_Pod",
+      "volume_mm3": 15038.95889111361,
+      "non_manifold_edges": 0,
+      "print_bounds_mm": [
+        95.0,
+        34.500003814697266,
+        22.900001525878906
+      ],
+      "print_rotation_euler_rad": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "assembly_bounds_mm": [
+        [
+          -65.0,
+          30.0,
+          24.099998474121094
+        ],
+        [
+          30.0,
+          64.5,
+          47.0
+        ]
+      ],
+      "solid_PLA_mass_g": 18.64830902498088,
+      "volume_centroid_mm": [
+        -21.64946746826172,
+        44.4921875,
+        41.6661491394043
+      ]
+    },
+    {
+      "part": "03_Left_Lower_Clamp",
+      "volume_mm3": 1898.5203354050448,
+      "non_manifold_edges": 0,
+      "print_bounds_mm": [
+        53.0,
+        34.0,
+        3.0
+      ],
+      "print_rotation_euler_rad": [
+        0,
+        0,
+        0
+      ],
+      "assembly_bounds_mm": [
+        [
+          -43.0,
+          30.0,
+          21.100000381469727
+        ],
+        [
+          10.0,
+          64.0,
+          24.100000381469727
+        ]
+      ],
+      "solid_PLA_mass_g": 2.3541652159022557,
+      "volume_centroid_mm": [
+        -17.31584930419922,
+        45.94553756713867,
+        22.59999656677246
+      ]
+    },
+    {
+      "part": "02_Right_Motor_Pod",
+      "volume_mm3": 15030.580281744837,
+      "non_manifold_edges": 0,
+      "print_bounds_mm": [
+        95.0,
+        34.500003814697266,
+        22.90000343322754
+      ],
+      "print_rotation_euler_rad": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "assembly_bounds_mm": [
+        [
+          -65.0,
+          -64.5,
+          24.099998474121094
+        ],
+        [
+          30.0,
+          -30.0,
+          47.0
+        ]
+      ],
+      "solid_PLA_mass_g": 18.6379195493636,
+      "volume_centroid_mm": [
+        -21.683115005493164,
+        -44.48588943481445,
+        41.66536331176758
+      ]
+    },
+    {
+      "part": "03_Right_Lower_Clamp",
+      "volume_mm3": 1898.520335225584,
+      "non_manifold_edges": 0,
+      "print_bounds_mm": [
+        53.0,
+        34.0,
+        3.0
+      ],
+      "print_rotation_euler_rad": [
+        0,
+        0,
+        0
+      ],
+      "assembly_bounds_mm": [
+        [
+          -43.0,
+          -64.0,
+          21.100000381469727
+        ],
+        [
+          10.0,
+          -30.0,
+          24.100000381469727
+        ]
+      ],
+      "solid_PLA_mass_g": 2.354165215679724,
+      "volume_centroid_mm": [
+        -17.315876007080078,
+        -45.94547653198242,
+        22.599994659423828
+      ]
+    },
+    {
+      "part": "04_AAA_Drop_Tray",
+      "volume_mm3": 14489.024473823929,
+      "non_manifold_edges": 0,
+      "print_bounds_mm": [
+        79.5,
+        54.79999923706055,
+        23.0
+      ],
+      "print_rotation_euler_rad": [
+        0,
+        0,
+        0
+      ],
+      "assembly_bounds_mm": [
+        [
+          -68.5,
+          -27.399999618530273,
+          30.0
+        ],
+        [
+          11.0,
+          27.399999618530273,
+          53.0
+        ]
+      ],
+      "solid_PLA_mass_g": 17.966390347541672,
+      "volume_centroid_mm": [
+        -28.12340545654297,
+        -1.4330949852592312e-05,
+        37.50856018066406
+      ]
+    },
+    {
+      "part": "05_PP3_Drop_Tray",
+      "volume_mm3": 8282.365678469128,
+      "non_manifold_edges": 0,
+      "print_bounds_mm": [
+        52.30000305175781,
+        62.0,
+        24.5
+      ],
+      "print_rotation_euler_rad": [
+        0,
+        0,
+        0
+      ],
+      "assembly_bounds_mm": [
+        [
+          11.850000381469727,
+          -31.0,
+          28.5
+        ],
+        [
+          64.1500015258789,
+          31.0,
+          53.0
+        ]
+      ],
+      "solid_PLA_mass_g": 10.27013344130172,
+      "volume_centroid_mm": [
+        38.000057220458984,
+        2.2476347112387884e-06,
+        39.98527145385742
+      ]
+    },
+    {
+      "part": "06_Driver_Carrier",
+      "volume_mm3": 4690.771482225859,
+      "non_manifold_edges": 0,
+      "print_bounds_mm": [
+        47.0,
+        58.0,
+        12.0
+      ],
+      "print_rotation_euler_rad": [
+        0,
+        0,
+        0
+      ],
+      "assembly_bounds_mm": [
+        [
+          -61.5,
+          -59.0,
+          56.0
+        ],
+        [
+          -14.5,
+          -1.0,
+          68.0
+        ]
+      ],
+      "solid_PLA_mass_g": 5.816556637960065,
+      "volume_centroid_mm": [
+        -37.99985885620117,
+        -28.810890197753906,
+        59.06355667114258
+      ]
+    },
+    {
+      "part": "07_ESP32_Carrier",
+      "volume_mm3": 2616.4188837118145,
+      "non_manifold_edges": 0,
+      "print_bounds_mm": [
+        56.0,
+        45.5,
+        5.0
+      ],
+      "print_rotation_euler_rad": [
+        0,
+        0,
+        0
+      ],
+      "assembly_bounds_mm": [
+        [
+          12.0,
+          15.0,
+          56.0
+        ],
+        [
+          68.0,
+          60.5,
+          61.0
+        ]
+      ],
+      "solid_PLA_mass_g": 3.24435941580265,
+      "volume_centroid_mm": [
+        38.54133224487305,
+        34.091583251953125,
+        57.81303787231445
+      ]
+    },
+    {
+      "part": "08_Passive_Carrier",
+      "volume_mm3": 2859.6884542283356,
+      "non_manifold_edges": 0,
+      "print_bounds_mm": [
+        39.0,
+        57.0,
+        5.0
+      ],
+      "print_rotation_euler_rad": [
+        0,
+        0,
+        0
+      ],
+      "assembly_bounds_mm": [
+        [
+          -54.5,
+          3.5,
+          56.0
+        ],
+        [
+          -15.5,
+          60.5,
+          61.0
+        ]
+      ],
+      "solid_PLA_mass_g": 3.546013683243136,
+      "volume_centroid_mm": [
+        -35.0254020690918,
+        29.477508544921875,
+        57.76240158081055
+      ]
+    },
+    {
+      "part": "09_IMU_Carrier",
+      "volume_mm3": 1721.4639257168183,
+      "non_manifold_edges": 0,
+      "print_bounds_mm": [
+        26.0,
+        35.0,
+        5.0
+      ],
+      "print_rotation_euler_rad": [
+        0,
+        0,
+        0
+      ],
+      "assembly_bounds_mm": [
+        [
+          -7.0,
+          -17.5,
+          56.0
+        ],
+        [
+          19.0,
+          17.5,
+          61.0
+        ]
+      ],
+      "solid_PLA_mass_g": 2.134615267888855,
+      "volume_centroid_mm": [
+        5.999992370605469,
+        -2.2525241547555197e-06,
+        57.85837173461914
+      ]
+    },
+    {
+      "part": "10_Regulator_Carrier",
+      "volume_mm3": 2641.6771406786957,
+      "non_manifold_edges": 0,
+      "print_bounds_mm": [
+        44.0,
+        47.5,
+        5.0
+      ],
+      "print_rotation_euler_rad": [
+        0,
+        0,
+        0
+      ],
+      "assembly_bounds_mm": [
+        [
+          16.0,
+          -60.5,
+          56.0
+        ],
+        [
+          60.0,
+          -13.0,
+          61.0
+        ]
+      ],
+      "solid_PLA_mass_g": 3.2756796544415825,
+      "volume_centroid_mm": [
+        36.194454193115234,
+        -31.67595672607422,
+        57.72300720214844
+      ]
+    },
+    {
+      "part": "11_Left_Sensor_Boom",
+      "volume_mm3": 4529.800509530339,
+      "non_manifold_edges": 0,
+      "print_bounds_mm": [
+        48.0,
+        27.000003814697266,
+        35.20000457763672
+      ],
+      "print_rotation_euler_rad": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "assembly_bounds_mm": [
+        [
+          25.0,
+          40.0,
+          17.799999237060547
+        ],
+        [
+          73.0,
+          67.0,
+          53.0
+        ]
+      ],
+      "solid_PLA_mass_g": 5.61695263181762,
+      "volume_centroid_mm": [
+        60.341766357421875,
+        58.07875442504883,
+        42.85713195800781
+      ]
+    },
+    {
+      "part": "11_Right_Sensor_Boom",
+      "volume_mm3": 4529.800510168107,
+      "non_manifold_edges": 0,
+      "print_bounds_mm": [
+        48.0,
+        27.000003814697266,
+        35.20000457763672
+      ],
+      "print_rotation_euler_rad": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "assembly_bounds_mm": [
+        [
+          25.0,
+          -67.0,
+          17.799999237060547
+        ],
+        [
+          73.0,
+          -40.0,
+          53.0
+        ]
+      ],
+      "solid_PLA_mass_g": 5.616952632608453,
+      "volume_centroid_mm": [
+        60.34192657470703,
+        -58.0790901184082,
+        42.8575325012207
+      ]
+    },
+    {
+      "part": "12_Sensor_Frame",
+      "volume_mm3": 6716.718814113056,
+      "non_manifold_edges": 0,
+      "print_bounds_mm": [
+        45.0,
+        122.0,
+        16.200000762939453
+      ],
+      "print_rotation_euler_rad": [
+        0,
+        0,
+        0
+      ],
+      "assembly_bounds_mm": [
+        [
+          28.0,
+          -61.0,
+          15.0
+        ],
+        [
+          73.0,
+          61.0,
+          31.200000762939453
+        ]
+      ],
+      "solid_PLA_mass_g": 8.32873132950019,
+      "volume_centroid_mm": [
+        58.85230255126953,
+        -0.0001879652263596654,
+        19.084030151367188
+      ]
+    },
+    {
+      "part": "13_Left_Sensor_Hole_Slider",
+      "volume_mm3": 541.4727556677291,
+      "non_manifold_edges": 0,
+      "print_bounds_mm": [
+        12.0,
+        18.0,
+        3.0
+      ],
+      "print_rotation_euler_rad": [
+        0,
+        0,
+        0
+      ],
+      "assembly_bounds_mm": [
+        [
+          43.0,
+          23.0,
+          18.0
+        ],
+        [
+          55.0,
+          41.0,
+          21.0
+        ]
+      ],
+      "solid_PLA_mass_g": 0.6714262170279841,
+      "volume_centroid_mm": [
+        48.999908447265625,
+        31.99207305908203,
+        19.480676651000977
+      ]
+    },
+    {
+      "part": "13_Right_Sensor_Hole_Slider",
+      "volume_mm3": 541.4727556677291,
+      "non_manifold_edges": 0,
+      "print_bounds_mm": [
+        12.0,
+        18.0,
+        3.0
+      ],
+      "print_rotation_euler_rad": [
+        0,
+        0,
+        0
+      ],
+      "assembly_bounds_mm": [
+        [
+          43.0,
+          -41.0,
+          18.0
+        ],
+        [
+          55.0,
+          -23.0,
+          21.0
+        ]
+      ],
+      "solid_PLA_mass_g": 0.6714262170279841,
+      "volume_centroid_mm": [
+        49.00004577636719,
+        -31.9921875,
+        19.480712890625
+      ]
+    },
+    {
+      "part": "14_Rear_Caster_Bracket",
+      "volume_mm3": 11825.736907940865,
+      "non_manifold_edges": 0,
+      "print_bounds_mm": [
+        60.5,
+        60.0,
+        12.0
+      ],
+      "print_rotation_euler_rad": [
+        0,
+        0,
+        0
+      ],
+      "assembly_bounds_mm": [
+        [
+          -117.5,
+          -30.0,
+          35.0
+        ],
+        [
+          -57.0,
+          30.0,
+          47.0
+        ]
+      ],
+      "solid_PLA_mass_g": 14.663913765846672,
+      "volume_centroid_mm": [
+        -79.29399871826172,
+        4.695390452980064e-05,
+        38.252506256103516
+      ]
+    }
+  ],
+  "interfaces": [
+    {
+      "name": "Left_pod_-61",
+      "xy_mm": [
+        -61,
+        47
+      ],
+      "bearing_z_mm": 43,
+      "nut_center_z_mm": 51.7,
+      "screw": "M3x12",
+      "direction": "up"
+    },
+    {
+      "name": "Left_pod_25",
+      "xy_mm": [
+        25,
+        35
+      ],
+      "bearing_z_mm": 43,
+      "nut_center_z_mm": 51.7,
+      "screw": "M3x12",
+      "direction": "up"
+    },
+    {
+      "name": "Left_clamp_-39_34",
+      "xy_mm": [
+        -39,
+        34
+      ],
+      "bearing_z_mm": 21.1,
+      "nut_center_z_mm": 45.8,
+      "screw": "M3x30",
+      "direction": "up"
+    },
+    {
+      "name": "Left_clamp_-39_61",
+      "xy_mm": [
+        -39,
+        61
+      ],
+      "bearing_z_mm": 21.1,
+      "nut_center_z_mm": 45.8,
+      "screw": "M3x30",
+      "direction": "up"
+    },
+    {
+      "name": "Left_clamp_6_34",
+      "xy_mm": [
+        6,
+        34
+      ],
+      "bearing_z_mm": 21.1,
+      "nut_center_z_mm": 45.8,
+      "screw": "M3x30",
+      "direction": "up"
+    },
+    {
+      "name": "Right_pod_-61",
+      "xy_mm": [
+        -61,
+        -47
+      ],
+      "bearing_z_mm": 43,
+      "nut_center_z_mm": 51.7,
+      "screw": "M3x12",
+      "direction": "up"
+    },
+    {
+      "name": "Right_pod_25",
+      "xy_mm": [
+        25,
+        -35
+      ],
+      "bearing_z_mm": 43,
+      "nut_center_z_mm": 51.7,
+      "screw": "M3x12",
+      "direction": "up"
+    },
+    {
+      "name": "Right_clamp_-39_-34",
+      "xy_mm": [
+        -39,
+        -34
+      ],
+      "bearing_z_mm": 21.1,
+      "nut_center_z_mm": 45.8,
+      "screw": "M3x30",
+      "direction": "up"
+    },
+    {
+      "name": "Right_clamp_-39_-61",
+      "xy_mm": [
+        -39,
+        -61
+      ],
+      "bearing_z_mm": 21.1,
+      "nut_center_z_mm": 45.8,
+      "screw": "M3x30",
+      "direction": "up"
+    },
+    {
+      "name": "Right_clamp_6_-34",
+      "xy_mm": [
+        6,
+        -34
+      ],
+      "bearing_z_mm": 21.1,
+      "nut_center_z_mm": 45.8,
+      "screw": "M3x30",
+      "direction": "up"
+    },
+    {
+      "name": "AAA_holder_-45.5",
+      "xy_mm": [
+        -45.5,
+        0
+      ],
+      "bearing_z_mm": 36,
+      "nut_center_z_mm": 31.3,
+      "screw": "M3x8",
+      "direction": "down"
+    },
+    {
+      "name": "AAA_holder_-10.5",
+      "xy_mm": [
+        -10.5,
+        0
+      ],
+      "bearing_z_mm": 36,
+      "nut_center_z_mm": 31.3,
+      "screw": "M3x8",
+      "direction": "down"
+    },
+    {
+      "name": "04_AAA_Drop_Tray(-63, 0)",
+      "xy_mm": [
+        -63,
+        0
+      ],
+      "bearing_z_mm": 47,
+      "nut_center_z_mm": 51.7,
+      "screw": "M3x8",
+      "direction": "up"
+    },
+    {
+      "name": "04_AAA_Drop_Tray(7, 0)",
+      "xy_mm": [
+        7,
+        0
+      ],
+      "bearing_z_mm": 47,
+      "nut_center_z_mm": 51.7,
+      "screw": "M3x8",
+      "direction": "up"
+    },
+    {
+      "name": "05_PP3_Drop_Tray(38, -22)",
+      "xy_mm": [
+        38,
+        -22
+      ],
+      "bearing_z_mm": 47,
+      "nut_center_z_mm": 51.7,
+      "screw": "M3x8",
+      "direction": "up"
+    },
+    {
+      "name": "05_PP3_Drop_Tray(38, 22)",
+      "xy_mm": [
+        38,
+        22
+      ],
+      "bearing_z_mm": 47,
+      "nut_center_z_mm": 51.7,
+      "screw": "M3x8",
+      "direction": "up"
+    },
+    {
+      "name": "06_Driver_Carrier(-53, -56)",
+      "xy_mm": [
+        -53,
+        -56
+      ],
+      "bearing_z_mm": 47,
+      "nut_center_z_mm": 55.6,
+      "screw": "M3x12",
+      "direction": "up"
+    },
+    {
+      "name": "06_Driver_Carrier(-23, -56)",
+      "xy_mm": [
+        -23,
+        -56
+      ],
+      "bearing_z_mm": 47,
+      "nut_center_z_mm": 55.6,
+      "screw": "M3x12",
+      "direction": "up"
+    },
+    {
+      "name": "L298_board_(-56.5, -48.5)",
+      "xy_mm": [
+        -56.5,
+        -48.5
+      ],
+      "bearing_z_mm": 70,
+      "nut_center_z_mm": 57.3,
+      "screw": "M3x16",
+      "direction": "down"
+    },
+    {
+      "name": "L298_board_(-56.5, -11.5)",
+      "xy_mm": [
+        -56.5,
+        -11.5
+      ],
+      "bearing_z_mm": 70,
+      "nut_center_z_mm": 57.3,
+      "screw": "M3x16",
+      "direction": "down"
+    },
+    {
+      "name": "L298_board_(-19.5, -48.5)",
+      "xy_mm": [
+        -19.5,
+        -48.5
+      ],
+      "bearing_z_mm": 70,
+      "nut_center_z_mm": 57.3,
+      "screw": "M3x16",
+      "direction": "down"
+    },
+    {
+      "name": "L298_board_(-19.5, -11.5)",
+      "xy_mm": [
+        -19.5,
+        -11.5
+      ],
+      "bearing_z_mm": 70,
+      "nut_center_z_mm": 57.3,
+      "screw": "M3x16",
+      "direction": "down"
+    },
+    {
+      "name": "07_ESP32_Carrier(18, 56)",
+      "xy_mm": [
+        18,
+        56
+      ],
+      "bearing_z_mm": 47,
+      "nut_center_z_mm": 55.6,
+      "screw": "M3x12",
+      "direction": "up"
+    },
+    {
+      "name": "07_ESP32_Carrier(35, 56)",
+      "xy_mm": [
+        35,
+        56
+      ],
+      "bearing_z_mm": 47,
+      "nut_center_z_mm": 55.6,
+      "screw": "M3x12",
+      "direction": "up"
+    },
+    {
+      "name": "08_Passive_Carrier(-48, 56)",
+      "xy_mm": [
+        -48,
+        56
+      ],
+      "bearing_z_mm": 47,
+      "nut_center_z_mm": 55.6,
+      "screw": "M3x12",
+      "direction": "up"
+    },
+    {
+      "name": "08_Passive_Carrier(-23, 56)",
+      "xy_mm": [
+        -23,
+        56
+      ],
+      "bearing_z_mm": 47,
+      "nut_center_z_mm": 55.6,
+      "screw": "M3x12",
+      "direction": "up"
+    },
+    {
+      "name": "09_IMU_Carrier(6, -13)",
+      "xy_mm": [
+        6,
+        -13
+      ],
+      "bearing_z_mm": 47,
+      "nut_center_z_mm": 55.6,
+      "screw": "M3x12",
+      "direction": "up"
+    },
+    {
+      "name": "09_IMU_Carrier(6, 13)",
+      "xy_mm": [
+        6,
+        13
+      ],
+      "bearing_z_mm": 47,
+      "nut_center_z_mm": 55.6,
+      "screw": "M3x12",
+      "direction": "up"
+    },
+    {
+      "name": "IMU_board_-1.5",
+      "xy_mm": [
+        -1.5,
+        0
+      ],
+      "bearing_z_mm": 61.6,
+      "nut_center_z_mm": 57.3,
+      "screw": "M3x8",
+      "direction": "down"
+    },
+    {
+      "name": "IMU_board_13.5",
+      "xy_mm": [
+        13.5,
+        0
+      ],
+      "bearing_z_mm": 61.6,
+      "nut_center_z_mm": 57.3,
+      "screw": "M3x8",
+      "direction": "down"
+    },
+    {
+      "name": "10_Regulator_Carrier(24, -56)",
+      "xy_mm": [
+        24,
+        -56
+      ],
+      "bearing_z_mm": 47,
+      "nut_center_z_mm": 55.6,
+      "screw": "M3x12",
+      "direction": "up"
+    },
+    {
+      "name": "10_Regulator_Carrier(35, -56)",
+      "xy_mm": [
+        35,
+        -56
+      ],
+      "bearing_z_mm": 47,
+      "nut_center_z_mm": 55.6,
+      "screw": "M3x12",
+      "direction": "up"
+    },
+    {
+      "name": "Left_sensor_top_40",
+      "xy_mm": [
+        40,
+        46
+      ],
+      "bearing_z_mm": 47,
+      "nut_center_z_mm": 54.7,
+      "screw": "M3x10",
+      "direction": "up"
+    },
+    {
+      "name": "Left_sensor_top_50",
+      "xy_mm": [
+        50,
+        46
+      ],
+      "bearing_z_mm": 47,
+      "nut_center_z_mm": 54.7,
+      "screw": "M3x10",
+      "direction": "up"
+    },
+    {
+      "name": "Right_sensor_top_40",
+      "xy_mm": [
+        40,
+        -46
+      ],
+      "bearing_z_mm": 47,
+      "nut_center_z_mm": 54.7,
+      "screw": "M3x10",
+      "direction": "up"
+    },
+    {
+      "name": "Right_sensor_top_50",
+      "xy_mm": [
+        50,
+        -46
+      ],
+      "bearing_z_mm": 47,
+      "nut_center_z_mm": 54.7,
+      "screw": "M3x10",
+      "direction": "up"
+    },
+    {
+      "name": "Left_sensor_slider",
+      "xy_mm": [
+        49,
+        38
+      ],
+      "bearing_z_mm": 21,
+      "nut_center_z_mm": 16.3,
+      "screw": "M3x8",
+      "direction": "down"
+    },
+    {
+      "name": "Left_RLS06_board",
+      "xy_mm": [
+        49,
+        30
+      ],
+      "bearing_z_mm": 15,
+      "nut_center_z_mm": 19.7,
+      "screw": "M3x8",
+      "direction": "up"
+    },
+    {
+      "name": "Right_sensor_slider",
+      "xy_mm": [
+        49,
+        -38
+      ],
+      "bearing_z_mm": 21,
+      "nut_center_z_mm": 16.3,
+      "screw": "M3x8",
+      "direction": "down"
+    },
+    {
+      "name": "Right_RLS06_board",
+      "xy_mm": [
+        49,
+        -30
+      ],
+      "bearing_z_mm": 15,
+      "nut_center_z_mm": 19.7,
+      "screw": "M3x8",
+      "direction": "up"
+    },
+    {
+      "name": "caster_base_-1",
+      "xy_mm": [
+        -63,
+        -22
+      ],
+      "bearing_z_mm": 35,
+      "nut_center_z_mm": 51.7,
+      "screw": "M3x20",
+      "direction": "up"
+    },
+    {
+      "name": "caster_base_1",
+      "xy_mm": [
+        -63,
+        22
+      ],
+      "bearing_z_mm": 35,
+      "nut_center_z_mm": 51.7,
+      "screw": "M3x20",
+      "direction": "up"
+    },
+    {
+      "name": "caster_plate_(-105, -12)",
+      "xy_mm": [
+        -105,
+        -12
+      ],
+      "bearing_z_mm": 38,
+      "nut_center_z_mm": 32.2,
+      "screw": "M3x8",
+      "direction": "down"
+    },
+    {
+      "name": "caster_plate_(-105, 12)",
+      "xy_mm": [
+        -105,
+        12
+      ],
+      "bearing_z_mm": 38,
+      "nut_center_z_mm": 32.2,
+      "screw": "M3x8",
+      "direction": "down"
+    },
+    {
+      "name": "caster_plate_(-75, -12)",
+      "xy_mm": [
+        -75,
+        -12
+      ],
+      "bearing_z_mm": 38,
+      "nut_center_z_mm": 32.2,
+      "screw": "M3x8",
+      "direction": "down"
+    },
+    {
+      "name": "caster_plate_(-75, 12)",
+      "xy_mm": [
+        -75,
+        12
+      ],
+      "bearing_z_mm": 38,
+      "nut_center_z_mm": 32.2,
+      "screw": "M3x8",
+      "direction": "down"
+    }
+  ]
+}

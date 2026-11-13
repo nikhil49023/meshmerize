@@ -1,0 +1,4 @@
+Code executed successfully: Info: Saved as "modular_chassis_v1_exploded.blend"
+Info: Saved as "modular_chassis_v1.blend"
+Saved assembly, top, printed structure and exploded views.
+

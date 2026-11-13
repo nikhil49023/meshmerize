@@ -1,0 +1,24 @@
+Scene 'Modular_Chassis_V1' | 1 camera, 3 light, 202 mesh | active Studio_floor | selected none | mode OBJECT
+
+Showing 20 of 206 (name | type | location | size | hidden | children):
+01_Ribbed_Base | mesh | at (0.0, 0.0, 48.5) | size 140.0x120.0x8.0
+02_Left_Motor_Pod | mesh | at (-17.5, 47.0, 44.8) | size 95.0x34.5x22.9
+03_Left_Lower_Clamp | mesh | at (-39.0, 47.0, 22.6) | size 53.0x34.0x3.0
+02_Right_Motor_Pod | mesh | at (-17.5, -47.0, 44.8) | size 95.0x34.5x22.9
+03_Right_Lower_Clamp | mesh | at (-39.0, -47.0, 22.6) | size 53.0x34.0x3.0
+04_AAA_Drop_Tray | mesh | at (-28.0, 0.0, 32.75) | size 79.5x54.8x23.0
+05_PP3_Drop_Tray | mesh | at (38.0, 0.0, 29.75) | size 52.3x62.0x24.5
+06_Driver_Carrier | mesh | at (-38.0, -30.0, 57.0) | size 47.0x58.8x18.0
+07_ESP32_Carrier | mesh | at (40.0, 32.0, 57.0) | size 56.0x45.5x11.0
+08_Passive_Carrier | mesh | at (-35.0, 28.0, 57.0) | size 39.0x57.0x11.0
+09_IMU_Carrier | mesh | at (6.0, 0.0, 57.0) | size 26.0x35.0x11.0
+10_Regulator_Carrier | mesh | at (38.0, -27.0, 57.0) | size 44.0x47.5x11.0
+11_Left_Sensor_Boom | mesh | at (47.5, 46.0, 51.5) | size 48.0x27.0x35.2
+11_Right_Sensor_Boom | mesh | at (47.5, -46.0, 51.5) | size 48.0x27.0x35.2
+12_Sensor_Frame | mesh | at (49.0, -38.0, 16.5) | size 45.0x122.0x16.2
+13_Left_Sensor_Hole_Slider | mesh | at (49.0, 32.0, 19.5) | size 12.0x18.0x3.0
+13_Right_Sensor_Hole_Slider | mesh | at (49.0, -32.0, 19.5) | size 12.0x18.0x3.0
+14_Rear_Caster_Bracket | mesh | at (-90.0, 0.0, 36.5) | size 60.5x60.0x12.0
+Left_BO_motor | mesh | at (-15.5, 47.0, 33.5) | size 53.0x22.0x18.8 | hidden
+Left_shaft | mesh | at (0.0, 47.0, 33.5) | size 5.5x39.0x5.5 | hidden
+... 186 more. Narrow with query= or root=, or raise limit.

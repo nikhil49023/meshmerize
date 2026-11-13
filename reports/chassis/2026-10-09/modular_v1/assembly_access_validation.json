@@ -1,0 +1,1272 @@
+{
+  "tool_access": [
+    {
+      "screw": "Left_pod_-61",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "Left_pod_25",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "Left_clamp_-39_34",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "Left_clamp_-39_61",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "Left_clamp_6_34",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "Right_pod_-61",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "Right_pod_25",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "Right_clamp_-39_-34",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "Right_clamp_-39_-61",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "Right_clamp_6_-34",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "AAA_holder_-45.5",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [
+        "06_Driver_Carrier"
+      ],
+      "install_before": [
+        "06_Driver_Carrier"
+      ],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "AAA_holder_-10.5",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "04_AAA_Drop_Tray(-63, 0)",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [
+        "14_Rear_Caster_Bracket"
+      ],
+      "install_before": [
+        "14_Rear_Caster_Bracket"
+      ],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "04_AAA_Drop_Tray(7, 0)",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "05_PP3_Drop_Tray(38, -22)",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "05_PP3_Drop_Tray(38, 22)",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "06_Driver_Carrier(-53, -56)",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "06_Driver_Carrier(-23, -56)",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [
+        "03_Right_Lower_Clamp"
+      ],
+      "install_before": [
+        "03_Right_Lower_Clamp"
+      ],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "L298_board_(-56.5, -48.5)",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "L298_board_(-56.5, -11.5)",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "L298_board_(-19.5, -48.5)",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "L298_board_(-19.5, -11.5)",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "07_ESP32_Carrier(18, 56)",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "07_ESP32_Carrier(35, 56)",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "08_Passive_Carrier(-48, 56)",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "08_Passive_Carrier(-23, 56)",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [
+        "03_Left_Lower_Clamp"
+      ],
+      "install_before": [
+        "03_Left_Lower_Clamp"
+      ],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "09_IMU_Carrier(6, -13)",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "09_IMU_Carrier(6, 13)",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "IMU_board_-1.5",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "IMU_board_13.5",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "10_Regulator_Carrier(24, -56)",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "10_Regulator_Carrier(35, -56)",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "Left_sensor_top_40",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "Left_sensor_top_50",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "Right_sensor_top_40",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "Right_sensor_top_50",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "Sensor_height",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "Sensor_height",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "Sensor_height",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "Sensor_height",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "Left_sensor_slider",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [
+        "01_Ribbed_Base",
+        "11_Left_Sensor_Boom"
+      ],
+      "install_before": [
+        "01_Ribbed_Base",
+        "11_Left_Sensor_Boom"
+      ],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "Left_RLS06_board",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "Right_sensor_slider",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [
+        "01_Ribbed_Base",
+        "10_Regulator_Carrier",
+        "11_Right_Sensor_Boom"
+      ],
+      "install_before": [
+        "01_Ribbed_Base",
+        "10_Regulator_Carrier",
+        "11_Right_Sensor_Boom"
+      ],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "Right_RLS06_board",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "caster_base_-1",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "caster_base_1",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "caster_plate_(-105, -12)",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "caster_plate_(-105, 12)",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "caster_plate_(-75, -12)",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    },
+    {
+      "screw": "caster_plate_(-75, 12)",
+      "driver_diameter_mm": 6,
+      "straight_access_length_mm": 45,
+      "blocked_in_complete_assembly_by": [],
+      "install_before": [],
+      "assembly_sequence_obstructions": []
+    }
+  ],
+  "nut_insertion": [
+    {
+      "nut": "Left_pod_-61",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "receiving_parts": [
+        "01_Ribbed_Base"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "Left_pod_25",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "receiving_parts": [
+        "01_Ribbed_Base"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "Left_clamp_-39_34",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "receiving_parts": [
+        "02_Left_Motor_Pod"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "Left_clamp_-39_61",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "receiving_parts": [
+        "02_Left_Motor_Pod"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "Left_clamp_6_34",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "receiving_parts": [
+        "02_Left_Motor_Pod"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "Right_pod_-61",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "receiving_parts": [
+        "01_Ribbed_Base"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "Right_pod_25",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "receiving_parts": [
+        "01_Ribbed_Base"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "Right_clamp_-39_-34",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "receiving_parts": [
+        "02_Right_Motor_Pod"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "Right_clamp_-39_-61",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "receiving_parts": [
+        "02_Right_Motor_Pod"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "Right_clamp_6_-34",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "receiving_parts": [
+        "02_Right_Motor_Pod"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "AAA_holder_-45.5",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "receiving_parts": [
+        "04_AAA_Drop_Tray"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "AAA_holder_-10.5",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "receiving_parts": [
+        "04_AAA_Drop_Tray"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "04_AAA_Drop_Tray(-63, 0)",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "receiving_parts": [
+        "04_AAA_Drop_Tray"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "04_AAA_Drop_Tray(7, 0)",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "receiving_parts": [
+        "04_AAA_Drop_Tray"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "05_PP3_Drop_Tray(38, -22)",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "receiving_parts": [
+        "05_PP3_Drop_Tray"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "05_PP3_Drop_Tray(38, 22)",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "receiving_parts": [
+        "05_PP3_Drop_Tray"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "06_Driver_Carrier(-53, -56)",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "receiving_parts": [
+        "06_Driver_Carrier",
+        "01_Ribbed_Base"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "06_Driver_Carrier(-23, -56)",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "receiving_parts": [
+        "06_Driver_Carrier",
+        "01_Ribbed_Base"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "L298_board_(-56.5, -48.5)",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "receiving_parts": [
+        "06_Driver_Carrier"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "L298_board_(-56.5, -11.5)",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "receiving_parts": [
+        "06_Driver_Carrier"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "L298_board_(-19.5, -48.5)",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "receiving_parts": [
+        "06_Driver_Carrier"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "L298_board_(-19.5, -11.5)",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "receiving_parts": [
+        "06_Driver_Carrier"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "07_ESP32_Carrier(18, 56)",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "receiving_parts": [
+        "07_ESP32_Carrier",
+        "01_Ribbed_Base"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "07_ESP32_Carrier(35, 56)",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "receiving_parts": [
+        "07_ESP32_Carrier",
+        "01_Ribbed_Base"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "08_Passive_Carrier(-48, 56)",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "receiving_parts": [
+        "08_Passive_Carrier",
+        "01_Ribbed_Base"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "08_Passive_Carrier(-23, 56)",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "receiving_parts": [
+        "08_Passive_Carrier",
+        "01_Ribbed_Base"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "09_IMU_Carrier(6, -13)",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "receiving_parts": [
+        "09_IMU_Carrier",
+        "01_Ribbed_Base"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "09_IMU_Carrier(6, 13)",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "receiving_parts": [
+        "09_IMU_Carrier",
+        "01_Ribbed_Base"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "IMU_board_-1.5",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "receiving_parts": [
+        "09_IMU_Carrier"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "IMU_board_13.5",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "receiving_parts": [
+        "09_IMU_Carrier"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "10_Regulator_Carrier(24, -56)",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "receiving_parts": [
+        "10_Regulator_Carrier",
+        "01_Ribbed_Base"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "10_Regulator_Carrier(35, -56)",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "receiving_parts": [
+        "10_Regulator_Carrier",
+        "01_Ribbed_Base"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "Left_sensor_top_40",
+      "basis": "loose M3 nut over sensor flange; direct access from above"
+    },
+    {
+      "nut": "Left_sensor_top_50",
+      "basis": "loose M3 nut over sensor flange; direct access from above"
+    },
+    {
+      "nut": "Right_sensor_top_40",
+      "basis": "loose M3 nut over sensor flange; direct access from above"
+    },
+    {
+      "nut": "Right_sensor_top_50",
+      "basis": "loose M3 nut over sensor flange; direct access from above"
+    },
+    {
+      "nut": "Sensor_height",
+      "insertion_direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "receiving_parts": [
+        "12_Sensor_Frame"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "Sensor_height",
+      "insertion_direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "receiving_parts": [
+        "12_Sensor_Frame"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "Sensor_height",
+      "insertion_direction": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "receiving_parts": [
+        "12_Sensor_Frame"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "Sensor_height",
+      "insertion_direction": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "receiving_parts": [
+        "12_Sensor_Frame"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "Left_sensor_slider",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "receiving_parts": [
+        "12_Sensor_Frame"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "Left_RLS06_board",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "receiving_parts": [
+        "13_Left_Sensor_Hole_Slider"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "Right_sensor_slider",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "receiving_parts": [
+        "12_Sensor_Frame"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "Right_RLS06_board",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "receiving_parts": [
+        "13_Right_Sensor_Hole_Slider"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "caster_base_-1",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "receiving_parts": [
+        "01_Ribbed_Base"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "caster_base_1",
+      "insertion_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "receiving_parts": [
+        "01_Ribbed_Base"
+      ],
+      "insertion_sweep_collisions": []
+    },
+    {
+      "nut": "caster_plate_(-105, -12)",
+      "basis": "purchased caster plate; loose nut, physical fork access check required"
+    },
+    {
+      "nut": "caster_plate_(-105, 12)",
+      "basis": "purchased caster plate; loose nut, physical fork access check required"
+    },
+    {
+      "nut": "caster_plate_(-75, -12)",
+      "basis": "purchased caster plate; loose nut, physical fork access check required"
+    },
+    {
+      "nut": "caster_plate_(-75, 12)",
+      "basis": "purchased caster plate; loose nut, physical fork access check required"
+    }
+  ],
+  "thread_engagement": [
+    {
+      "screw": "Left_pod_-61",
+      "length_mm": 12,
+      "thread_past_nut_mm": 2.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "Left_pod_25",
+      "length_mm": 12,
+      "thread_past_nut_mm": 2.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "Left_clamp_-39_34",
+      "length_mm": 30,
+      "thread_past_nut_mm": 4.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "Left_clamp_-39_61",
+      "length_mm": 30,
+      "thread_past_nut_mm": 4.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "Left_clamp_6_34",
+      "length_mm": 30,
+      "thread_past_nut_mm": 4.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "Right_pod_-61",
+      "length_mm": 12,
+      "thread_past_nut_mm": 2.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "Right_pod_25",
+      "length_mm": 12,
+      "thread_past_nut_mm": 2.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "Right_clamp_-39_-34",
+      "length_mm": 30,
+      "thread_past_nut_mm": 4.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "Right_clamp_-39_-61",
+      "length_mm": 30,
+      "thread_past_nut_mm": 4.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "Right_clamp_6_-34",
+      "length_mm": 30,
+      "thread_past_nut_mm": 4.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "AAA_holder_-45.5",
+      "length_mm": 8,
+      "thread_past_nut_mm": 2.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "AAA_holder_-10.5",
+      "length_mm": 8,
+      "thread_past_nut_mm": 2.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "04_AAA_Drop_Tray(-63, 0)",
+      "length_mm": 8,
+      "thread_past_nut_mm": 2.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "04_AAA_Drop_Tray(7, 0)",
+      "length_mm": 8,
+      "thread_past_nut_mm": 2.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "05_PP3_Drop_Tray(38, -22)",
+      "length_mm": 8,
+      "thread_past_nut_mm": 2.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "05_PP3_Drop_Tray(38, 22)",
+      "length_mm": 8,
+      "thread_past_nut_mm": 2.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "06_Driver_Carrier(-53, -56)",
+      "length_mm": 12,
+      "thread_past_nut_mm": 2.2,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "06_Driver_Carrier(-23, -56)",
+      "length_mm": 12,
+      "thread_past_nut_mm": 2.2,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "L298_board_(-56.5, -48.5)",
+      "length_mm": 16,
+      "thread_past_nut_mm": 2.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "L298_board_(-56.5, -11.5)",
+      "length_mm": 16,
+      "thread_past_nut_mm": 2.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "L298_board_(-19.5, -48.5)",
+      "length_mm": 16,
+      "thread_past_nut_mm": 2.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "L298_board_(-19.5, -11.5)",
+      "length_mm": 16,
+      "thread_past_nut_mm": 2.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "07_ESP32_Carrier(18, 56)",
+      "length_mm": 12,
+      "thread_past_nut_mm": 2.2,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "07_ESP32_Carrier(35, 56)",
+      "length_mm": 12,
+      "thread_past_nut_mm": 2.2,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "08_Passive_Carrier(-48, 56)",
+      "length_mm": 12,
+      "thread_past_nut_mm": 2.2,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "08_Passive_Carrier(-23, 56)",
+      "length_mm": 12,
+      "thread_past_nut_mm": 2.2,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "09_IMU_Carrier(6, -13)",
+      "length_mm": 12,
+      "thread_past_nut_mm": 2.2,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "09_IMU_Carrier(6, 13)",
+      "length_mm": 12,
+      "thread_past_nut_mm": 2.2,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "IMU_board_-1.5",
+      "length_mm": 8,
+      "thread_past_nut_mm": 2.5,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "IMU_board_13.5",
+      "length_mm": 8,
+      "thread_past_nut_mm": 2.5,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "10_Regulator_Carrier(24, -56)",
+      "length_mm": 12,
+      "thread_past_nut_mm": 2.2,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "10_Regulator_Carrier(35, -56)",
+      "length_mm": 12,
+      "thread_past_nut_mm": 2.2,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "Left_sensor_top_40",
+      "length_mm": 10,
+      "thread_past_nut_mm": 1.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "Left_sensor_top_50",
+      "length_mm": 10,
+      "thread_past_nut_mm": 1.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "Right_sensor_top_40",
+      "length_mm": 10,
+      "thread_past_nut_mm": 1.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "Right_sensor_top_50",
+      "length_mm": 10,
+      "thread_past_nut_mm": 1.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "Left_sensor_slider",
+      "length_mm": 8,
+      "thread_past_nut_mm": 2.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "Left_RLS06_board",
+      "length_mm": 8,
+      "thread_past_nut_mm": 2.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "Right_sensor_slider",
+      "length_mm": 8,
+      "thread_past_nut_mm": 2.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "Right_RLS06_board",
+      "length_mm": 8,
+      "thread_past_nut_mm": 2.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "caster_base_-1",
+      "length_mm": 20,
+      "thread_past_nut_mm": 2.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "caster_base_1",
+      "length_mm": 20,
+      "thread_past_nut_mm": 2.1,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "caster_plate_(-105, -12)",
+      "length_mm": 8,
+      "thread_past_nut_mm": 1.0,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "caster_plate_(-105, 12)",
+      "length_mm": 8,
+      "thread_past_nut_mm": 1.0,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "caster_plate_(-75, -12)",
+      "length_mm": 8,
+      "thread_past_nut_mm": 1.0,
+      "full_nominal_nut_engagement": true
+    },
+    {
+      "screw": "caster_plate_(-75, 12)",
+      "length_mm": 8,
+      "thread_past_nut_mm": 1.0,
+      "full_nominal_nut_engagement": true
+    }
+  ],
+  "hardware_solid_intersections": [
+    {
+      "hardware": "Left_pod_25_screw",
+      "part": "01_Ribbed_Base",
+      "volume_mm3": 84.58097084998258
+    }
+  ],
+  "assembly_tool_access_pass": true,
+  "nut_insertion_pass": true,
+  "nominal_full_thread_engagement_pass": true,
+  "hardware_solid_clearance_pass": false,
+  "scope": "printed solid checks only; 6 mm bit shaft over 45 mm, continuous M3 nut insertion; real PCB profiles, driver handle and manufactured tolerances require fit test"
+}

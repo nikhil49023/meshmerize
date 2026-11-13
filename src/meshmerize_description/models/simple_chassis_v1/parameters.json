@@ -1,0 +1,234 @@
+{
+  "revision": "simple_v1",
+  "units": "mm",
+  "axes": "X forward from axle; Y left; print Z=0 at bed",
+  "base_size_mm": [
+    180,
+    112,
+    3.2
+  ],
+  "base_center_xy_mm": [
+    -20,
+    0
+  ],
+  "drive_axle_x_mm": 0,
+  "motor_reference_centers_xy_mm": [
+    [
+      -15.5,
+      -45
+    ],
+    [
+      -15.5,
+      45
+    ]
+  ],
+  "motor_reference_body_mm": [
+    53,
+    22,
+    18.8
+  ],
+  "motor_lands_x_mm": [
+    -48,
+    14
+  ],
+  "wheel_reference_mm": {
+    "diameter": 67,
+    "width": 20,
+    "center_track": 142
+  },
+  "battery_reference_center_xy_mm": [
+    -28,
+    0
+  ],
+  "caster_reference_axis_xy_mm": [
+    -88,
+    0
+  ],
+  "caster_drill_land_mm": {
+    "x": [
+      -106,
+      -64
+    ],
+    "y": [
+      -21,
+      21
+    ]
+  },
+  "sensor_attachment_xy_mm": [
+    [
+      49,
+      -30
+    ],
+    [
+      49,
+      30
+    ]
+  ],
+  "sensor_reference_optical_line_x_mm": 60,
+  "sensor_gap_target_mm": 3,
+  "windows": [
+    {
+      "center_mm": [
+        -78,
+        -34
+      ],
+      "size_mm": [
+        40,
+        20
+      ],
+      "radius_mm": 3
+    },
+    {
+      "center_mm": [
+        -78,
+        34
+      ],
+      "size_mm": [
+        40,
+        20
+      ],
+      "radius_mm": 3
+    },
+    {
+      "center_mm": [
+        31,
+        -29
+      ],
+      "size_mm": [
+        22,
+        26
+      ],
+      "radius_mm": 3
+    },
+    {
+      "center_mm": [
+        31,
+        29
+      ],
+      "size_mm": [
+        22,
+        26
+      ],
+      "radius_mm": 3
+    }
+  ],
+  "slots": [
+    {
+      "purpose": "motor_tie",
+      "center_mm": [
+        -30,
+        -29
+      ],
+      "size_mm": [
+        7,
+        3.6
+      ]
+    },
+    {
+      "purpose": "motor_tie",
+      "center_mm": [
+        -30,
+        29
+      ],
+      "size_mm": [
+        7,
+        3.6
+      ]
+    },
+    {
+      "purpose": "motor_tie",
+      "center_mm": [
+        -8,
+        -29
+      ],
+      "size_mm": [
+        7,
+        3.6
+      ]
+    },
+    {
+      "purpose": "motor_tie",
+      "center_mm": [
+        -8,
+        29
+      ],
+      "size_mm": [
+        7,
+        3.6
+      ]
+    },
+    {
+      "purpose": "battery_tie",
+      "center_mm": [
+        -49,
+        -27
+      ],
+      "size_mm": [
+        7,
+        3.6
+      ]
+    },
+    {
+      "purpose": "battery_tie",
+      "center_mm": [
+        -49,
+        27
+      ],
+      "size_mm": [
+        7,
+        3.6
+      ]
+    },
+    {
+      "purpose": "battery_tie",
+      "center_mm": [
+        -16,
+        -27
+      ],
+      "size_mm": [
+        7,
+        3.6
+      ]
+    },
+    {
+      "purpose": "battery_tie",
+      "center_mm": [
+        -16,
+        27
+      ],
+      "size_mm": [
+        7,
+        3.6
+      ]
+    },
+    {
+      "purpose": "sensor_drop_attachment",
+      "center_mm": [
+        49,
+        -30
+      ],
+      "size_mm": [
+        9,
+        3.6
+      ]
+    },
+    {
+      "purpose": "sensor_drop_attachment",
+      "center_mm": [
+        49,
+        30
+      ],
+      "size_mm": [
+        9,
+        3.6
+      ]
+    }
+  ],
+  "unknowns": [
+    "actual motor body / hub seating",
+    "caster spacer stack",
+    "sensor PCB-to-optical-face height",
+    "battery final choice"
+  ],
+  "assembly_note": "Base only: mount motors underneath, electronics above; use rigid shims/spacers for caster and low sensor."
+}

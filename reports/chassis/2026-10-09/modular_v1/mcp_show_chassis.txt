@@ -1,0 +1,3 @@
+Code executed successfully: Info: Saved as "modular_chassis_v1.blend"
+Blender now shows the physical chassis and screws; purchased envelopes are hidden in the viewport.
+

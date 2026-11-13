@@ -1,0 +1,19 @@
+{
+  "stl_watertight": true,
+  "winding_consistent": true,
+  "connected_bodies": 1,
+  "positive_volume": true,
+  "size_mm": [
+    182.0,
+    120.0,
+    35.0
+  ],
+  "sha256": "286643e2737e91b8743138e4e8a7c752f88cd6cad6b7b55e60c1665e9f386b22",
+  "physical_fit_or_load_test": false,
+  "gcode_is_inspection_only": true,
+  "slice_success": true,
+  "layers": 240,
+  "warnings": [],
+  "estimated_PLA_g_with_support": "113.41",
+  "estimated_print_time": "6h 54m 26s"
+}

@@ -18,11 +18,11 @@
     0.07439575900741871
   ],
   "fits_220mm_box": true,
-  "wheel_radius_m": 0.024895020706725057,
+  "wheel_radius_m": 0.0335,
   "wheel_separation_m": 0.15339999999999948,
   "sensor_proxy_offset_m": 0.11,
   "nominal_rpm_assumption": 60,
-  "wheel_max_m_s": 0.15642002832642643,
+  "wheel_max_m_s": 0.2104867077864344,
   "parts": [
     {
       "name": "Dudukan M Kanan",

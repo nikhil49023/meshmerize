@@ -1,0 +1,36 @@
+{
+  "extreme_settings": [
+    {
+      "optical_line_x_mm": 45,
+      "optical_gap_mm": 2,
+      "positive_volume_intersections": [],
+      "screw_head_intersections": []
+    },
+    {
+      "optical_line_x_mm": 45,
+      "optical_gap_mm": 6,
+      "positive_volume_intersections": [],
+      "screw_head_intersections": []
+    },
+    {
+      "optical_line_x_mm": 70,
+      "optical_gap_mm": 2,
+      "positive_volume_intersections": [],
+      "screw_head_intersections": []
+    },
+    {
+      "optical_line_x_mm": 70,
+      "optical_gap_mm": 6,
+      "positive_volume_intersections": [],
+      "screw_head_intersections": []
+    }
+  ],
+  "nominal": {
+    "positive_volume_intersections": [],
+    "broad_phase_pairs_checked": 36,
+    "volume_tolerance_mm3": 0.01,
+    "excluded": "fasteners, installed leads, real component profiles; caster generic box is not rotating geometry"
+  },
+  "all_settings_clear": true,
+  "scope": "printed solids, purchased catalog envelopes, encoder/caster reservations and screw heads; wiring and real component profiles excluded"
+}

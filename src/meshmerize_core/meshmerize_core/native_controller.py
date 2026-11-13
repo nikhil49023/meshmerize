@@ -7,8 +7,8 @@ from ament_index_python.packages import get_package_prefix
 PHASES = ("READY_DRY", "DRY_RUN", "WAIT_ACTUAL", "ACTUAL_RUN", "COMPLETED", "RESTART_WAIT", "FAULT", "TIMEOUT")
 MOTIONS = ("TRACK", "PROBE", "TURN", "REACQUIRE", "CLEAR", "RECOVER")
 FAULTS = ("NONE", "INVALID_INPUT", "STALE_SENSOR", "TURN_TIMEOUT", "LINE_LOST", "MAP_CAPACITY", "MAP_CONFLICT", "REPLAY_MISMATCH", "RELOCALIZATION_REQUIRED")
-DEFAULTS = {"pid_kp": 2.0, "pid_ki": 0.02, "pid_kd": 0.06, "nominal_speed": 0.110,
-            "actual_run_nominal_speed": 0.125, "wheel_maximum_speed": 0.15642,
+DEFAULTS = {"pid_kp": 2.0, "pid_ki": 0.02, "pid_kd": 0.06, "nominal_speed": 0.148,
+            "actual_run_nominal_speed": 0.168, "wheel_maximum_speed": 0.21049,
             "wheel_separation": 0.1534, "sensor_offset": 0.110, "line_width": 0.030,
             "node_tolerance": 0.035, "finish_confirm_distance": 0.075, "junction_clear_distance": 0.035,
             "probe_speed_ratio": 0.65, "turn_gain": 3.0,

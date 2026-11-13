@@ -1,0 +1,2 @@
+Code executed successfully: {"head_count": 52, "positive_intersections": [], "broad_phase_pairs_checked": 36, "scope": "screw head against printed solids; shaft/hole engagement and real component geometry excluded"}
+

@@ -1,0 +1,13 @@
+{
+  "stl_matches_verified_complete_skeleton": true,
+  "stl_sha256": "286643e2737e91b8743138e4e8a7c752f88cd6cad6b7b55e60c1665e9f386b22",
+  "3mf_matches_verified_complete_skeleton": true,
+  "3mf_sha256": "9db16cfa874db4b236414f90bb850336f5bf225f45a4b3eb5a0297fbce0b668b",
+  "watertight": true,
+  "connected_bodies": 1,
+  "size_mm": [
+    182.0,
+    120.0,
+    35.0
+  ]
+}

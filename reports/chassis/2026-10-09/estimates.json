@@ -1,0 +1,131 @@
+{
+  "date": "2026-10-09",
+  "kind": "conditional analytic scenarios, not rolling measurements",
+  "source_sha256": {
+    "docs/COMPONENT_SPECIFICATIONS.md": "98bade3819919c9d41d15b45ecb57f209774201d9676407fa8a8e395198f6feb",
+    "docs/HARDWARE_CIRCUIT_SCHEMATIC.md": "3416a8f5da36532e170b6190b4afbebbec757bfc420a739838adf6ce728ca92c",
+    "docs/CHASSIS_DESIGN.md": "1507188fc41ac44b9c31741eb4d28925dd0a38385044bfab0599d9d0aa3605c8",
+    "src/meshmerize_firmware/include/hardware_config.hpp": "0e26646e4fe5c13981019920cf495208533652a646867cf039f258c2035f6db9",
+    "src/meshmerize_firmware/src/main.cpp": "3a8fa64bd3ab72942e16a574b6ac6602000f6fb015b5736f873e22e336f79b2b"
+  },
+  "mass_budget_g": {
+    "controller": 10.2,
+    "sensor": 14.0,
+    "driver": 28.0,
+    "two_motors": 57.0,
+    "two_wheels": 72.0,
+    "imu": 2.1,
+    "front_support": 30.0,
+    "chassis_and_standoffs": 65.0,
+    "passive_board": 15.0,
+    "logic_battery": 36.5,
+    "motor_pack": 58.0,
+    "hardware": 15.0
+  },
+  "total_listed_mass_g": 402.8,
+  "battery_mass_g": 94.5,
+  "battery_mass_fraction": 0.2346077457795432,
+  "centre_of_mass_shift_for_both_batteries_shifted_20mm_mm": 4.692154915590864,
+  "geometry": {
+    "proposed_plate_lateral_width_mm": 120,
+    "tyre_width_mm": 20,
+    "earlier_track_mm": 130,
+    "earlier_clear_width_mm": 110,
+    "minimum_track_for_plate_with_zero_clearance_mm": 140,
+    "timing_study_track_mm": 150,
+    "study_outside_tyre_width_mm": 170,
+    "study_lateral_clearance_each_side_mm": 5
+  },
+  "speed_assumptions": {
+    "wheel_diameter_m": 0.067,
+    "wheel_track_m": 0.15,
+    "example_route_translation_m": 6.755,
+    "example_quarter_turns": 16,
+    "excluded": [
+      "acceleration",
+      "braking",
+      "wheel slip",
+      "support drag",
+      "line correction",
+      "controller overhead",
+      "handling"
+    ],
+    "equations": {
+      "speed": "pi*D*rpm/60",
+      "pivot90": "pi*B/(4*v)",
+      "example_total": "6.755/v+16*pivot90"
+    }
+  },
+  "loaded_rpm_scenarios": [
+    {
+      "assumed_loaded_wheel_rpm": 30,
+      "wheel_speed_m_s": 0.10524335389525806,
+      "ideal_pivot90_s": 1.119402985074627,
+      "example_translation_s": 64.1845755573584,
+      "example_16_pivots_s": 17.910447761194032,
+      "example_ideal_total_s": 82.09502331855244
+    },
+    {
+      "assumed_loaded_wheel_rpm": 35,
+      "wheel_speed_m_s": 0.12278391287780108,
+      "ideal_pivot90_s": 0.9594882729211087,
+      "example_translation_s": 55.015350477735765,
+      "example_16_pivots_s": 15.35181236673774,
+      "example_ideal_total_s": 70.36716284447351
+    },
+    {
+      "assumed_loaded_wheel_rpm": 40,
+      "wheel_speed_m_s": 0.1403244718603441,
+      "ideal_pivot90_s": 0.8395522388059701,
+      "example_translation_s": 48.13843166801879,
+      "example_16_pivots_s": 13.432835820895521,
+      "example_ideal_total_s": 61.57126748891431
+    },
+    {
+      "assumed_loaded_wheel_rpm": 45,
+      "wheel_speed_m_s": 0.1578650308428871,
+      "ideal_pivot90_s": 0.7462686567164178,
+      "example_translation_s": 42.789717038238926,
+      "example_16_pivots_s": 11.940298507462686,
+      "example_ideal_total_s": 54.73001554570161
+    },
+    {
+      "assumed_loaded_wheel_rpm": 50,
+      "wheel_speed_m_s": 0.17540558982543014,
+      "ideal_pivot90_s": 0.6716417910447761,
+      "example_translation_s": 38.51074533441503,
+      "example_16_pivots_s": 10.746268656716417,
+      "example_ideal_total_s": 49.257013991131444
+    },
+    {
+      "assumed_loaded_wheel_rpm": 60,
+      "wheel_speed_m_s": 0.21048670779051612,
+      "ideal_pivot90_s": 0.5597014925373135,
+      "example_translation_s": 32.0922877786792,
+      "example_16_pivots_s": 8.955223880597016,
+      "example_ideal_total_s": 41.04751165927622
+    }
+  ],
+  "proportional_voltage_illustrations": [
+    {
+      "assumed_pack_v": 6.0,
+      "assumed_bridge_drop_v": 2.0,
+      "motor_v": 4.0,
+      "illustrative_no_load_rpm": 40.0,
+      "illustrative_no_load_speed_m_s": 0.1403244718603441
+    },
+    {
+      "assumed_pack_v": 5.2,
+      "assumed_bridge_drop_v": 2.0,
+      "motor_v": 3.2,
+      "illustrative_no_load_rpm": 32.0,
+      "illustrative_no_load_speed_m_s": 0.11225957748827528
+    }
+  ],
+  "mass_saved_fraction": {
+    "20": 0.04965243296921549,
+    "30": 0.07447864945382324
+  },
+  "track_150_to_140_ideal_turn_time_reduction_fraction": 0.06666666666666665,
+  "track_150_to_140_example_turn_saving_at_40rpm_s": 0.8955223880596997
+}

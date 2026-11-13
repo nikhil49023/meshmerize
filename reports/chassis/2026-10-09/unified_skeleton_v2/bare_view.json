@@ -1,0 +1,10 @@
+{
+  "active_scene": "Unified_Modular_Skeleton_V2",
+  "visible_meshes": [
+    "Unified_Modular_Skeleton_V2_Body"
+  ],
+  "selected_mesh": "Unified_Modular_Skeleton_V2_Body",
+  "wheel_or_component_previews_in_active_scene": false,
+  "right_triangle_gussets": 14,
+  "printable_geometry_modified": false
+}

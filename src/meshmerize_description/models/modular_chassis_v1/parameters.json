@@ -1,0 +1,239 @@
+{
+  "revision": "modular_v1",
+  "status": "assembly and slicing revision 1.3; physical fit check required",
+  "units": "mm",
+  "axes": "x forward from drive axle, y left, z above floor",
+  "source_catalog": "docs/COMPONENT_SPECIFICATIONS.md",
+  "base": {
+    "length": 140,
+    "width": 120,
+    "thickness": 3,
+    "bottom_z": 47,
+    "rib_height": 6,
+    "carrier_nut_center_z": 55.6
+  },
+  "wheels": {
+    "diameter": 67,
+    "width": 20,
+    "track": 142,
+    "mass_each_g": 36
+  },
+  "motor": {
+    "envelope": [
+      70,
+      22,
+      18
+    ],
+    "center_x": -15.5,
+    "center_y_abs": 47,
+    "center_z": 33.5,
+    "shaft_x": 0,
+    "shaft_offset_from_front_x": 11.0,
+    "mounting_hole_spacing_x": 28.0,
+    "mounting_hole_diameter": 3.2,
+    "mass_each_g": 28.5,
+    "body_envelope": [
+      53,
+      22,
+      18.8
+    ],
+    "front_face_x": 11,
+    "rear_face_x": -42,
+    "mount_method": "external removable clamp; through-hole origin not required",
+    "nominal_overlap_from_inner_tyre_plane": 5.5,
+    "outboard_mount_limit_y_abs_within_wheel_projection": 60
+  },
+  "batteries": {
+    "aaa": {
+      "envelope": [
+        53,
+        50,
+        12
+      ],
+      "center": [
+        -28,
+        0,
+        40
+      ],
+      "mounting_hole_spacing_x": 35.0,
+      "mass_g": 58
+    },
+    "pp3": {
+      "envelope": [
+        48.5,
+        26.5,
+        17.5
+      ],
+      "center": [
+        38,
+        0,
+        39.75
+      ],
+      "mass_g": 36.5
+    }
+  },
+  "electronics": {
+    "driver": {
+      "envelope": [
+        43,
+        43,
+        27
+      ],
+      "center": [
+        -38,
+        -30,
+        81.5
+      ],
+      "mounting_hole_spacing": [
+        37.0,
+        37.0
+      ],
+      "hole_diameter": 3.2,
+      "mass_g": 28,
+      "support_height": 10
+    },
+    "esp32": {
+      "envelope": [
+        51.5,
+        28.5,
+        13.5
+      ],
+      "center": [
+        40,
+        32,
+        66.75
+      ],
+      "header_row_spacing": 25.4,
+      "hole_envelope": [
+        46.5,
+        23.5
+      ],
+      "mass_g": 10.2
+    },
+    "passive": {
+      "envelope": [
+        35,
+        45,
+        10
+      ],
+      "center": [
+        -35,
+        28,
+        65
+      ],
+      "mass_g": 15
+    },
+    "imu": {
+      "envelope": [
+        20.5,
+        15.6,
+        3.2
+      ],
+      "center": [
+        6,
+        0,
+        61.6
+      ],
+      "mounting_hole_spacing": 15.0,
+      "mass_g": 2.1
+    },
+    "regulator_reservation": {
+      "envelope": [
+        40,
+        24,
+        12
+      ],
+      "center": [
+        38,
+        -27,
+        66
+      ],
+      "mass_g": null
+    }
+  },
+  "sensor": {
+    "envelope": [
+      34,
+      70,
+      12
+    ],
+    "center": [
+      49,
+      0,
+      9
+    ],
+    "mounting_hole_spacing_y": 60.0,
+    "mounting_hole_offset_x": 17.0,
+    "optical_emitter_offset_x": 6.0,
+    "pitch_mm": 9.5,
+    "optical_gap_target": 3,
+    "commissioning_gap_range": [
+      2,
+      6
+    ],
+    "mass_g": 14,
+    "optical_line_x": 60,
+    "adjust_optical_line_x": [
+      45,
+      70
+    ]
+  },
+  "caster": {
+    "axis_x": -90,
+    "axis_y": 0,
+    "nominal_mount_height": 35.0,
+    "mount_plate_envelope": [
+      38.0,
+      32.0
+    ],
+    "hole_spacing": [
+      30.0,
+      24.0
+    ],
+    "swept_radius": 28.5,
+    "trail": 11.5,
+    "mass_g": 30,
+    "plate_thickness": 1.5,
+    "wheel_diameter": 25.4
+  },
+  "encoder_reservations": {
+    "shaft_x": 0,
+    "center_y_abs": 29,
+    "center_z": 33.5,
+    "disc_diameter": 32,
+    "disc_thickness": 1.5,
+    "measured": false
+  },
+  "printing": {
+    "material": "PLA",
+    "nozzle": 0.4,
+    "layer": 0.2,
+    "bed_min": [
+      200,
+      200
+    ],
+    "wall_count": 4,
+    "infill_start_percent": 25,
+    "pla_density_g_cm3": 1.24
+  },
+  "fasteners": {
+    "system": "M3 screws and captive hex nuts",
+    "clearance_diameter": 3.4,
+    "nut_pocket_across_flats": 5.8,
+    "nut_pocket_depth": 2.6,
+    "component_clearance_each_side": 0.4
+  },
+  "fit_release_gates": [
+    "Physical confirmation of supplied mounting patterns and component contact surfaces",
+    "Motor overall envelope 70 vs face-to-shaft distances summing 53: cavity follows section 3 faces",
+    "Wheel hub seating and actual tyre-to-pod clearance",
+    "Encoder discs, reader footprints and wiring",
+    "Sensor optical-face vertical offset and connected-plug clearance",
+    "IMU holes assumed centred along long X dimension; hole-pair centroid absent",
+    "ESP32 cradle and strap retention use header-row geometry, without assuming PCB holes",
+    "Final regulated power supply, battery clips and lead clearances",
+    "START button and red LED mounting dimensions",
+    "M3 fit coupon, support-load measurements, braking and rolling checks"
+  ],
+  "assembly_revision": "1.3"
+}

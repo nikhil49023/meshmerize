@@ -1,0 +1,143 @@
+{
+  "revision": "unified_skeleton_v3",
+  "units": "mm",
+  "source_layout": "central core of unified_skeleton_v2",
+  "deck_size_mm": [
+    140,
+    120,
+    3
+  ],
+  "overall_print_size_mm": [
+    140.0,
+    120.0,
+    26.2
+  ],
+  "single_printed_body": true,
+  "retained": [
+    "central deck",
+    "open underside motor cradles",
+    "two battery baskets",
+    "four motor corner gussets"
+  ],
+  "removed": [
+    "rear caster neck, webs, pad and root gussets",
+    "front sensor posts, rails, pads and gussets"
+  ],
+  "caster_extension": false,
+  "sensor_extension": false,
+  "screw_mounts": false,
+  "separate_printed_modules": 0,
+  "motor_centers_mm": [
+    [
+      -15.5,
+      -45,
+      33.5
+    ],
+    [
+      -15.5,
+      45,
+      33.5
+    ]
+  ],
+  "motor_reference_body_mm": [
+    53,
+    22,
+    18.8
+  ],
+  "battery_internal_clearance_mm": {
+    "AAA": [
+      54,
+      51,
+      13
+    ],
+    "PP3": [
+      50,
+      28,
+      16
+    ]
+  },
+  "encoder_clearance": "36 \u00d7 6 mm openings at X=0, Y=\u00b129; no screw holes",
+  "gussets": [
+    {
+      "name": "Motor_rear_corner",
+      "right_triangle_points_mm": [
+        [
+          -44.5,
+          43.2
+        ],
+        [
+          -50,
+          43.2
+        ],
+        [
+          -44.5,
+          37.2
+        ]
+      ],
+      "plane": "XZ",
+      "thickness_mm": 2.6,
+      "offset_mm": -57.7
+    },
+    {
+      "name": "Motor_front_corner",
+      "right_triangle_points_mm": [
+        [
+          10,
+          43.1
+        ],
+        [
+          18,
+          43.1
+        ],
+        [
+          10,
+          33.1
+        ]
+      ],
+      "plane": "XZ",
+      "thickness_mm": 2.6,
+      "offset_mm": -57.7
+    },
+    {
+      "name": "Motor_rear_corner",
+      "right_triangle_points_mm": [
+        [
+          -44.5,
+          43.2
+        ],
+        [
+          -50,
+          43.2
+        ],
+        [
+          -44.5,
+          37.2
+        ]
+      ],
+      "plane": "XZ",
+      "thickness_mm": 2.6,
+      "offset_mm": 57.7
+    },
+    {
+      "name": "Motor_front_corner",
+      "right_triangle_points_mm": [
+        [
+          10,
+          43.1
+        ],
+        [
+          18,
+          43.1
+        ],
+        [
+          10,
+          33.1
+        ]
+      ],
+      "plane": "XZ",
+      "thickness_mm": 2.6,
+      "offset_mm": 57.7
+    }
+  ],
+  "balance_and_sensor_clearance_status": "Earlier V2 caster/sensor positioning and balance results do not apply to this core-only geometry."
+}

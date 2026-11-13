@@ -1,0 +1,15 @@
+{
+  "source_sha256": {
+    "docs/COMPONENT_SPECIFICATIONS.md": "910c2dc637c7abf515ae28835996f3f0c4ecd7563a0479a43bff7b880420a6db",
+    "src/meshmerize_description/models/modular_chassis_v1/parameters.json": "537100b4f1621f645029f668f2ee000619418574ec07ef1b20dac9a9d3bea11c",
+    "src/meshmerize_simulation/scripts/build_modular_chassis_blender.py": "a51c601800e6ad234a4d9031d2d222d2f7c48f851d187bb2bce3a8e2e9389826",
+    "src/meshmerize_simulation/scripts/analyze_modular_chassis.py": "e73f219bf6be02ee9a884017e1829c1bfdf249f2f314bafc9cb32049df935cea",
+    "docs/MODULAR_CHASSIS_V1.md": "05d122e2f4e2d11445679868126000ea21ee969a73252ebcb59b495714811b6a",
+    "src/meshmerize_simulation/scripts/chassis_blender_mcp.py": "b176384fe2796551f0a51cd8175bb345ee7a3f0c9d67c08c532ef880d0e903cc"
+  },
+  "built_via": "direct Blender MCP on localhost:9876",
+  "physical_fit_tested": false,
+  "assembly_print_parts": 18,
+  "extra_fit_coupon": 1,
+  "fastener_count": 52
+}

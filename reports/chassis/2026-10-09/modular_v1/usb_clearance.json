@@ -1,0 +1,17 @@
+{
+  "insertion_length_mm": 15,
+  "reserved_bounds_mm": [
+    [
+      65.75,
+      22.0,
+      59.75
+    ],
+    [
+      80.75,
+      42.0,
+      73.75
+    ]
+  ],
+  "positive_printed_intersections": [],
+  "scope": "nominal rectangular plug clearance; actual cable dimensions and USB orientation require fit check"
+}

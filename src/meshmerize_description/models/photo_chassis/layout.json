@@ -1,0 +1,98 @@
+{
+  "title": "Photo-based two-wheel chassis concept",
+  "date": "2026-10-09",
+  "status": "design resumed at user request; supplied 2026-27 rules reviewed; battery undecided and all reservations provisional",
+  "fabrication": "3D printed, selected by user",
+  "units": "mm",
+  "axes": "x forward from drive axle, y lateral, z above floor",
+  "parameters": {
+    "base_length": 150,
+    "base_width": 100,
+    "base_rear_x": -80,
+    "plate_thickness": 3,
+    "corner_radius": 8,
+    "deck_bottom_z": 49,
+    "wheel_diameter": 67,
+    "wheel_width": 20,
+    "wheel_track": 130,
+    "sensor_x": 60,
+    "sensor_adjust_min_x": 45,
+    "sensor_adjust_max_x": 75,
+    "sensor_optical_gap": 3,
+    "caster_x": -65,
+    "caster_reservation_diameter": 18,
+    "motor_length": 65,
+    "motor_width": 24,
+    "motor_height": 23,
+    "motor_rear_x": -55,
+    "motor_lateral_center": 36,
+    "battery_length": 50,
+    "battery_width": 42,
+    "battery_height": 25,
+    "battery_x": -20,
+    "sensor_length": 32,
+    "sensor_width": 85,
+    "sensor_height": 20,
+    "driver_length": 50,
+    "driver_width": 45,
+    "driver_height": 32,
+    "driver_x": 32,
+    "driver_y": -25,
+    "esp_length": 55,
+    "esp_width": 28,
+    "esp_height": 12,
+    "esp_x": 35,
+    "esp_y": 31,
+    "slot_width": 3.4
+  },
+  "dimension_provenance": {
+    "wheel_diameter_and_width": "67 x 20 mm previously reported by team in docs/BENCH_TEST_AND_PROTOTYPE.md; not measured from these photographs",
+    "sensor_optical_gap": "3 mm starting point from SmartElex RLS-06 manual; test actual optical gap",
+    "other_parameters": "design study values and reserved volumes, not component specifications or measurements",
+    "sensor_x": "assumed sensing-line position; board-to-emitter offset remains unknown",
+    "deck_bottom_z": "study value allowing room above assumed motor bodies; actual shaft-to-body geometry and caster stack determine final deck height"
+  },
+  "photos": [
+    {
+      "id": 1,
+      "path": "/home/nikhil/Downloads/WhatsApp Unknown 2026-10-09 at 11.42.51 AM/WhatsApp Image 2026-10-09 at 11.42.37 AM.jpeg",
+      "description": "Loose electronics, two motors and wheels, one encoder disc, small unidentified part and LED"
+    },
+    {
+      "id": 2,
+      "path": "/home/nikhil/Downloads/WhatsApp Image 2026-10-09 at 11.42.36 AM (1).jpeg",
+      "description": "Bag labelled BO MOTOR 60 RPM x10; label does not establish loaded speed or electrical rating"
+    },
+    {
+      "id": 3,
+      "path": "/home/nikhil/Downloads/WhatsApp Image 2026-10-09 at 11.42.36 AM.jpeg",
+      "description": "Generic 4WD kit assembly sheet; use as a parts reference"
+    },
+    {
+      "id": 4,
+      "path": "/home/nikhil/Downloads/WhatsApp Image 2026-10-09 at 1.38.51 PM.jpeg",
+      "description": "Plate-mounted swivel caster with single plastic wheel and offset metal fork; dimensions, mass and swivel resistance not measured from photo"
+    }
+  ],
+  "components": [
+    {"id": "controller", "identification": "ESP32 development board, exact variant unconfirmed", "observed": 1, "measurement_mm": null, "mount_holes_mm": null},
+    {"id": "line_sensor", "identification": "SmartElex six-channel line sensor, RLS-06 appearance and existing inventory", "observed": 1, "measurement_mm": null, "mount_holes_mm": null},
+    {"id": "driver", "identification": "L298-style dual motor-driver module; board marking to confirm", "observed": 1, "measurement_mm": null, "mount_holes_mm": null},
+    {"id": "motors", "identification": "BO geared motors, bag labelled 60 RPM", "observed_loose": 2, "selected": 2, "measurement_mm": null, "shaft_geometry_mm": null, "mount_holes_mm": null},
+    {"id": "wheels", "identification": "Yellow hubs and rubber tyres", "observed": 2, "selected": 2, "measurement_mm": null, "previous_team_report_mm": {"diameter": 67, "width": 20}},
+    {"id": "encoder_disc", "identification": "Slotted optical encoder disc", "observed": 1, "selected_requirement": 2, "measurement_mm": null, "reader_geometry_mm": null},
+    {"id": "small_black_part", "identification": "Unconfirmed; close-up required before treating as an encoder reader or switch", "observed": 1, "measurement_mm": null},
+    {"id": "led", "identification": "Loose indicator LED, colour to confirm", "observed": 1, "measurement_mm": null},
+    {"id": "battery", "identification": "User confirmed on 2026-10-09 that the battery pack is undecided; previously listed 4xAAA holder is not a selection", "observed": 0, "measurement_mm": null, "mass_g": null},
+    {"id": "rear_support", "identification": "Plate-mounted swivel caster identified in photo 4; rear-centre position is a design candidate, not finalized", "observed": 1, "measurement_mm": null, "mount_holes_mm": null, "mass_g": null, "catalog_mass_g": 30.0, "caster_offset_mm": null, "swivel_swept_radius_mm": null}
+  ],
+  "open_fit_items": [
+    "Actual wheel hub seating and gearbox output-shaft location set wheel track",
+    "Motor clamps require gearbox profile and shaft-to-body offsets",
+    "Encoder disc and reader clearances require both faces of each motor",
+    "Sensor underside, optical-face offset and hole spacing set the drop bracket",
+    "Battery mass and footprint set the tray and balance",
+    "Swivel-caster height, plate holes, trail and full swivel envelope determine the support stack and varying ground-contact position",
+    "Board outlines, mounting holes, USB plug, heatsink and connected wires require measurement"
+  ]
+}
